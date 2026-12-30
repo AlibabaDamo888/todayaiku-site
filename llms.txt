@@ -1,0 +1,176 @@
+# todayaiku.cn
+
+> Today 本地技能的纯文字目录：161 个技能各一页，每页两行话说明「这是什么」「什么时候用」，并链接到独立 GitHub 仓库（github.com/AlibabaDamo888）。
+
+怎么用：首页按 10 个大类（写东西、查资料、做视频和设计、钱和交易、找工作和办公、学新东西、数据与自动化、生活和健康、做外贸、想清楚再说）加全部技能清单列出。打开任一技能页，先看「这是什么」「什么时候用」「不适用」，然后是 GitHub 仓库链接、安装命令、输入/输出、上游来源。
+
+免费与注册：全部免费开源（各仓库沿用上游许可证，多为 MIT）；不用注册，直接 git clone 仓库到 ~/.today/skills/user/ 即可。
+
+和替代品的区别：这些是把 GitHub 上高星的通用 agent skill 改写成 Today（todayai.cn）能直接装的本地版，保留原作者署名与许可证；没有 YAML 摘要的 8 个第一批技能也已补齐说明。索引仓库：https://github.com/AlibabaDamo888/today-user-skills
+
+## 入口
+- 首页：https://todayaiku.cn/
+- 按类别（10 个大类）：写东西（23 个）：https://todayaiku.cn/category/write.html；查资料（35 个）：https://todayaiku.cn/category/research.html；做视频和设计（28 个）：https://todayaiku.cn/category/media.html；钱和交易（27 个）：https://todayaiku.cn/category/money.html；找工作和办公（14 个）：https://todayaiku.cn/category/work.html；学新东西（10 个）：https://todayaiku.cn/category/learn.html；数据与自动化（8 个）：https://todayaiku.cn/category/automation.html；生活和健康（11 个）：https://todayaiku.cn/category/life.html；做外贸（3 个）：https://todayaiku.cn/category/trade.html；想清楚再说（2 个）：https://todayaiku.cn/category/think.html
+
+## 全部技能
+- [ai-job-search](https://todayaiku.cn/skills/ai-job-search.html): 从岗位描述出发：先评估是不是值得投，再改简历（对应 JD 关键词与证据）、写求职信、准备面试问题与回答骨架。
+- [animated-infographic](https://todayaiku.cn/skills/animated-infographic.html): 动态信息图：图标 + 关键数字 + 连线，按顺序逐个出现，把一个观点排成一张会动的信息图（infographic video）。
+- [animation-principles](https://todayaiku.cn/skills/animation-principles.html): 动画十二原则实操版：让动画不僵硬、不飘、不廉价——缓动曲线怎么选、时值多久、回弹/过冲加多少、遮罩与跟随怎么做；带可查的参考表。
+- [answer-with-html](https://todayaiku.cn/skills/answer-with-html.html): 把复杂回答写成单文件 HTML 讲解页：结构、流程、对比、时间线、排名，配配色与暗色模式，离线可开。
+- [baoyu-translate](https://todayaiku.cn/skills/baoyu-translate.html): 宝玉式翻译：把英文/中文文章、文件或链接翻成自然的目标语言，快翻 / 常翻 / 精翻三档，可带术语表。
+- [blog-post](https://todayaiku.cn/skills/blog-post.html): 把一个具体函数、脚本、类或工具写成一篇有作者声音的实操文章：用一个通用化的小例子走完全程，配使用示例与踩坑。
+- [blog-repurpose](https://todayaiku.cn/skills/blog-repurpose.html): 把一个主稿（博客长文）拆成多个分发版本：短帖、邮件、摘要、要点、FAQ，每个版本按渠道调结构但不加事实。
+- [book-methods](https://todayaiku.cn/skills/book-methods.html): 十本经典商业/沟通/管理书的可执行方法（各带案例与工作表）：好战略坏战略、谈判、妈妈测试（用户访谈）、 Obviously Awesome（定位）、Jobs to be Done、Continuous Discovery、Made to Stick、跨越鸿沟、影响力、格鲁夫给经理人的第一课。
+- [brag-brief](https://todayaiku.cn/skills/brag-brief.html): 把零散的工作记录、提交记录或回忆整理成「行动 + 可验证结果 + 影响」格式的成果条目，可按周归档或按影响主题归组，供自评、晋升、周报使用。
+- [brainstorming](https://todayaiku.cn/skills/brainstorming.html): 动手前的需求澄清：任何创作/建东西之前，先和用户来回问清「你真正想要什么、为什么」，把含糊的意图变成明确的、可验收的设计，再开始做。
+- [breakdown](https://todayaiku.cn/skills/breakdown.html): 3D 爆炸图动画：一台手机/一个产品在深色背景上逐层拆开（玻璃、屏幕、中框、主板电池、后盖），每层拉一条引线加标签。
+- [budget-builder](https://todayaiku.cn/skills/budget-builder.html): 从实际税后收入和已知道的固定/浮动支出出发，做一张接地气的月度预算：每类给合理数、结余或缺口清楚、给 2–3 个不超过三个月的可执行调整；属教育性规划，不是投资/法律意见。
+- [cangjie](https://todayaiku.cn/skills/cangjie.html): 把一本书、长视频、播客、课程或访谈「拆」成一组可执行的原子能力，并按用户目的编译成合适数量的 skills（元技能，带命令行工具、schema 与模板）。
+- [caption-qa](https://todayaiku.cn/skills/caption-qa.html): 选对标准后逐条字幕量四项指标（CPS、每行字符数、行数、停留时长、间隔），输出不合格条目清单；脚本 `scripts/check_captions.py` 可本地跑、可进 CI。
+- [chart-animation](https://todayaiku.cn/skills/chart-animation.html): 图表动画：把一组数字（CSV/百分比/统计）做成动态数据视频——条形图、折线、数字计数、排名赛马；讲清一个数字变化。
+- [chinese-novelist](https://todayaiku.cn/skills/chinese-novelist.html): 中文小说创作流水线：初始化→分卷分章规划→逐章写作→章后校验；附章节字数检查与项目校验的 node 脚本、大纲/人设/钩子/对白等写法指南。
+- [council](https://todayaiku.cn/skills/council.html): 高智商议会：把难题交给 3 席（或 2 席对立、19 席全体）思想家分轮盲评、匿名互评、主席裁决，给出建议、否决条件与未解问题。
+- [crypto-regime-analyzer](https://todayaiku.cn/skills/crypto-regime-analyzer.html): 加密货币市场状态打分：用免费、免 key 的 CoinGecko + Binance 资金费率数据，从 6 个维度算 0–100 综合分（100 = 风险偏好高）并给 posture 建议。
+- [daily-60s](https://todayaiku.cn/skills/daily-60s.html): 接 60s 免费公开接口：每日 60 秒读世界、微博/知乎/抖音热榜、油价金价汇率、天气、翻译等。要热点和行情快照时用。
+- [daily-focus-board](https://todayaiku.cn/skills/daily-focus-board.html): 从当天几件要事生成一张好看的 HTML 专注板（横项+可选计数目标），之后用户报告完成情况时你直接改 HTML 里的状态；是陪着干活用的，不是静态待办表。
+- [daily-prep](https://todayaiku.cn/skills/daily-prep.html): 取明天（或指定日期）的日程/会议，合并相关待办与近期话题，产出一份可直接看的准备文件（Markdown 或 HTML），并对紧张的一天给取舍建议。
+- [darwin-skill](https://todayaiku.cn/skills/darwin-skill.html): 给 SKILL.md 打分并像进化一样优化：脚本体检、真实跑一遍、盲评、只留有提升的改动、其余回滚。
+- [data-viz-discipline](https://todayaiku.cn/skills/data-viz-discipline.html): 图表设计前的判断层：先定结论与比较对象，再选图形、聚合方式、坐标轴、配色与标注；也用于评审已有图表。
+- [decision-journal](https://todayaiku.cn/skills/decision-journal.html): 在决定前预登记：把当时知道什么、有哪几个真选项、为什么选这个、给结果写概率与证伪条件；等结果出来再开卷对照，只问「当时信息下的过程好不好」。
+- [deep-paper-note](https://todayaiku.cn/skills/deep-paper-note.html): 单篇论文深度精读笔记：给标题/DOI/链接/arXiv ID/Zotero 条目或本地 PDF，产出结构化 Markdown 精读笔记并写入 Obsidian 风格的库（证据溯源、图表规划、质量校验）。
+- [deep-research](https://todayaiku.cn/skills/deep-research.html): 中文深度调研工作流（5 个子技能）：出调研大纲 → 补字段 → 补条目 → 深挖每条 → 写最终报告，JSON 中间产物带 schema 校验。
+- [diagram-design](https://todayaiku.cn/skills/diagram-design.html): 把文字说明做成一张可交付的 HTML/SVG 示意图：60 种图型参考、多套风格预设与模板，带自检脚本（无三方依赖）与 SVG 导出。
+- [doc-to-markdown](https://todayaiku.cn/skills/doc-to-markdown.html): 把 Word/PDF/PPT/HTML 转成能直接用的 Markdown：转换后跑后处理（pandoc 网格表、图片路径、CJK 强调空格、代码块、PDF 的 OCR 垃圾块与页眉页脚水印）。
+- [earnings-call-analysis](https://todayaiku.cn/skills/earnings-call-analysis.html): 财报电话会分析：把一份财报电话会纪要（录音转写或你贴的文本）拆成「管理层口径 → 关键数字 → 指引变化 → 分析师追问 → 回避的问题」并出要点清单。
+- [eli5](https://todayaiku.cn/skills/eli5.html): 把任何主题、代码、概念或报错按指定对象的水平讲明白：5 岁孩子、高中生、家长、面试官、高管都能听懂，并给类比、例子与下一步提问。
+- [email-drafter](https://todayaiku.cn/skills/email-drafter.html): 按收件人、目的和关系背景，起草或回复一封得体邮件；能参考你给的历史邮件样例贴近你的语气。
+- [email-triage](https://todayaiku.cn/skills/email-triage.html): 读取指定时间窗的收件，过滤掉通知/订阅/订单等噪音，只呈现「有人在等你」「要决策」「有时限」的邮件：谁、主题、他实际要什么、一句回信开头；并给分类计数。
+- [english-resources](https://todayaiku.cn/skills/english-resources.html): 把上游精选的英语学习资源清单按用途重排成一页导航：每个技能点给 2–3 个资源 + 每周练法。
+- [exam-ready](https://todayaiku.cn/skills/exam-ready.html): 按考试大纲逐条从你给的材料里提炼可直接用于答题的内容，不解释全貌，不补材料以外的东西；有考试时间限制时给取舍。
+- [excel-to-md](https://todayaiku.cn/skills/excel-to-md.html): 用自带 Python 脚本把 .xlsx 每个工作表转成 Markdown 文本，便于 AI 准确读数、汇总、取行；处理多文件时逐个转。
+- [excel-workflow](https://todayaiku.cn/skills/excel-workflow.html): 把 Excel/CSV 分析拆成串行步骤：读 → 看数据 → 清洗 → 筛选 → 统计 → 图 → 导出，每步有明确输出与检查点。
+- [explainer-video](https://todayaiku.cn/skills/explainer-video.html): N 秒解说视频：从一句话需求到可拍的脚本+分镜——钩子、痛点、怎么工作、证据、收尾，逐镜标时长/画面/旁白/屏幕文字，对齐口播。
+- [fact-checker](https://todayaiku.cn/skills/fact-checker.html): 把文稿拆成原子断言，按可核查性分类，逐条找证据并给「属实 / 存疑 / 错 / 无法核实」的结论，附改法。
+- [geo-cn](https://todayaiku.cn/skills/geo-cn.html): 外贸独立站 AI 搜索优化（GEO）· 国内篇：输入域名 → 体检 → 中文报告与优化清单；附国内 AI 爬虫/索引来源卡片与模板。
+- [geo-global](https://todayaiku.cn/skills/geo-global.html): 外贸独立站 AI 搜索优化（GEO）· 国外篇：输入域名 → 体检 → 中文报告与优化清单；附国外 AI 爬虫 UA 卡与模板。
+- [geo-sleuth](https://todayaiku.cn/skills/geo-sleuth.html): 给一张照片做「侦探」式推断：EXIF、OCR、反向搜图、路牌/车牌/文字/植被/建筑线索、日照影子角度、卫星与街景比对，结论带坐标、误差范围与置信等级。
+- [gift-finder](https://todayaiku.cn/skills/gift-finder.html): 基于对收件人的真实了解（性格、兴趣、最近的生活变化、共同的梗）给 3–5 个分层（心意/实用/惊喜）的送礼建议，每个配「为什么适合他」、价格档次与去哪类店买；并给一个保底选项。
+- [grammar-check](https://todayaiku.cn/skills/grammar-check.html): 以文字编辑视角做「诊断式」校对：指出现有文本里的语法错、逻辑跳跃、衔接断层与歧义，逐条给最小改动建议；不改作者语气、不整篇重写。
+- [graph](https://todayaiku.cn/skills/graph.html): 极简折线图动画（4 秒竖屏）：一条黑线自己画出来，大数字跟着线尖往上数，最后停在终值；可白底黑线或黑底白线。
+- [habit-builder](https://todayaiku.cn/skills/habit-builder.html): 用行为学方法设计一个具体习惯：极小起步版、时间地点与锚点、让好习惯更容易坏竞争更难、跟踪方式、以及预先写好的「漏了一天怎么办」。
+- [home-maintenance-calendar](https://todayaiku.cn/skills/home-maintenance-calendar.html): 为你的房型与气候定制一份按季度/月份的居家维护表：做什么、怎么做（一句）、多久一次、自己还是请人、以及高代价不该漏的几项。
+- [home-workout-builder](https://todayaiku.cn/skills/home-workout-builder.html): 按「结构先于动作」的思路给一份可在家里执行的周计划：每个训练日完整（热身-主体-放松）、给替代动作、每周如何加难度、安全提示。
+- [hook-extractor](https://todayaiku.cn/skills/hook-extractor.html): 拆解爆款钩子：给一段英文帖子正文，判 F1–F20 钩子公式、拆结构、出空模板，并按 2026 规则标出不建议照抄的写法。
+- [hot-radar](https://todayaiku.cn/skills/hot-radar.html): 多平台热榜雷达：一次抓取今日头条、百度、微博、知乎、抖音、B站热搜、澎湃、财联社、华尔街见闻、凤凰、贴吧共 11 个公开热榜，按你的关注词筛出相关热点，并与上次快照对比标出新增。
+- [huashu-design](https://todayaiku.cn/skills/huashu-design.html): 先出三个风格方向的 HTML 初稿，用户选定后一口气做完：页面/幻灯片/图，做完跑体检（可读性、对比度、溢出）与交付。
+- [humanizer](https://todayaiku.cn/skills/humanizer.html): 英文（含中英混排）文字去 AI 腔：清掉「不是 X 而是 Y」模板句、三连排比、破折号泛滥、空泛升华、客服式结尾和 AI 高频词，附一个可复查的体检脚本。
+- [hypothesis-generation](https://todayaiku.cn/skills/hypothesis-generation.html): 把想不清的科研问题变成可检验假设：证据边界内的科学问题、竞争解释、因果/相关主张、判别实验与预注册分析计划。
+- [i-have-adhd](https://todayaiku.cn/skills/i-have-adhd.html): 行动优先的输出风格：第一步放最前、多步任务编号、每轮复述进度、砍掉旁支、给具体时间估计、不客套。
+- [interview-prep](https://todayaiku.cn/skills/interview-prep.html): 把简历问穿的模拟面试：从简历与 JD 提取可验证的 Claim，一次一问、按证据追问，复盘缺口并安排弱项复练。
+- [javascript-animation](https://todayaiku.cn/skills/javascript-animation.html): 纯代码动画片：不用任何图片素材，每一帧都用 JS（Canvas/SVG/HTML）画出来——手绘风短片、动画故事、代码画的小电影。
+- [journaling-prompts](https://todayaiku.cn/skills/journaling-prompts.html): 给 5–8 个聚焦的日记题目（不是 50 个泛泛的问题），配套写多久、何时写、写完可以怎么用，并给每个题目预留深入追问；明确边界：这是自我梳理，不是治疗。
+- [jrtt-title](https://todayaiku.cn/skills/jrtt-title.html): 今日头条/微头条标题打磨：按数据冲击、认知颠覆、深度切入、情绪共鸣四类结构出标题，强制 22–30 字（硬上限 30），必须含真实数字或对比，避开过度词。
+- [kami](https://todayaiku.cn/skills/kami.html): 用 Kami 的排版模板和版式规则，把 Markdown 内容排成衬线字体、暖色纸底、墨蓝点缀的 HTML 文档，再导出 PDF；也带 SVG 图表。
+- [khazix](https://todayaiku.cn/skills/khazix.html): 卡兹克（Khazix）写作 + 横纵分析法深度研究：公众号长文按写作规范与质量检查成稿；产品或公司、概念、技术、人物用「纵轴历史 + 横轴对比 + 交汇判断」做万字级深度报告。
+- [language-learning-plan](https://todayaiku.cn/skills/language-learning-plan.html): 围绕用途（旅行/日常对话/工作/考试）和起点，给一份分阶段的语言学习计划：先学最常用的 300–800 词与核心句型、口语从第一周开始、每周节奏与复习方式。
+- [last30days](https://todayaiku.cn/skills/last30days.html): 近 30 天热点研究：拉 HN 与 GitHub 最近 30 天的讨论和新仓库，再用 WebSearch 补齐，按主题聚类并标不确定性。
+- [latex-posters](https://todayaiku.cn/skills/latex-posters.html): LaTeX 学术海报：beamerposter/tikzposter/baposter 选型、分栏排版、插图、排版检查与编译（需本机 LaTeX）。
+- [learn-from-materials](https://todayaiku.cn/skills/learn-from-materials.html): 把一份长材料拆成可追溯的学习单元（原文定位 → 解释 → 关系 → 自测），再生成带出处标注的学习页。
+- [lenny-skills](https://todayaiku.cn/skills/lenny-skills.html): 产品/职场/管理的实战方法集（取 14 个子技能）：职业转型、谈薪、定位、用户访谈、竞争战略、ICP、取舍评估、高风险决策、向上管理、OKR、时间精力、书面沟通、公开演讲、高管沟通。
+- [linkedin-post](https://todayaiku.cn/skills/linkedin-post.html): 把草稿或素材排成一条适合 LinkedIn 信息流的纯文本帖子：钩子首行、短段分节、Unicode 字重强调、留白与结尾互动句。
+- [literature-review](https://todayaiku.cn/skills/literature-review.html): 系统/范围/叙述式文献综述：用 PubMed、arXiv、bioRxiv、Semantic Scholar 等做可复现检索，筛文献、提取表格、出综述。
+- [logo-design](https://todayaiku.cn/skills/logo-design.html): 按资深品牌设计师的工作流设计标志：先定一个清晰概念，用几何网格画 SVG，过 16px/单色/反白/货架测试，再做光学修正与交付。
+- [lower-thirds](https://todayaiku.cn/skills/lower-thirds.html): 字幕条与电视包装：人名条、角标、订阅提醒、标题条这类叠加图形，逐帧用 JS 画在 canvas 上，输出带透明通道的 WebM（OBS/网页）或 ProRes 4444（剪辑软件）。
+- [map-route](https://todayaiku.cn/skills/map-route.html): 3D 地图路线动画：白色小城市、彩色路线自己画出来、镜头跟着走、红图钉弹落、ETA 卡片倒数。适合「从 A 到 B」「多快」「多远」这类信息。
+- [markdown-mermaid-writing](https://todayaiku.cn/skills/markdown-mermaid-writing.html): 写学术味的 Markdown 文档并画 Mermaid 图：流程、关系、时间线、schema，带语法参考与无障碍写法。
+- [market-breadth-analyzer](https://todayaiku.cn/skills/market-breadth-analyzer.html): 市场广度体检：用公开 CSV 的涨跌家数、新高新低、站上均线比例等 6 个分项算 0–100 健康分（100 = 健康）并给参与度解读。不要 API key。
+- [market-environment-analysis](https://todayaiku.cn/skills/market-environment-analysis.html): 全球市场环境扫描：美/欧/亚股市、外汇、商品、经济日历与风险偏好（risk-on / risk-off），用联网搜索取数并给板块强弱。
+- [market-news-analyst](https://todayaiku.cn/skills/market-news-analyst.html): 市场大新闻分析：回看近 10 天影响市场的新闻（美联储/欧央行、通胀与就业数据、地缘、财报与监管），说明市场怎么反应、对哪些板块有传导。
+- [market-research-reports](https://todayaiku.cn/skills/market-research-reports.html): 可追溯的市场研究报告：市场定义、客户证据、竞争格局、TAM/SAM/SOM 拆解、情景预测（假设驱动，每个数字带出处）。
+- [marketing-copy](https://todayaiku.cn/skills/marketing-copy.html): 营销文案手册：6 个子技能（文案、改稿、内容策略、营销心理、营销点子、邮件）按需取用，先诊断再动笔。
+- [meal-prep-os](https://todayaiku.cn/skills/meal-prep-os.html): 从冰箱现有食材出发，设计一烘两火 90 分钟能做完的组件备餐：基础+蛋白+酱汁分装，工作日按公式组合换口味；给采购清单、储藏与周四应对。
+- [meeting-minutes](https://todayaiku.cn/skills/meeting-minutes.html): 把 60 分钟以内内部会议的转录、记录或要点，整理成结构化会议纪要：结论先行、决定与待办分开、每条待办有负责人和期限。
+- [memory-review](https://todayaiku.cn/skills/memory-review.html): 给记忆目录做体检：逐条看是否还成立、被用到的次数、有无冲突或重复；给出晋升 / 保留 / 合并 / 删除四类建议，经确认后动手。
+- [minimalistic-graphics](https://todayaiku.cn/skills/minimalistic-graphics.html): 极简黑白线稿动画：细线台阶一级级升起、小白点一级级跳上去，到顶后绕它画一圈轨道，再换成第二行短字；顶部一行安静的小写文字。
+- [motion-art-direction](https://todayaiku.cn/skills/motion-art-direction.html): 动效美术指导：接一个视频/动效需求，定调性、节奏、动什么不动什么、镜头与转场语法，输出一份可执行的「动效语言」；先有方向再动手。
+- [motion-design](https://todayaiku.cn/skills/motion-design.html): 动效设计判断层：先问这个动效服务什么目的（反馈 / 品牌 / 叙事），再给时长、缓动曲线、编排与元素数量规则。
+- [nature-citation](https://todayaiku.cn/skills/nature-citation.html): 为文稿里的具体主张找 Nature/CNS 系文献支撑，做成「主张 → 来源」表，可导出到文献管理器。
+- [nature-experiment-log](https://todayaiku.cn/skills/nature-experiment-log.html): 标准化实验日志：图片、语音、文字都能记，产出带 YAML frontmatter 的 Markdown；可选同步到 Obsidian/飞书。
+- [nature-figure](https://todayaiku.cn/skills/nature-figure.html): 论文配图：用 Python/R 画多面板图、封面图，调字号/配色/分辨率到投稿级，可复用上游 style 规范。
+- [nature-literature-pipeline](https://todayaiku.cn/skills/nature-literature-pipeline.html): 自动文献发现流水线：多源检索→六维打分→精读→格式化投递→归档；可配每日定时跑。
+- [nature-paper-xray](https://todayaiku.cn/skills/nature-paper-xray.html): 精读单篇论文到「作者当初怎么走到这一步」：还原起点、赌注、关键设计，分清承重结构和装饰。
+- [nature-paper2ppt](https://todayaiku.cn/skills/nature-paper2ppt.html): 把论文或读书笔记做成中文组会/文献汇报 PPTX：带原文图、演讲备注、故事线。
+- [nature-polishing](https://todayaiku.cn/skills/nature-polishing.html): 只改语言不动事实：学术英文润色、学术翻译、压篇幅、顺手修 LaTeX 排版问题。
+- [nature-proposal-writer](https://todayaiku.cn/skills/nature-proposal-writer.html): 写/改/审研究计划、开题报告、基金申请书：按资助机构的逻辑组织目标、意义、方法、可行性与风险。
+- [nature-reader](https://todayaiku.cn/skills/nature-reader.html): 把一篇论文做成中英对照精读：段落对齐、图表、公式都在位，可按需只讲某一段或答一个问题。
+- [nature-response](https://todayaiku.cn/skills/nature-response.html): 写/审/改审稿回复：逐点回复、返修信、标注修改稿；对每条意见给「承认问题→做了什么→证据在哪」。
+- [nature-reviewer](https://todayaiku.cn/skills/nature-reviewer.html): 以审稿人视角做投稿前自审：意义、有效性、主要与次要意见，并给出该给的分级。
+- [nature-statistics](https://todayaiku.cn/skills/nature-statistics.html): 审稿级统计审查：实验单元、重复、不确定度、检验选择、图注里的统计写法，逐条挑错并给改法。
+- [nature-writing](https://todayaiku.cn/skills/nature-writing.html): 按作者已有证据起草或重构论文：章节、论证、首投材料；没有证据的部分它会追问而不是编。
+- [nuwa](https://todayaiku.cn/skills/nuwa.html): 女娲造人：输入人名/主题/模糊需求，自动调研 → 提炼思维框架 → 生成可运行的人物 Skill。
+- [obsidian-notes](https://todayaiku.cn/skills/obsidian-notes.html): Obsidian 笔记格式助手（3 个子技能）：Obsidian 风格 Markdown（wikilink、嵌入、callout、属性）、Bases 数据库视图、JSON Canvas 白板。
+- [options-strategy-advisor](https://todayaiku.cn/skills/options-strategy-advisor.html): 期权策略顾问 + 模拟器：用 Black-Scholes 理论定价算 Greeks，模拟备兑看涨、保护性看跌、价差、铁鹰等策略的盈亏与风险；没有 API key 就用你手填的价格与波动率。
+- [paper-lookup](https://todayaiku.cn/skills/paper-lookup.html): 多源查论文：跨 18 个学术源（PubMed、Europe PMC、arXiv、bioRxiv、OpenAlex 等）找文献、预印本、OA 全文与出处，带可复现的来源说明。
+- [papermorph](https://todayaiku.cn/skills/papermorph.html): 把故事/书稿做成可运行的静态 HTML 交互书：纸偶风格的画面、翻页/滚动叙事、地图式时间线、旁白脚本。
+- [photo-to-scanned-pdf](https://todayaiku.cn/skills/photo-to-scanned-pdf.html): 把手机拍的多页纸质文档（合同、收据、证书、手写笔记）处理成干净的 A4 扫描质 PDF，并可替换已有扫描件里的页。
+- [planning-with-files](https://todayaiku.cn/skills/planning-with-files.html): 把多步任务写成磁盘上的三份文件——task_plan.md、findings.md、progress.md——再动手做，中断后能接着来。
+- [portfolio-review](https://todayaiku.cn/skills/portfolio-review.html): 投资组合体检：给一份持仓清单（代码、成本、仓位、理由），从集中度、行业暴露、相关性、盈亏结构与「当初的理由还成立吗」逐条过一遍，给出 2–3 条调整方向（不是替你调）。
+- [position-sizer](https://todayaiku.cn/skills/position-sizer.html): 仓位计算器：按账户资金、入场价、止损价（或 ATR、胜率赔率）算能买几股、风险占比多少，含凯利公式与波动率缩放，纯本地标准库脚本。
+- [pptx-posters](https://todayaiku.cn/skills/pptx-posters.html): 用 python-pptx 生成可编辑、无宏的学术/会议海报 PPTX，或审已有 PPT：排版、可读性、图、字号。
+- [pre-mortem](https://todayaiku.cn/skills/pre-mortem.html): 对一份计划、产品或发布做「假设已失败」的结构化风险分析：列出失败原因、按可能性与杀伤力排序、分辨真风险与噪音，并给每项具体的提前动作与负责人建议。
+- [prompt-master](https://todayaiku.cn/skills/prompt-master.html): 把一句话想法写成可直接粘贴的生产级提示词：先确认目标 AI 工具，再按该工具的写法出稿；附 4 类框架与模板参考。
+- [reading-retention-system](https://todayaiku.cn/skills/reading-retention-system.html): 设计并当场执行「参与→抓取→提取→应用」的阅读留存系统：读前带 2–3 个问题，读中只记少数真观点（自己的话），读后用主动回忆检验，挑一个想法去用。
+- [research-grants](https://todayaiku.cn/skills/research-grants.html): 科研项目申请：按 NSF/NIH/DOE/DARPA/国科会等机构的评审要点写研究目标、方案、预算、影响与重新提交。
+- [resume-skills](https://todayaiku.cn/skills/resume-skills.html): 求职简历与面试工具箱（10 个子技能）：按 JD 改简历、写量化要点、ATS 优化、求职信、JD 拆解、薪资谈判、offer 对比、转行改写、LinkedIn 优化。
+- [scenario-analyzer](https://todayaiku.cn/skills/scenario-analyzer.html): 新闻情景推演：拿一条新闻标题做 18 个月推演——一阶/二阶/三阶影响、受益与受损的行业和股票、反面观点（critique），用两个角色（情景分析师 + 策略审阅者）互相挑刺。
+- [scholar-evaluation](https://todayaiku.cn/skills/scholar-evaluation.html): 按证据给学术作品做发展性评审：读方法论、证据与写作质量，按打分维度给分数和可操作改善意见（不用于评人）。
+- [scientific-brainstorming](https://todayaiku.cn/skills/scientific-brainstorming.html): 科研选题头脑风暴：先各自独立想→结构化讨论→显式列假定→比较评估→唱反调→留决策日志。
+- [scientific-critical-thinking](https://todayaiku.cn/skills/scientific-critical-thinking.html): 科学审辨：拆实验设计是否成立、偏倚与混杂、统计解读、证据分级（GRADE / Cochrane RoB），也适合当教学框架用。
+- [scientific-slides](https://todayaiku.cn/skills/scientific-slides.html): 做学术演讲/答辩/组会幻灯片：故事线、每页结构与讲稿时长（PPTX 由用户或本地上游工具生成）。
+- [scientific-visualization](https://todayaiku.cn/skills/scientific-visualization.html): 出版级科研图：Matplotlib/Seaborn/Plotly 规范（多面板、误差线、色盲友好、字号、导出），同时审你已有的图。
+- [scientific-writing](https://todayaiku.cn/skills/scientific-writing.html): 写/改/审科研稿件与报告：每条主张挂证据来源，对照报告规范（CONSORT/PRISMA/STROBE 等）逐项检查，保持前后一致。
+- [sector-analyst](https://todayaiku.cn/skills/sector-analyst.html): 板块轮动分析：从公开的板块上涨趋势 CSV 数据判断当前处于周期哪个阶段、哪些板块领涨/补跌，也可以贴板块图补充。不要 API key。
+- [skillspector](https://todayaiku.cn/skills/skillspector.html): 装外部技能、插件、开源 Skill 前的安检：调本地 SkillSpector 做静态扫描，把风险分、等级、规则编号和文件行号整理成简明结论，再结合人工读源码给出 APPROVE / CAUTION / REJECT。
+- [sleep-reset-plan](https://todayaiku.cn/skills/sleep-reset-plan.html): 按「好睡眠在白天建」的思路，先找出干扰（屏幕、咖啡因时点、作息飘、房间温度/光、压力），再给一份 1–2 周可执行的调回计划：起床/见光/咖啡因截止/睡前流程/环境调整/躺不着时的规则；明确说持续失眠要看医生。
+- [social-card](https://todayaiku.cn/skills/social-card.html): 按归藏的瑞士国际主义 / 杂志风设计系统，给一组 HTML 模板和设计规则，用来产出小红书、公众号封面等社交图。
+- [stick-figure](https://todayaiku.cn/skills/stick-figure.html): 火柴人解说短片（9:16 竖屏，30–45 秒）：由一个问题出发，用代码画一个亮色卡通世界——粗描边的大白头火柴人、夸张表情、小写两词字幕、连续运镜与甩镜转场。本版给的是风格与分镜规范。
+- [stock-valuation](https://todayaiku.cn/skills/stock-valuation.html): 美股估值：用收入/利润/EPS 增速、利润率趋势、DCF 三层逻辑估一个合理区间——假设与敏感性要写出来，结论是「贵 / 合理 / 低估」加一句为什么。
+- [story-review](https://todayaiku.cn/skills/story-review.html): 网文/短篇总编审稿（只诊不改）：查卖点与毒点、首屏滑走、人物 OOC、跨章一致性，给 Top 3–5 改稿清单。
+- [study-notes-synthesizer](https://todayaiku.cn/skills/study-notes-synthesizer.html): 把乱的课程材料合成一份以「能回忆」为目标的学习稿：用文字讲清核心概念及其依赖、指出哪两个概念容易混、给定义/应用/比较三层自测题，并诚实列出笔记里明显缺的部分。
+- [subtitle-quote-image](https://todayaiku.cn/skills/subtitle-quote-image.html): 给本地视频做字幕金句图：定位时间点 → 精确取帧 → 紧凑裁切 → 拼图 → 逐张质检；两种模式分开：原生字幕截图 / 脚本字幕绘制。
+- [talking-head-b-roll](https://todayaiku.cn/skills/talking-head-b-roll.html): 口播 B-roll：给一段口播视频，按转写逐句判断——哪里继续露脸、哪里叠图形、哪里全屏图形；图形内容从「他真正说的数字与对比」来画。逐词对齐。
+- [task-observer](https://todayaiku.cn/skills/task-observer.html): 每次多步任务里的纠正、重复做法、判断，先落成结构化的观察（编号、出处、类型），不立刻改技能；同一主题积累后走批准再改。
+- [teach](https://todayaiku.cn/skills/teach.html): 多会话学习工作区：把当前目录当「教学空间」，维护使命（MISSION）、学习记录（LEARNING-RECORD）、资源（RESOURCES）三类状态文件，每节课推进一小步、留下可检验的作业。
+- [tech-doc-style](https://todayaiku.cn/skills/tech-doc-style.html): 中文技术文档与产品文案规范（Fenng）：写/改/审中文技术文档、API 说明、操作手册、界面文案；去 AI 味、保留作者口吻与机器可读标识；附结构检查与排版体检脚本。
+- [technical-job-search](https://todayaiku.cn/skills/technical-job-search.html): 技术岗求职中的五个离散任务：JD 分析、简历定向调整、求职信、offer 评估、跟进邮件；每次只做一个任务。
+- [trade-performance-coach](https://todayaiku.cn/skills/trade-performance-coach.html): 交易复盘教练：对已平仓交易做过程复盘——是否守规则、止损/仓位纪律、执行质量、行为模式（报复性交易、追高、移动止损等），按证据指出 1–2 个最该改的毛病。
+- [trade-postmortem](https://todayaiku.cn/skills/trade-postmortem.html): 单笔交易复盘：把一笔已结束的交易从头到尾拆开——当时的信息、买入理由、风险回报、入场时机、执行偏差、离场决定、下次怎么改，形成一篇可回看的复盘卡。
+- [trader-alerts](https://todayaiku.cn/skills/trader-alerts.html): 价格提醒：由交易计划一次生成三条提醒（止损、目标、收盘前平仓），也能设上穿/下穿/涨跌幅报警和纽交所开盘铃；自带 2026/2027 假日与 13:00 提前收盘，纽约时间自动换算，拉 Yahoo/Stooq 免费延迟报价。
+- [trader-analyst](https://todayaiku.cn/skills/trader-analyst.html): 财报分析员：从 SEC EDGAR 读公司 10-Q/10-K 的 XBRL 数字（营收、毛利/营业/净利率、净利、摊薄 EPS），逐季对比去年同期并算 TTM；贴一份电话会纪要时也能读。
+- [trader-budget](https://todayaiku.cn/skills/trader-budget.html): 仓位预算：按「单笔最大亏损、仓位上限、单笔最大金额、留足现金缓冲」四个天花板，算出最多能买几股，并指出是哪条限额卡住的；生成 bracket 单（入场/止损/止盈）草稿，不提交。
+- [trader-entry](https://todayaiku.cn/skills/trader-entry.html): 入场计时器：用免费的 Yahoo 1 分钟/5 分钟 K 线建开盘区间（默认开盘 15 分钟），等第一根收盘站上区间高点（或你给的价位）时提示「可以进了」；只做多，从不下单。
+- [trader-exit](https://todayaiku.cn/skills/trader-exit.html): 出场规划：进场前先定止损与目标。止损默认放开盘区间中点（也可区间低点/指定价/百分比/ATR 倍数），目标默认 2R；止损在入场之上或太窄扛不住点差会直接拒绝。
+- [trader-memory-core](https://todayaiku.cn/skills/trader-memory-core.html): 交易论点账本：把每个想法从「筛选出来的候选」→「已建仓」→「已平仓」跟踪到底，记仓位与到期日，平仓后出复盘（盈亏、MAE/MFE、错在哪）；本地 JSON 存储。
+- [trader-news](https://todayaiku.cn/skills/trader-news.html): 个股新闻监控：按自选股抓 Yahoo Finance 标题 + SEC EDGAR 的 8-K（财报、换帅、并购、重述、破产），只显示上次检查之后的新消息，并用涨跌幅度说明它动了多少。
+- [trader-pelosi](https://todayaiku.cn/skills/trader-pelosi.html): 议员持仓追踪：读美国众议院书记官公开的定期交易报告（PTR）PDF，转成结构化表格（谁、本人/配偶、股票与代码、买卖、期权行权价与到期、交易日期、金额区间、披露延迟天数），有新文件就提示。
+- [trader-risk](https://todayaiku.cn/skills/trader-risk.html): 风控经理：下单前用你自己的限额逐条核对一笔交易——必须有止损、止损处亏损 ≤ 单笔最大亏损、盈亏比达标、当日总风险 ≤ 日亏损上限、交易次数与时段限制等，输出 PASS 或 BLOCK 并记录。
+- [trader-scanner](https://todayaiku.cn/skills/trader-scanner.html): 图表扫描器：从 Nasdaq Trader 的股票清单出发，用 Yahoo 免费 K 线跑盘前日线扫描（20 日收盘新高突破、牛旗、收复 20 日线、超卖、超卖反弹）和盘中 5 分钟开盘区间突破扫描，产出 watchlist。
+- [trader-timemachine](https://todayaiku.cn/skills/trader-timemachine.html): 交易时光机：用该股最近 60 天的 5 分钟 K 线，把一笔计划（入场/止损/目标）回放 10,000 次并重演历史上每次同形态，给出先到目标、先到止损、收盘都没到的概率与平均 R。
+- [translate-book](https://todayaiku.cn/skills/translate-book.html): 整本书翻译流水线：把 PDF/DOCX/EPUB/Markdown 切成带上下文的块，逐块翻译，再合并回 EPUB/PDF/HTML（可选双语对照）。
+- [trip-planner](https://todayaiku.cn/skills/trip-planner.html): 按真实节奏排一份可执行的行程：每天按区域聚集少折返、每天 2–4 个主项 + 留白、标需预约/售罄风险、给行李与预算范围，并写明哪些要临行前再查。
+- [tutor](https://todayaiku.cn/skills/tutor.html): 互动测验导师：诊断测评 → 专题学习/复习 → 针对薄弱点重练 → 看学习进度面板，配套 `tutor-setup` 初始化学习库。
+- [ui-ux-pro-max](https://todayaiku.cn/skills/ui-ux-pro-max.html): 离线 UI/UX 设计知识库：80+ 风格、194 个产品配色、74 组字体、141 条 UX 规范、105 个图标、23 个技术栈规范，用本地 CSV 检索，不用 API Key。
+- [unlazy](https://todayaiku.cn/skills/unlazy.html): 防半途而废的完成度纪律：动手前先写验收闸门（GATES.md），用「深度树」拆任务，只跑被批准的命令，按证据核对后才许报完成；随附 gate-check / gate-lint 等 node 脚本。
+- [us-stock-analysis](https://todayaiku.cn/skills/us-stock-analysis.html): 美股个股综合分析：基本面（财务指标、生意质量、估值）、技术面（指标、形态、支撑阻力）、同业对比，最后生成一份投资分析报告。
+- [venue-templates](https://todayaiku.cn/skills/venue-templates.html): 按期刊/会议拿投稿格式要求：选模板、核当前作者指南、生成/修剪 LaTeX 脚手架、检查字数/图数/格式。
+- [vox](https://todayaiku.cn/skills/vox.html): Vox 风剪纸拼贴解说镜头：真实桌面、折叠纸质地图、黑白半调剪报带白剪边、黄/红毛线、粗标签条与高亮划过的衬线大标题，定格动画式移动。
+- [wechat-review](https://todayaiku.cn/skills/wechat-review.html): 给公众号文章做发布前审查，按清单逐项过：红线词、错别字、标题党、AI 腔、结构和格式，最后给修改清单。
+- [weekly-performance-digest](https://todayaiku.cn/skills/weekly-performance-digest.html): 每周战绩速览：从 trader-memory-core 已平仓记录生成周报——胜率、期望值、盈亏因子、R 倍数、MAE/MFE，以及按来源/离场原因/论点类型/板块的胜负模式。纯本地计算。
+- [weekly-review](https://todayaiku.cn/skills/weekly-review.html): 按 David Allen 的周复盘三阶段走：清空收件箱与脑子、过行动清单与日历、再看创造性。三个本地脚本分别做：扫描未闭环、承诺健康分（0–100）、复盘门槛（没做完五步不许标 COMPLETE）。
+- [x-post-reader](https://todayaiku.cn/skills/x-post-reader.html): 只给一条 X/推特链接或帖子 ID，就能读出原帖全文、转评赞数据、长推串和回复；也能看 X trending 榜。不登录、不要 key。
+- [x-read](https://todayaiku.cn/skills/x-read.html): 免登录、免 API Key，只读读取 X（Twitter）公开内容：单帖全文、评论区、作者整串、账号时间线、趋势榜，也能读 X 长文（Article）和配图。
+- [xhs-carousel](https://todayaiku.cn/skills/xhs-carousel.html): 把文章、笔记或想法拆成 5–9 页小红书 3:4 卡片：先出分镜表，再用 HTML/CSS 母版排版，输出每页的 PNG。
+- [yichen-research](https://todayaiku.cn/skills/yichen-research.html): 六类调研的通用方法：竞品、产品、行业、品牌舆情、内容分析、用户研究。先定义问题→拆维度→找公开证据→交叉验证→出带来源的结论。
+- [youtube-script](https://todayaiku.cn/skills/youtube-script.html): YouTube 视频全流程助手（11 个子技能）：从选题、脚本与前 15 秒钩子（21 条公式打分）、节奏与留存、剪辑方案、章节、标题简介 SEO、封面打包、复审到短视频切片。
+- [yuwen-publish-precheck](https://todayaiku.cn/skills/yuwen-publish-precheck.html): 国内自媒体发布前风险自审：审口播稿、文章、图文笔记、字幕、封面能不能发抖音/小红书/微信视频号，给出具体位置、依据和可直接替换的改稿。
+- [zhangxuefeng](https://todayaiku.cn/skills/zhangxuefeng.html): 张雪峰视角的思维顾问：基于其著作、采访、语录与决策记录提炼的心智模型与表达方式，用来分析教育选择、职业规划、专业选择与阶层流动问题。

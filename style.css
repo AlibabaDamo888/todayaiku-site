@@ -1,0 +1,23 @@
+/* todayaiku.cn 极简纯文字样式：无图片、无 JS、无外部字体 */
+:root { color-scheme: light dark; }
+body { max-width: 44rem; margin: 0 auto; padding: 1.5rem 1rem 3rem;
+  font: 16px/1.75 -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+        "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  color: #1b1b1b; background: #fff; word-break: break-word; }
+@media (prefers-color-scheme: dark) {
+  body { color: #d6d6d6; background: #151515; }
+  a { color: #8ab4f8; }
+  .muted, .meta { color: #999; }
+  code { background: #222; }
+}
+a { color: #0b57d0; text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1 { font-size: 1.5rem; line-height: 1.35; margin: .25rem 0 .75rem; }
+h2 { font-size: 1.1rem; margin: 2rem 0 .5rem; }
+p { margin: .5rem 0; }
+ul { margin: .5rem 0; padding-left: 1.25rem; }
+li { margin: .3rem 0; }
+.line { margin: .55rem 0; }
+.meta, .muted { color: #555; }
+.small { font-size: .92rem; }
+code { font-size: .9em; background: #f2f2f2; padding: .05em .3em; border-radius: 2px; word-break: break-all; }

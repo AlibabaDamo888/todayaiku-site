@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>caption-qa · todayaiku.cn</title>
+<meta name="description" content="选对标准后逐条字幕量四项指标（CPS、每行字符数、行数、停留时长、间隔），输出不合格条目清单；脚本 `scripts/check_captions.py` 可本地跑、可进 CI。">
+<link rel="canonical" href="https://todayaiku.cn/skills/caption-qa.html">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"caption-qa","description":"选对标准后逐条字幕量四项指标（CPS、每行字符数、行数、停留时长、间隔），输出不合格条目清单；脚本 `scripts/check_captions.py` 可本地跑、可进 CI。","url":"https://todayaiku.cn/skills/caption-qa.html","codeRepository":"https://github.com/AlibabaDamo888/today-caption-qa","applicationCategory":"DeveloperApplication","operatingSystem":"Today (todayai.cn)","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},"license":"https://github.com/AlibabaDamo888/today-caption-qa/blob/main/LICENSE"}</script>
+</head>
+<body>
+<h1>caption-qa</h1>
+<p class="line"><strong>这是什么：</strong>选对标准后逐条字幕量四项指标（CPS、每行字符数、行数、停留时长、间隔），输出不合格条目清单；脚本 <code>scripts/check_captions.py</code> 可本地跑、可进 CI。</p>
+<p class="line"><strong>什么时候用：</strong>有 .srt/.vtt，想知道能不能过审/是否太快；平台拒收字幕要排查；要批量检查或 CI 卡口。</p>
+<p class="line"><strong>不适用：</strong>字幕翻译、打轴、重新生成；样式（斜体、位置、说话人标注）审查。</p>
+<p class="meta">GitHub 仓库：<a href="https://github.com/AlibabaDamo888/today-caption-qa">AlibabaDamo888/today-caption-qa</a> · 类别：<a href="../category/media.html">做视频和设计</a> · 标签：第四批</p>
+<ul class="small">
+<li>安装：<code>git clone https://github.com/AlibabaDamo888/today-caption-qa.git ~/.today/skills/user/caption-qa</code></li>
+<li>输入：一个或多个 .srt / .vtt 文件；可选：目标标准（默认 Netflix 英文成人节目）</li>
+<li>输出：每条不合格字幕的问题列表 + 通过条数；退出码 0/1 可用于 CI</li>
+<li>运行：Python 3 标准库</li>
+<li>常见说法：帮我查一下这个字幕、字幕太快了怎么办、检查 srt 符不符合 Netflix 标准</li>
+<li>来源：改自 <a href="https://github.com/github/awesome-copilot">github/awesome-copilot</a>（42,499 ★ · MIT）</li>
+<li>完整说明：<a href="https://github.com/AlibabaDamo888/today-caption-qa/blob/main/README.md">仓库 README</a> · <a href="https://github.com/AlibabaDamo888/today-caption-qa/blob/main/SKILL.md">SKILL.md</a></li>
+</ul>
+<p class="small"><a href="../index.html">← todayaiku.cn 全部技能</a></p>
+</body>
+</html>
