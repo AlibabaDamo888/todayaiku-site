@@ -58,3 +58,5 @@ footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--line
 .forum-list a .forum-title { font-weight: 600; font-size: 1rem; }
 .forum-list a:hover { text-decoration: none; }
 .forum-list a:hover .forum-title { text-decoration: underline; }
+#forum-replies-label { margin: .9rem 0 .1rem; }
+#forum-replies .forum-title { font-weight: 500; font-size: .95rem; }
