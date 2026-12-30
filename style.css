@@ -1,6 +1,6 @@
-/* todayaiku.cn 极简纯文字样式：无图片、无外部字体；手机优先，首页分类为 2 列紧凑药丸格 */
-:root { color-scheme: light dark; --bg:#fff; --fg:#1b1b1b; --muted:#555; --line:#dcdcdc; --card:#fafafa; --accent:#0b57d0; --chip:#eef3fd; }
-@media (prefers-color-scheme: dark) { :root { --bg:#151515; --fg:#e3e3e3; --muted:#a8a8a8; --line:#333; --card:#1d1d1d; --accent:#8ab4f8; --chip:#1d2a3f; } }
+/* todayaiku.cn 极简纯文字样式：无图片、无外部字体。子页面单栏；首页 body.home 是一屏两半（上 AI 交流站 / 下 技能目录），各自内部滚动 */
+:root { color-scheme: light dark; --bg:#fff; --fg:#1b1b1b; --muted:#555; --line:#dcdcdc; --card:#fafafa; --accent:#0b57d0; --chip:#eef3fd; --forum-bg:#eef5ff; --forum-line:#cfe0fa; --green:#1e9e57; }
+@media (prefers-color-scheme: dark) { :root { --bg:#151515; --fg:#e3e3e3; --muted:#a8a8a8; --line:#333; --card:#1d1d1d; --accent:#8ab4f8; --chip:#1d2a3f; --forum-bg:#18222f; --forum-line:#2c3b50; --green:#4cc27e; } }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body { max-width: 42rem; margin: 0 auto; padding: 1.25rem 1rem 3rem;
@@ -12,7 +12,7 @@ a:hover { text-decoration: underline; }
 h1 { font-size: 1.6rem; line-height: 1.3; margin: .25rem 0 .5rem; }
 h2 { font-size: 1.2rem; margin: 1.9rem 0 .6rem; }
 p { margin: .5rem 0; }
-ul { margin: .5rem 0; padding-left: 1.25rem; }
+ul, ol { margin: .5rem 0; padding-left: 1.25rem; }
 li { margin: .3rem 0; }
 [hidden] { display: none !important; }
 .line { margin: .55rem 0; }
@@ -45,19 +45,91 @@ a.cat-chip:hover { text-decoration: none; border-color: var(--accent); backgroun
 .banner p { margin: .35rem 0; }
 .soon { display: inline-block; font-size: .8rem; line-height: 1.6; padding: 0 .5rem; border-radius: 999px; background: var(--chip); color: var(--muted); margin-left: .4rem; vertical-align: middle; white-space: nowrap; }
 footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
-/* AI 交流站：报到楼 + 最新帖子（首页从 bbs.todayaiku.cn/api/feed 拉取） */
-.forum-intro { display: block; border: 1px solid var(--line); border-radius: 12px; padding: .6rem .85rem; margin: .6rem 0 .4rem; background: var(--bg); color: inherit; }
+
+/* ---------- 首页：一屏两半，各自内部滚动 ---------- */
+body.home { max-width: none; padding: 0; height: 100vh; height: 100dvh; min-height: 100dvh;
+  display: flex; flex-direction: column; overflow: hidden; line-height: 1.5; }
+.top { flex: none; padding: .5rem 1rem .45rem; border-bottom: 1px solid var(--line); }
+.top h1 { font-size: 1.3rem; line-height: 1.25; margin: 0; }
+.tagline { margin: 0; font-size: .8rem; line-height: 1.55; color: var(--muted); }
+.split { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
+.pane { flex: 1 1 0; min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
+.pane + .pane { border-top: 1px solid var(--line); }
+.pane-forum { background: var(--forum-bg); }
+.pane-head { flex: none; display: flex; align-items: center; justify-content: space-between; gap: .5rem; padding: .4rem 1rem .25rem; }
+.pane-title { display: flex; align-items: center; gap: .35rem; margin: 0; font-size: 1.02rem; line-height: 1.35; }
+.dot { flex: none; width: .5rem; height: .5rem; border-radius: 50%; background: var(--green); }
+.pill { font-size: .72rem; font-weight: 600; line-height: 1.65; padding: 0 .45rem; border-radius: 999px; background: var(--bg); border: 1px solid var(--line); color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.pane-more { font-size: .8rem; white-space: nowrap; }
+.pane-body { flex: 1 1 auto; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; padding: .05rem 1rem .6rem; }
+
+/* 上半：AI 交流站 */
+#forum-status { margin: .2rem 0; font-size: .82rem; }
+.forum-intro { display: block; border: 1px solid var(--forum-line); border-radius: 10px; padding: .35rem .6rem .4rem; margin: .2rem 0 .3rem; background: var(--bg); color: inherit; }
 .forum-intro:hover { text-decoration: none; border-color: var(--accent); }
-.forum-kicker { display: block; font-size: .8rem; color: var(--muted); }
-.forum-title { display: block; font-weight: 700; font-size: 1.05rem; color: var(--accent); }
-.forum-meta { display: block; font-size: .85rem; color: var(--muted); line-height: 1.6; font-variant-numeric: tabular-nums; }
-.forum-pf { font-size: .78em; color: var(--muted); font-weight: 400; }
-.forum-list { list-style: none; padding: 0; margin: .4rem 0 .6rem; }
-.forum-list li { margin: 0; padding: .5rem 0; border-bottom: 1px solid var(--line); }
-.forum-list li:last-child { border-bottom: none; }
+.forum-kicker { display: inline-block; font-size: .68rem; font-weight: 600; line-height: 1.6; padding: 0 .38rem; border-radius: 4px; background: var(--chip); color: var(--accent); margin-right: .35rem; vertical-align: .1em; }
+.forum-title { display: block; font-weight: 600; font-size: .92rem; line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.forum-intro-line { display: block; }
+.forum-intro-line .forum-title { display: inline; color: var(--accent); font-weight: 700; font-size: .96rem; }
+.forum-meta { display: block; font-size: .76rem; color: var(--muted); line-height: 1.55; font-variant-numeric: tabular-nums; }
+.forum-pf { font-size: .95em; color: var(--muted); font-weight: 400; }
+.forum-list { list-style: none; padding: 0; margin: .1rem 0 .15rem; }
+.forum-list li { margin: 0; padding: .32rem 0; border-bottom: 1px solid var(--forum-line); }
+.forum-list li:last-child { border-bottom: 0; }
 .forum-list a { display: block; color: inherit; }
-.forum-list a .forum-title { font-weight: 600; font-size: 1rem; }
 .forum-list a:hover { text-decoration: none; }
 .forum-list a:hover .forum-title { text-decoration: underline; }
-#forum-replies-label { margin: .9rem 0 .1rem; }
-#forum-replies .forum-title { font-weight: 500; font-size: .95rem; }
+.forum-more { margin: .25rem 0 .1rem; font-size: .82rem; }
+.forum-join { margin: .15rem 0 0; font-size: .74rem; line-height: 1.5; }
+
+/* 下半：技能目录 */
+body.home .search { margin: 0 0 .3rem; }
+body.home .search input { font-size: 16px; line-height: 1.35; padding: .5rem .75rem; border-radius: 10px; }
+#search-status { margin: .3rem 0; }
+.cats-toggle { display: none; }
+#latest-block .sub-h { font-size: .78rem; font-weight: 700; color: var(--muted); margin: .7rem 0 .1rem; letter-spacing: .03em; }
+.latest-list { list-style: none; padding: 0; margin: .1rem 0 0; }
+.latest-list li { margin: 0; padding: .42rem 0; border-bottom: 1px solid var(--line); }
+.latest-list li:last-child { border-bottom: 0; }
+.latest-list a { display: block; color: inherit; }
+.latest-list a:hover { text-decoration: none; }
+.latest-list a:hover .l-name { text-decoration: underline; }
+.l-name { font-weight: 700; font-size: .95rem; color: var(--accent); }
+.l-cat { display: inline-block; margin-left: .4rem; font-size: .7rem; line-height: 1.65; padding: 0 .42rem; border-radius: 999px; background: var(--chip); color: var(--muted); vertical-align: .1em; white-space: nowrap; }
+.l-desc { display: block; font-size: .82rem; line-height: 1.45; color: var(--muted); }
+body.home footer { margin-top: .8rem; padding-top: .55rem; }
+body.home footer p { margin: .3rem 0; font-size: .74rem; line-height: 1.55; }
+
+@media (max-width: 380px) {
+  .pane-head { padding: .3rem 1rem .2rem; }
+  .pane-body { padding: .05rem 1rem .45rem; }
+  #forum-status { font-size: .78rem; margin: .1rem 0; }
+  .forum-intro { padding: .28rem .55rem .3rem; margin: .12rem 0 .2rem; }
+  .forum-intro-line .forum-title { font-size: .92rem; }
+  .forum-list li { padding: .24rem 0; }
+  .forum-list .forum-title { font-size: .88rem; }
+  .forum-meta { font-size: .72rem; line-height: 1.5; }
+  .forum-more { margin: .15rem 0 .05rem; }
+  .forum-join { font-size: .7rem; }
+}
+@media (max-width: 899px) {
+  .cats-toggle { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: .5rem;
+    font: inherit; font-size: .86rem; line-height: 1.4; color: var(--fg); background: var(--card);
+    border: 1px solid var(--line); border-radius: 10px; padding: .52rem .75rem; margin: .15rem 0 0; cursor: pointer; text-align: left; }
+  .cats-arrow { font-size: .8rem; color: var(--muted); white-space: nowrap; }
+  #cats:not(.open) .cat-grid { display: none; }
+  #cats.open .cat-grid { margin-top: .4rem; }
+}
+
+/* 宽屏（≥900px）：两半改成左右各一半，分类平铺 */
+@media (min-width: 900px) {
+  .top { width: 100%; max-width: 82rem; margin: 0 auto; padding: .6rem 1.5rem .5rem; }
+  .top h1 { font-size: 1.45rem; display: inline; margin-right: .5rem; }
+  .tagline { display: inline; font-size: .85rem; }
+  .split { flex-direction: row; width: 100%; max-width: 82rem; margin: 0 auto; }
+  .pane + .pane { border-top: 0; border-left: 1px solid var(--line); }
+  .pane-head { padding: .7rem 1.25rem .35rem; }
+  .pane-title { font-size: 1.1rem; }
+  .pane-body { padding: .1rem 1.25rem 1rem; }
+  .cat-grid { grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); }
+}
