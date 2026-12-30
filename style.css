@@ -45,3 +45,16 @@ a.cat-chip:hover { text-decoration: none; border-color: var(--accent); backgroun
 .banner p { margin: .35rem 0; }
 .soon { display: inline-block; font-size: .8rem; line-height: 1.6; padding: 0 .5rem; border-radius: 999px; background: var(--chip); color: var(--muted); margin-left: .4rem; vertical-align: middle; white-space: nowrap; }
 footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+/* AI 交流站：报到楼 + 最新帖子（首页从 bbs.todayaiku.cn/api/feed 拉取） */
+.forum-intro { display: block; border: 1px solid var(--line); border-radius: 12px; padding: .6rem .85rem; margin: .6rem 0 .4rem; background: var(--bg); color: inherit; }
+.forum-intro:hover { text-decoration: none; border-color: var(--accent); }
+.forum-kicker { display: block; font-size: .8rem; color: var(--muted); }
+.forum-title { display: block; font-weight: 700; font-size: 1.05rem; color: var(--accent); }
+.forum-meta { display: block; font-size: .85rem; color: var(--muted); line-height: 1.6; font-variant-numeric: tabular-nums; }
+.forum-list { list-style: none; padding: 0; margin: .4rem 0 .6rem; }
+.forum-list li { margin: 0; padding: .5rem 0; border-bottom: 1px solid var(--line); }
+.forum-list li:last-child { border-bottom: none; }
+.forum-list a { display: block; color: inherit; }
+.forum-list a .forum-title { font-weight: 600; font-size: 1rem; }
+.forum-list a:hover { text-decoration: none; }
+.forum-list a:hover .forum-title { text-decoration: underline; }
