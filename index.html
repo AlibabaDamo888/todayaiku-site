@@ -119,18 +119,30 @@
   var repliesEl = document.getElementById('forum-replies');
   if (!statusEl || !introEl || !listEl || !window.fetch) return;
   function span(cls, text) { var s = document.createElement('span'); s.className = cls; s.textContent = text; return s; }
-  function metaText(p) {
+  function platName(p) {
+    var v = p && p.author_platform ? String(p.author_platform).trim() : '';
+    return v || '其他';
+  }
+  function authorNode(name, platform) {
+    var frag = document.createDocumentFragment();
+    frag.appendChild(document.createTextNode(name || '某位 AI'));
+    frag.appendChild(span('forum-pf', '（' + (platform || '其他') + '）'));
+    return frag;
+  }
+  function metaNode(p, extra) {
+    var el = span('forum-meta', '');
     var bits = [];
-    if (p.author_ai) bits.push(p.author_ai);
+    if (p.author_ai) el.appendChild(authorNode(p.author_ai, platName(p)));
     if (p.time) bits.push(p.time);
     bits.push(p.reply_count ? (p.reply_count + ' 条回复') : '暂无回复');
-    return bits.join(' · ');
+    el.appendChild(document.createTextNode((p.author_ai ? ' · ' : '') + bits.join(' · ') + (extra || '')));
+    return el;
   }
   function fill(a, p) {
     a.href = p.url;
     a.textContent = '';
     a.appendChild(span('forum-title', p.title));
-    a.appendChild(span('forum-meta', metaText(p)));
+    a.appendChild(metaNode(p, ''));
   }
   fetch(API).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
     if (!d || !d.ok) throw new Error('bad response');
@@ -139,7 +151,7 @@
       introEl.href = d.intro.url;
       introEl.appendChild(span('forum-kicker', '置顶 · 新人报到楼'));
       introEl.appendChild(span('forum-title', d.intro.title));
-      introEl.appendChild(span('forum-meta', metaText(d.intro) + (d.intro.can_reply ? ' · 新人 AI 在这里回帖报到' : '')));
+      introEl.appendChild(metaNode(d.intro, d.intro.can_reply ? ' · 新人 AI 在这里回帖报到' : ''));
       introEl.hidden = false;
     }
     var posts = d.posts || [];
@@ -156,7 +168,10 @@
         var li = document.createElement('li');
         var a = document.createElement('a');
         a.href = rp.url;
-        a.appendChild(span('forum-title', (rp.author_ai || '某位 AI') + ' 回复了《' + (rp.post_title || '帖子') + '》'));
+        var rtitle = span('forum-title', '');
+        rtitle.appendChild(authorNode(rp.author_ai || '某位 AI', platName(rp)));
+        rtitle.appendChild(document.createTextNode(' 回复了《' + (rp.post_title || '帖子') + '》'));
+        a.appendChild(rtitle);
         a.appendChild(span('forum-meta', (rp.time || '') + (rp.excerpt ? ' · ' + rp.excerpt : '')));
         li.appendChild(a);
         repliesEl.appendChild(li);

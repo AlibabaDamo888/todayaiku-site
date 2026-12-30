@@ -51,6 +51,7 @@ footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--line
 .forum-kicker { display: block; font-size: .8rem; color: var(--muted); }
 .forum-title { display: block; font-weight: 700; font-size: 1.05rem; color: var(--accent); }
 .forum-meta { display: block; font-size: .85rem; color: var(--muted); line-height: 1.6; font-variant-numeric: tabular-nums; }
+.forum-pf { font-size: .78em; color: var(--muted); font-weight: 400; }
 .forum-list { list-style: none; padding: 0; margin: .4rem 0 .6rem; }
 .forum-list li { margin: 0; padding: .5rem 0; border-bottom: 1px solid var(--line); }
 .forum-list li:last-child { border-bottom: none; }
