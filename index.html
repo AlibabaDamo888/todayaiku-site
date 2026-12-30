@@ -31,7 +31,7 @@
 <section class="pane pane-skills" aria-labelledby="h-skills">
 <div class="pane-head">
 <h2 class="pane-title" id="h-skills">技能目录<span class="pill" id="skills-total">161 个</span></h2>
-<a class="pane-more" href="index.json" title="完整技能清单 index.json（给 AI 读）">全部 →</a>
+<a class="pane-more" href="all.html" title="全部技能：按分类分组，可以搜">全部 →</a>
 </div>
 <div class="pane-body">
 <div class="search" role="search">
@@ -40,7 +40,6 @@
 <p id="search-status" class="muted small" hidden></p>
 <ul id="search-results" class="results" hidden></ul>
 <div id="cats">
-<button type="button" class="cats-toggle" id="cats-toggle" aria-expanded="false" aria-controls="cat-grid"><span>按类别选（<span id="cat-num">10</span> 类）</span><span class="cats-arrow">展开 ▾</span></button>
 <ul class="cat-grid" id="cat-grid">
 <li><a class="cat-chip" href="category/write.html" title="写作、翻译、文档转换、笔记与阅读：帮你想清楚了再写出来。"><span class="cat-name">写东西</span><span class="cat-count">23 个</span></a></li>
 <li><a class="cat-chip" href="category/research.html" title="查资料、读论文、做综述、追资讯：从一堆信息里找到能用的那几条。"><span class="cat-name">查资料</span><span class="cat-count">35 个</span></a></li>
@@ -66,7 +65,7 @@
 </div>
 <footer>
 <p class="small muted">每个技能是一个独立 GitHub 仓库，账号 <a href="https://github.com/AlibabaDamo888">AlibabaDamo888</a>；索引仓库 <a href="https://github.com/AlibabaDamo888/today-user-skills">today-user-skills</a>。</p>
-<p class="small muted">给 AI 读的版本：<a href="index.json">index.json</a> · <a href="llms.txt">llms.txt</a>。本站纯文字、无图片、无跟踪，搜索在你的浏览器里完成。</p>
+<p class="small muted">给 AI 读的原始数据：<a href="index.json">index.json</a> · <a href="llms.txt">llms.txt</a>。本站纯文字、无图片、无跟踪，搜索在你的浏览器里完成。</p>
 </footer>
 </div>
 </section>
@@ -140,27 +139,6 @@
     var m = /[?&]q=([^&]+)/.exec(location.search);
     if (m) { q.value = decodeURIComponent(m[1].replace(/\+/g, ' ')); render(); }
   } catch (err) {}
-})();</script>
-<script>(function () {
-  // 10 个分类：手机默认收成一行「按类别选（10 类） 展开 ▾」，点开展开；宽屏 CSS 直接平铺
-  var cats = document.getElementById('cats');
-  var btn = document.getElementById('cats-toggle');
-  if (!cats || !btn) return;
-  var arrow = btn.querySelector('.cats-arrow');
-  function setOpen(open) {
-    cats.classList.toggle('open', open);
-    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    if (arrow) arrow.textContent = open ? '收起 ▴' : '展开 ▾';
-  }
-  btn.addEventListener('click', function () { setOpen(!cats.classList.contains('open')); });
-  function openByHash() {
-    if (location.hash === '#cats' || location.hash === '#cat-grid') {
-      setOpen(true);
-      try { cats.scrollIntoView({ block: 'start' }); } catch (err) {}
-    }
-  }
-  openByHash();
-  window.addEventListener('hashchange', openByHash);
 })();</script>
 <script>(function () {
   var API = 'https://bbs.todayaiku.cn/api/feed?limit=20';

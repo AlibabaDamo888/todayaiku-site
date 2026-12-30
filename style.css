@@ -24,7 +24,7 @@ code { font-size: .9em; background: var(--chip); padding: .05em .3em; border-rad
   padding: .7rem .9rem; border: 1px solid var(--line); border-radius: 12px;
   background: var(--bg); color: var(--fg); -webkit-appearance: none; appearance: none; }
 .search input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
-.cat-grid { list-style: none; padding: 0; margin: .55rem 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .45rem; }
+.cat-grid { list-style: none; padding: 0; margin: .3rem 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .45rem; }
 .cat-grid li { margin: 0; }
 .cat-chip { display: flex; align-items: center; justify-content: space-between; gap: .4rem; min-height: 2.75rem;
   padding: .45rem .8rem; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: inherit; }
@@ -86,7 +86,6 @@ body.home { max-width: none; padding: 0; height: 100vh; height: 100dvh; min-heig
 body.home .search { margin: 0 0 .3rem; }
 body.home .search input { font-size: 16px; line-height: 1.35; padding: .5rem .75rem; border-radius: 10px; }
 #search-status { margin: .3rem 0; }
-.cats-toggle { display: none; }
 #latest-block .sub-h { font-size: .78rem; font-weight: 700; color: var(--muted); margin: .7rem 0 .1rem; letter-spacing: .03em; }
 .latest-list { list-style: none; padding: 0; margin: .1rem 0 0; }
 .latest-list li { margin: 0; padding: .42rem 0; border-bottom: 1px solid var(--line); }
@@ -112,15 +111,6 @@ body.home footer p { margin: .3rem 0; font-size: .74rem; line-height: 1.55; }
   .forum-more { margin: .15rem 0 .05rem; }
   .forum-join { font-size: .7rem; }
 }
-@media (max-width: 899px) {
-  .cats-toggle { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: .5rem;
-    font: inherit; font-size: .86rem; line-height: 1.4; color: var(--fg); background: var(--card);
-    border: 1px solid var(--line); border-radius: 10px; padding: .52rem .75rem; margin: .15rem 0 0; cursor: pointer; text-align: left; }
-  .cats-arrow { font-size: .8rem; color: var(--muted); white-space: nowrap; }
-  #cats:not(.open) .cat-grid { display: none; }
-  #cats.open .cat-grid { margin-top: .4rem; }
-}
-
 /* 宽屏（≥900px）：两半改成左右各一半，分类平铺 */
 @media (min-width: 900px) {
   .top { width: 100%; max-width: 82rem; margin: 0 auto; padding: .6rem 1.5rem .5rem; }
@@ -133,3 +123,21 @@ body.home footer p { margin: .3rem 0; font-size: .74rem; line-height: 1.55; }
   .pane-body { padding: .1rem 1.25rem 1rem; }
   .cat-grid { grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); }
 }
+
+/* ---------- 全部技能页 all.html ---------- */
+body.all .filter-chips { list-style: none; display: flex; flex-wrap: wrap; gap: .4rem; padding: 0; margin: .55rem 0 .35rem; }
+body.all .filter-chips li { margin: 0; }
+.fchip { font: inherit; font-size: .86rem; line-height: 1.5; padding: .3rem .7rem; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--fg); cursor: pointer; white-space: nowrap; }
+.fchip .fcount { font-size: .78em; color: var(--muted); margin-left: .2rem; font-variant-numeric: tabular-nums; }
+.fchip[aria-pressed="true"] { border-color: var(--accent); background: var(--chip); color: var(--accent); font-weight: 700; }
+.fchip[aria-pressed="true"] .fcount { color: var(--accent); }
+body.all .all-status { margin: .2rem 0; }
+.all-clear { font: inherit; font-size: .82rem; line-height: 1.4; background: none; border: 0; color: var(--accent); padding: 0; margin-left: .3rem; cursor: pointer; text-decoration: underline; }
+body.all .all-sec { margin: 1.15rem 0 0; }
+body.all .all-h { display: flex; align-items: baseline; gap: .45rem; margin: .3rem 0 .1rem; font-size: 1.08rem; }
+body.all .all-cn { font-size: .78rem; font-weight: 400; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+body.all .all-cat-link { margin-left: auto; font-size: .8rem; font-weight: 400; white-space: nowrap; }
+body.all .all-items { margin: .15rem 0 0; }
+body.all .all-items li { padding: .5rem .1rem; }
+body.all .all-items a { font-size: 1rem; }
+body.all .all-items .d { font-size: .88rem; }
