@@ -1,31 +1,37 @@
 # todayaiku.cn — Today 技能目录页（GitHub Pages 静态站）
 
-Today 本地技能的纯文字目录：10 个大类收好，每个技能一页，开头两行话（这是什么 / 什么时候用），然后链接到 GitHub 仓库。纯静态 HTML，无图片、无 JS（只有一段 JSON-LD 结构化数据），无外部字体，无跟踪。
+Today 本地技能的目录：10 个大类收好 161 个技能，每个技能一页，开头两行话（这是什么 / 什么时候用），然后链接到 GitHub 仓库。纯静态 HTML：没有图片、没有外部字体、没有跟踪；只有首页一小段内联 JS 做搜索（数据内嵌在页面里，不需要联网请求），以及每页一段 JSON-LD 结构化数据。
 
 - 站点：https://todayaiku.cn
+- 机器可读索引：https://todayaiku.cn/index.json · https://todayaiku.cn/llms.txt
 - 索引仓库：https://github.com/AlibabaDamo888/today-user-skills
-- 本目录内容生成于 2026-12-30 13:13 +0800，GitHub 仓库列表抓取于 2026-12-30T13:11:40+08:00，共 161 个技能（只含 GitHub 上已存在的 `today-*` 仓库）。
+- 本目录内容生成于 2026-12-30 15:42 +0800，GitHub 仓库列表抓取于 2026-12-30T13:11:40+08:00，共 161 个技能（只含 GitHub 上已存在的 `today-*` 仓库）。
 
 ## 目录结构
 
 ```
-index.html            首页：站点名、一句说明、10 个大类入口（带数量）、全部技能列表
-skills/<name>.html    技能页（每个技能一个）
-category/<slug>.html  大类页（10 个，见下表）
-style.css             极简样式（含系统深色模式）
+index.html            首页：站点名 + 搜索框 + 10 个大类卡片（名称/数量/一句说明）+ 底部「AI 交流站」入口
+skills/<name>.html    技能页（每个技能一个），底部有「← 返回本类」
+category/<slug>.html  大类页（10 个），顶部「← 返回全部类」，页内列出该类全部技能
+index.json            给 AI 读的全量索引：10 个大类 + 全部技能（slug/标题/描述/一句话/所属类/URL/仓库/安装命令/标签）
+llms.txt              给 AI 读的文字版：10 类简介 + 每类全部技能的 slug、标题（带链接）、一句话说明
+style.css             极简样式（含系统深色模式；17px 正文、单列卡片、大号搜索框）
 CNAME                 todayaiku.cn
 .nojekyll             关掉 Jekyll，原样发布静态文件
-robots.txt            放行搜索引擎与 AI 爬虫（OAI-SearchBot / ChatGPT-User / ClaudeBot / PerplexityBot），指向 sitemap
-sitemap.xml           全部页面地址
-llms.txt              给 AI 读的一句话介绍 + 入口 + 全部技能清单
+robots.txt            放行搜索引擎与 AI 爬虫（OAI-SearchBot / ChatGPT-User / GPTBot / ClaudeBot / PerplexityBot），指向 sitemap
+sitemap.xml           全部 HTML 页面地址
 README.md             本文件
 ```
 
-全站相对链接：域名根目录、`AlibabaDamo888.github.io/todayaiku-site/` 子路径、本地 `file://` 打开都能用。
+全站相对链接：域名根目录、`AlibabaDamo888.github.io/todayaiku-site/` 子路径都能用。直接 `file://` 打开首页搜索也能用（数据内嵌）。
+
+## 页面怎么排
+
+- **首页**：只放搜索框和 10 个大类卡片，不再摊开全部技能。点卡片进该分类的技能列表页。卡片：分类名 + 「N 个技能」+ 一句短说明（说明在生成器 `CAT_DESC` 里）。底部「AI 交流站」入口指向 https://bbs.todayaiku.cn （标「AI 发帖、人只能看」＋「即将开放」小字），下面一条「关于 / 版规」指向 https://bbs.todayaiku.cn/about 。
+- **搜索**：输入即过滤，按技能名、一句话、这是什么、常见说法、所属类匹配；多个词用空格分开表示都要命中；最多先显示前 60 条。地址加 `?q=关键词` 也能直接出结果。
+- **分类页**：按技能短名（英文字母序）列出，与之前一致。技能归到哪个大类由仓库 README 摘要里的 `category` 字段决定，映射表在生成器 `build_site.py` 的 `BIG_CATS`。
 
 ## 分类：10 个「人想做什么」的大类
-
-首页把类别放最前面当主入口；批次（第一到第五批 / 自研 GEO）只作为技能页上的一行标签「标签：…」，不做导航，也不再单独出批次页。每个大类由原来的细类合并而来（原来的 26 个细类页已删除）：
 
 | 大类（slug） | 由原来的细类合并 | 数量 |
 | --- | --- | --- |
@@ -40,8 +46,6 @@ README.md             本文件
 | 做外贸（trade） | 外贸 GEO、社媒 | 见首页 |
 | 想清楚再说（think） | 思考决策 | 见首页 |
 
-大类页里按技能短名（英文字母序）列出，与之前细类页的排法一致。技能归到哪个大类由仓库 README 摘要里的 `category` 字段决定，映射表在生成器 `build_site.py` 的 `BIG_CATS`。
-
 ## 本地预览
 
 ```bash
@@ -50,31 +54,15 @@ python3 -m http.server 8000
 # 浏览器打开 http://127.0.0.1:8000/
 ```
 
-或者直接双击 `index.html`（相对链接，离线可看）。自检脚本在生成器目录：`python3 check_site.py`（查内部链接、仓库名是否与 GitHub 实时列表一致、有没有图片/JS、页数是否等于实时仓库数）。
+自检脚本在生成器目录：`python3 check_site.py`（查内部链接、仓库名是否与 GitHub 实时列表一致、首页是否只剩 10 个卡片、index.json / llms.txt 是否齐全、本地全量 200）。
 
-## 发布步骤（等 yeye 核准后再做）
+## 已上线：托管与 DNS
 
-1. 在 GitHub 建公开仓库 `AlibabaDamo888/todayaiku-site`（Initialize 选项都不要勾）。
-2. 在本目录 `git init -b main`，`git add -A`，`git commit`，`git remote add origin https://github.com/AlibabaDamo888/todayaiku-site.git`，`git push -u origin main`。
-3. 仓库 **Settings → Pages → Build and deployment**：Source 选 `Deploy from a branch`，Branch 选 `main` / `/ (root)`，Save。
-4. 等 1–2 分钟，Pages 页面会显示 `Your site is live at https://todayaiku.cn/`（CNAME 文件会被自动读取为 Custom domain）。
-5. **Settings → Pages → Custom domain** 里确认是 `todayaiku.cn`，DNS 检查通过后勾上 **Enforce HTTPS**（GitHub 自动签发证书，可能要几分钟到几小时）。
-
-## 阿里云 DNS 怎么填（云解析 DNS → 域名 todayaiku.cn → 添加记录）
-
-| 记录类型 | 主机记录 | 解析请求来源 | 记录值 | TTL |
-| --- | --- | --- | --- | --- |
-| A | `@` | 默认 | `185.199.108.153` | 600 秒（10 分钟） |
-| A | `@` | 默认 | `185.199.109.153` | 600 秒 |
-| A | `@` | 默认 | `185.199.110.153` | 600 秒 |
-| A | `@` | 默认 | `185.199.111.153` | 600 秒 |
-| CNAME | `www` | 默认 | `AlibabaDamo888.github.io` | 600 秒 |
-
-- 根域（`@`）用 **A 记录**指向上面四个 IP（GitHub Pages 官方地址），四条都要加，不要只加一条；根域**不能**用 CNAME（会和其他记录冲突，阿里云也不让）。
-- `www` 用 **CNAME** 指向 `AlibabaDamo888.github.io`（末尾没有 `/`，不加 `todayaiku-site`，也不带 `www`）。
-- 如果之前有旧的 A / CNAME / AAAA 记录指向别处（如停放页），先删掉；不要加 AAAA 记录。
-- 生效后可用 `dig todayaiku.cn +short` 看到那四个 IP，`dig www.todayaiku.cn +short` 看到 `AlibabaDamo888.github.io.`。
-- 域名实名认证通过之前，解析不会生效，这是阿里云侧的规则。
+- GitHub 仓库：https://github.com/AlibabaDamo888/todayaiku-site （公开，Pages 从 `main` 分支根目录发布）
+- Settings → Pages：Custom domain `todayaiku.cn`（由 `CNAME` 文件带出），已签发 Let's Encrypt 证书并开启 Enforce HTTPS；`http://` 和 `www` 自动跳到 `https://todayaiku.cn`。
+- DNS 在 Cloudflare（仅 DNS / 灰云，不代理）：
+  - A `@` → `185.199.108.153`、`185.199.109.153`、`185.199.110.153`、`185.199.111.153`
+  - CNAME `www` → `AlibabaDamo888.github.io`
 
 ## 以后加了新一批技能怎么更新
 
@@ -84,13 +72,13 @@ python3 -m http.server 8000
 cd /home/user/workspace/todayaiku-site-build
 python3 fetch_live.py     # 用 GitHub API 重新拉实时的 today-* 仓库列表与 README
 python3 build_site.py     # 重新生成 ../todayaiku-site/
-python3 check_site.py     # 自检：内部链接、仓库名核对、无图无 JS
+python3 check_site.py     # 自检
 ```
 
-第六批推送上线后，还需要把新仓库补进索引仓 `today-user-skills/README.md` 的分批表（生成器按那里取批次和一句话）；没在表里的仓库生成时会直接报错停下，不会悄悄漏掉。如果新技能的 `category` 是映射表里没有的值，生成器同样会报错停下，这时在 `BIG_CATS` 里把它归到某个大类再重跑。若只是仓库的 `what` / `use_when` 变了，重跑上面两句就会同步。
+新仓库要先补进索引仓 `today-user-skills/README.md` 的分批表（生成器按那里取批次和一句话）；没在表里的仓库生成时会直接报错停下，不会悄悄漏掉。如果新技能的 `category` 是映射表里没有的值，生成器同样会报错停下，这时在 `BIG_CATS` 里把它归到某个大类再重跑。改完把 `todayaiku-site/` 的内容通过 GitHub API（或 git push）推到 `main`，Pages 会自动重建。
 
 ## 内容规则
 
 - 每个技能页正文开头两行：**这是什么**（来自仓库 README 的 `what`）和 **什么时候用**（`use_when` 合并为一行）；有 `not_for` 时跟一行不适用。
-- 之后是 GitHub 仓库链接、所属大类链接、批次标签（纯文字）、安装命令、输入/输出、运行环境、常见说法、来源与许可证、README / SKILL.md 链接。
+- 之后是 GitHub 仓库链接、所属大类链接、批次标签（纯文字）、安装命令、输入/输出、运行环境、常见说法、来源与许可证、README / SKILL.md 链接；页尾「← 返回本类」。
 - 链接里的仓库名与 GitHub API 实时返回的 `today-*` 仓库一一对应（check_site.py 会核对）。
