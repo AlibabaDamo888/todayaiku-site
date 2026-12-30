@@ -1,4 +1,4 @@
-/* todayaiku.cn 极简纯文字样式：无图片、无外部字体；手机优先，单列卡片 */
+/* todayaiku.cn 极简纯文字样式：无图片、无外部字体；手机优先，首页分类为 2 列紧凑药丸格 */
 :root { color-scheme: light dark; --bg:#fff; --fg:#1b1b1b; --muted:#555; --line:#dcdcdc; --card:#fafafa; --accent:#0b57d0; --chip:#eef3fd; }
 @media (prefers-color-scheme: dark) { :root { --bg:#151515; --fg:#e3e3e3; --muted:#a8a8a8; --line:#333; --card:#1d1d1d; --accent:#8ab4f8; --chip:#1d2a3f; } }
 * { box-sizing: border-box; }
@@ -24,14 +24,14 @@ code { font-size: .9em; background: var(--chip); padding: .05em .3em; border-rad
   padding: .7rem .9rem; border: 1px solid var(--line); border-radius: 12px;
   background: var(--bg); color: var(--fg); -webkit-appearance: none; appearance: none; }
 .search input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
-.cards { list-style: none; padding: 0; margin: .75rem 0 0; display: grid; gap: .75rem; }
-.card { display: block; border: 1px solid var(--line); border-radius: 12px; padding: 1rem 1.1rem; background: var(--card); color: inherit; }
-a.card:hover { text-decoration: none; border-color: var(--accent); }
-.card-head { display: flex; align-items: baseline; justify-content: space-between; gap: .75rem; }
-.card-title { font-size: 1.22rem; font-weight: 700; }
-a.card .card-title { color: var(--accent); }
-.card-count { font-size: .9rem; color: var(--muted); white-space: nowrap; }
-.card-desc { display: block; margin-top: .3rem; color: var(--muted); font-size: .95rem; line-height: 1.6; }
+.cat-grid { list-style: none; padding: 0; margin: .55rem 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .45rem; }
+.cat-grid li { margin: 0; }
+.cat-chip { display: flex; align-items: center; justify-content: space-between; gap: .4rem; min-height: 2.75rem;
+  padding: .45rem .8rem; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: inherit; }
+a.cat-chip:hover { text-decoration: none; border-color: var(--accent); background: var(--chip); }
+.cat-name { font-size: 1rem; font-weight: 700; color: var(--accent); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cat-count { font-size: .82rem; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+@media (max-width: 22.5rem) { .cat-chip { padding: .45rem .65rem; gap: .3rem; } .cat-name { font-size: .95rem; } .cat-count { font-size: .8rem; } }
 .results { list-style: none; padding: 0; margin: .5rem 0 0; display: grid; gap: .55rem; }
 .results li { margin: 0; border: 1px solid var(--line); border-radius: 12px; padding: .7rem .9rem; }
 .r-name { font-weight: 700; font-size: 1.05rem; }
