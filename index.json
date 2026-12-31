@@ -1,12 +1,12 @@
 {
  "site": "todayaiku.cn",
  "name": "Today 技能目录",
- "description": "Today 本地技能的目录：161 个技能分 10 个大类，每个技能有标题、一句话说明、链接与 GitHub 仓库。",
+ "description": "Today 本地技能的目录：274 个技能分 10 个大类，每个技能有标题、一句话说明、链接与 GitHub 仓库。",
  "url": "https://todayaiku.cn/",
  "language": "zh-CN",
- "generated_at": "2026-12-30 15:42 +0800",
- "source_fetched_at": "2026-12-30T13:11:40+08:00",
- "count": 161,
+ "generated_at": "2026-12-31 15:24 +0800",
+ "source_fetched_at": "2026-12-31T15:19:23+08:00",
+ "count": 274,
  "category_count": 10,
  "usage": "categories 是 10 个大类（slug/name/description/count/url）；skills 是全部技能，每条含 slug、title、description、oneline、category、category_name、url、repo、repo_url、install、tags。",
  "categories": [
@@ -14,21 +14,21 @@
    "slug": "write",
    "name": "写东西",
    "description": "写作、翻译、文档转换、笔记与阅读：帮你想清楚了再写出来。",
-   "count": 23,
+   "count": 36,
    "url": "https://todayaiku.cn/category/write.html"
   },
   {
    "slug": "research",
    "name": "查资料",
    "description": "查资料、读论文、做综述、追资讯：从一堆信息里找到能用的那几条。",
-   "count": 35,
+   "count": 37,
    "url": "https://todayaiku.cn/category/research.html"
   },
   {
    "slug": "media",
    "name": "做视频和设计",
    "description": "做视频、动画、海报、幻灯片、网页：把想法做成能看见的东西。",
-   "count": 28,
+   "count": 57,
    "url": "https://todayaiku.cn/category/media.html"
   },
   {
@@ -41,22 +41,22 @@
   {
    "slug": "work",
    "name": "找工作和办公",
-   "description": "改简历、准备面试、写邮件周报、理会议、做每日计划：职场里的大小事。",
-   "count": 14,
+   "description": "改简历、准备面试、写邮件周报、理会议、做每日计划、营销定价与合同审阅：职场和生意里的大小事。",
+   "count": 48,
    "url": "https://todayaiku.cn/category/work.html"
   },
   {
    "slug": "learn",
    "name": "学新东西",
    "description": "把难懂的概念讲明白，拆书、备考、学语言：陪你从头学一样新东西。",
-   "count": 10,
+   "count": 16,
    "url": "https://todayaiku.cn/category/learn.html"
   },
   {
    "slug": "automation",
    "name": "数据与自动化",
-   "description": "表格与数据处理、自动化执行、工作流和技能管理：让重复的事自己跑。",
-   "count": 8,
+   "description": "表格与数据处理、写代码与调试、自动化执行、安全加固、工作流和技能管理：让重复的事自己跑。",
+   "count": 27,
    "url": "https://todayaiku.cn/category/automation.html"
   },
   {
@@ -69,19 +69,57 @@
   {
    "slug": "trade",
    "name": "做外贸",
-   "description": "外贸独立站 GEO、海外社媒：把生意做到海外去。",
-   "count": 3,
+   "description": "外贸独立站 GEO、SEO 与关键词、海外社媒：把生意做到海外去。",
+   "count": 11,
    "url": "https://todayaiku.cn/category/trade.html"
   },
   {
    "slug": "think",
    "name": "想清楚再说",
-   "description": "多视角辩论、决策日志、事前验尸：想清楚了再动手。",
-   "count": 2,
+   "description": "多视角辩论、决策日志、事前验尸、产品点子先验证：想清楚了再动手。",
+   "count": 4,
    "url": "https://todayaiku.cn/category/think.html"
   }
  ],
  "skills": [
+  {
+   "slug": "37signals-way",
+   "title": "37signals-way",
+   "description": "37signals 做法：定死期限压缩范围（不是压工期）、砍功能、少开会、用固定时间盒替代冲刺——小团队把事做完的方法。",
+   "oneline": "37signals 做法：定死期限压缩范围（不是压工期）、砍功能、少开会、用固定时间盒替代冲…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/37signals-way.html",
+   "repo": "today-37signals-way",
+   "repo_url": "https://github.com/AlibabaDamo888/today-37signals-way",
+   "install": "git clone https://github.com/AlibabaDamo888/today-37signals-way.git ~/.today/skills/user/37signals-way",
+   "tags": [
+    "项目总延期",
+    "怎么砍需求",
+    "小团队怎么做项目",
+    "要不要做这个功能"
+   ],
+   "batch": "第五批"
+  },
+  {
+   "slug": "ad-creative-builder",
+   "title": "ad-creative-builder",
+   "description": "批量写广告素材：响应式搜索广告（RSA）标题/描述、钩子、卖点角度矩阵，并和落地页信息对齐。",
+   "oneline": "批量写广告素材：响应式搜索广告（RSA）标题/描述、钩子、卖点角度矩阵，并和落地页信息对齐。",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/ad-creative-builder.html",
+   "repo": "today-ad-creative-builder",
+   "repo_url": "https://github.com/AlibabaDamo888/today-ad-creative-builder",
+   "install": "git clone https://github.com/AlibabaDamo888/today-ad-creative-builder.git ~/.today/skills/user/ad-creative-builder",
+   "tags": [
+    "写一批广告素材",
+    "出 RSA 标题",
+    "想几个广告钩子",
+    "广告文案没思路"
+   ],
+   "batch": "第六批"
+  },
   {
    "slug": "ai-job-search",
    "title": "ai-job-search",
@@ -141,6 +179,25 @@
    "batch": "第五批"
   },
   {
+   "slug": "animation-vocabulary",
+   "title": "animation-vocabulary",
+   "description": "把模糊的描述换成准确的动效术语（「弹出时弹一下」→ Pop in；「iOS 那种橡皮筋滚动」→ Rubber-banding），附术语表。",
+   "oneline": "把模糊的描述换成准确的动效术语（「弹出时弹一下」→ Pop in；「iOS 那种橡皮筋滚动」…",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/animation-vocabulary.html",
+   "repo": "today-animation-vocabulary",
+   "repo_url": "https://github.com/AlibabaDamo888/today-animation-vocabulary",
+   "install": "git clone https://github.com/AlibabaDamo888/today-animation-vocabulary.git ~/.today/skills/user/animation-vocabulary",
+   "tags": [
+    "那个效果叫什么",
+    "弹一下叫什么",
+    "橡皮筋滚动怎么说",
+    "动效术语"
+   ],
+   "batch": "第六批"
+  },
+  {
    "slug": "answer-with-html",
    "title": "answer-with-html",
    "description": "把复杂回答写成单文件 HTML 讲解页：结构、流程、对比、时间线、排名，配配色与暗色模式，离线可开。",
@@ -162,6 +219,101 @@
    "batch": "第四批"
   },
   {
+   "slug": "antialgorithm",
+   "title": "antialgorithm",
+   "description": "反「安全平均选择」：创作类选择没人指定时，逼自己避开 AI 第一反应的稳妥答案（想法、命名、配色、版式、风格、标语），并有脚本可量化检查「有多不容易猜」。",
+   "oneline": "反「安全平均选择」：创作类选择没人指定时，逼自己避开 AI 第一反应的稳妥答案（想法、命名、…",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/antialgorithm.html",
+   "repo": "today-antialgorithm",
+   "repo_url": "https://github.com/AlibabaDamo888/today-antialgorithm",
+   "install": "git clone https://github.com/AlibabaDamo888/today-antialgorithm.git ~/.today/skills/user/antialgorithm",
+   "tags": [
+    "这个想法太普通了",
+    "帮我想几个不那么套路的",
+    "跳出默认",
+    "配色别是 AI 那套"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "api-designer",
+   "title": "api-designer",
+   "description": "设计 REST/GraphQL API：资源建模、版本策略、分页、错误规范、幂等与限流，产出 OpenAPI 或 GraphQL schema 草稿。",
+   "oneline": "设计 REST/GraphQL API：资源建模、版本策略、分页、错误规范、幂等与限流，产出…",
+   "category": "automation",
+   "category_name": "数据与自动化",
+   "url": "https://todayaiku.cn/skills/api-designer.html",
+   "repo": "today-api-designer",
+   "repo_url": "https://github.com/AlibabaDamo888/today-api-designer",
+   "install": "git clone https://github.com/AlibabaDamo888/today-api-designer.git ~/.today/skills/user/api-designer",
+   "tags": [
+    "帮我设计个 API",
+    "写份 OpenAPI",
+    "分页怎么做",
+    "API 怎么设计"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "apple-design",
+   "title": "apple-design",
+   "description": "把苹果的界面手感讲成网页能用的规则：跟手、可打断、弹簧、速度衔接、惯性投影、空间一致、材质与深度。",
+   "oneline": "把苹果的界面手感讲成网页能用的规则：跟手、可打断、弹簧、速度衔接、惯性投影、空间一致、材质与…",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/apple-design.html",
+   "repo": "today-apple-design",
+   "repo_url": "https://github.com/AlibabaDamo888/today-apple-design",
+   "install": "git clone https://github.com/AlibabaDamo888/today-apple-design.git ~/.today/skills/user/apple-design",
+   "tags": [
+    "做出 iOS 那种手感",
+    "抽屉拖拽怎么跟手",
+    "可打断的转场",
+    "苹果设计原则"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "architecture-designer",
+   "title": "architecture-designer",
+   "description": "高层系统架构设计：评审现有架构、做技术取舍、设计组件交互与扩展性，产出架构图与 ADR。",
+   "oneline": "高层系统架构设计：评审现有架构、做技术取舍、设计组件交互与扩展性，产出架构图与 ADR。",
+   "category": "automation",
+   "category_name": "数据与自动化",
+   "url": "https://todayaiku.cn/skills/architecture-designer.html",
+   "repo": "today-architecture-designer",
+   "repo_url": "https://github.com/AlibabaDamo888/today-architecture-designer",
+   "install": "git clone https://github.com/AlibabaDamo888/today-architecture-designer.git ~/.today/skills/user/architecture-designer",
+   "tags": [
+    "帮我设计下架构",
+    "技术选型怎么选",
+    "画个系统架构图",
+    "要不要上微服务"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "backlink-audit",
+   "title": "backlink-audit",
+   "description": "外链体检：不用付费工具，默认吃 Google Search Console 的链接报告或你导出的 Ahrefs/Semrush/Majestic CSV，看引荐域质量、锚文本分布、可疑链接与竞品差距。",
+   "oneline": "外链体检：不用付费工具，默认吃 Google Search Console 的链接报告或你导…",
+   "category": "trade",
+   "category_name": "做外贸",
+   "url": "https://todayaiku.cn/skills/backlink-audit.html",
+   "repo": "today-backlink-audit",
+   "repo_url": "https://github.com/AlibabaDamo888/today-backlink-audit",
+   "install": "git clone https://github.com/AlibabaDamo888/today-backlink-audit.git ~/.today/skills/user/backlink-audit",
+   "tags": [
+    "查下我们的外链",
+    "外链有没有问题",
+    "锚文本分布怎么样",
+    "分析下导出的 backlink CSV"
+   ],
+   "batch": "第六批"
+  },
+  {
    "slug": "baoyu-translate",
    "title": "baoyu-translate",
    "description": "宝玉式翻译：把英文/中文文章、文件或链接翻成自然的目标语言，快翻 / 常翻 / 精翻三档，可带术语表。",
@@ -178,6 +330,101 @@
     "翻译这个文件"
    ],
    "batch": "第二批"
+  },
+  {
+   "slug": "before-you-build",
+   "title": "before-you-build",
+   "description": "动手做产品/功能前的风险审查：需求真不真、定位清不清、怎么赚钱、留不留得住、有无信任与合规坑、会不会被一句话抄走。",
+   "oneline": "动手做产品/功能前的风险审查：需求真不真、定位清不清、怎么赚钱、留不留得住、有无信任与合规坑…",
+   "category": "think",
+   "category_name": "想清楚再说",
+   "url": "https://todayaiku.cn/skills/before-you-build.html",
+   "repo": "today-before-you-build",
+   "repo_url": "https://github.com/AlibabaDamo888/today-before-you-build",
+   "install": "git clone https://github.com/AlibabaDamo888/today-before-you-build.git ~/.today/skills/user/before-you-build",
+   "tags": [
+    "先别急着做，帮我审视一下",
+    "这个点子靠谱吗",
+    "做之前有什么坑",
+    "值不值得做"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "big-pics-little-words",
+   "title": "big-pics-little-words",
+   "description": "在图大、字少、还不丢关键细节的前提下，用 HTML 把正在聊的事讲清楚。最轻量的图解页面。",
+   "oneline": "在图大、字少、还不丢关键细节的前提下，用 HTML 把正在聊的事讲清楚。最轻量的图解页面。",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/big-pics-little-words.html",
+   "repo": "today-big-pics-little-words",
+   "repo_url": "https://github.com/AlibabaDamo888/today-big-pics-little-words",
+   "install": "git clone https://github.com/AlibabaDamo888/today-big-pics-little-words.git ~/.today/skills/user/big-pics-little-words",
+   "tags": [
+    "图大字少讲清楚",
+    "做成图解",
+    "用大图讲一下",
+    "big pics little words"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "blog-factcheck",
+   "title": "blog-factcheck",
+   "description": "核查文章里的统计数字和断言：抽 load-bearing 的主张，逐条打开引用来源看这个数是不是真在页面上，给匹配置信度和修改建议。",
+   "oneline": "核查文章里的统计数字和断言：抽 load-bearing 的主张，逐条打开引用来源看这个数是…",
+   "category": "write",
+   "category_name": "写东西",
+   "url": "https://todayaiku.cn/skills/blog-factcheck.html",
+   "repo": "today-blog-factcheck",
+   "repo_url": "https://github.com/AlibabaDamo888/today-blog-factcheck",
+   "install": "git clone https://github.com/AlibabaDamo888/today-blog-factcheck.git ~/.today/skills/user/blog-factcheck",
+   "tags": [
+    "核查下这篇文章的数据",
+    "这些数字是真的吗",
+    "引用来源查一遍",
+    "事实核查一下"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "blog-orchestrator",
+   "title": "blog-orchestrator",
+   "description": "博客全流程总控：31 个子技能的路由表（写稿、改写、大纲、审稿、事实核查、schema、图表、配图、改写分发、AI 引用优化、多语言）+ 六大支柱方法论与 100 分质检评分。",
+   "oneline": "博客全流程总控：31 个子技能的路由表（写稿、改写、大纲、审稿、事实核查、schema、图表…",
+   "category": "write",
+   "category_name": "写东西",
+   "url": "https://todayaiku.cn/skills/blog-orchestrator.html",
+   "repo": "today-blog-orchestrator",
+   "repo_url": "https://github.com/AlibabaDamo888/today-blog-orchestrator",
+   "install": "git clone https://github.com/AlibabaDamo888/today-blog-orchestrator.git ~/.today/skills/user/blog-orchestrator",
+   "tags": [
+    "写一篇博客",
+    "写篇 SEO 文章",
+    "做一篇能排名的文章",
+    "帮我运营博客"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "blog-outline",
+   "title": "blog-outline",
+   "description": "写博客大纲：H2/H3 层级、每节字数目标、竞品缺口、图表与图片插入位、可选 FAQ、内链区。",
+   "oneline": "写博客大纲：H2/H3 层级、每节字数目标、竞品缺口、图表与图片插入位、可选 FAQ、内链区。",
+   "category": "write",
+   "category_name": "写东西",
+   "url": "https://todayaiku.cn/skills/blog-outline.html",
+   "repo": "today-blog-outline",
+   "repo_url": "https://github.com/AlibabaDamo888/today-blog-outline",
+   "install": "git clone https://github.com/AlibabaDamo888/today-blog-outline.git ~/.today/skills/user/blog-outline",
+   "tags": [
+    "写个博客大纲",
+    "这篇 H2 H3 怎么排",
+    "先出个 outline",
+    "列下小标题"
+   ],
+   "batch": "第六批"
   },
   {
    "slug": "blog-post",
@@ -218,6 +465,63 @@
    "batch": "第四批"
   },
   {
+   "slug": "blog-strategy",
+   "title": "blog-strategy",
+   "description": "博客内容战略：受众分群、3–5 根内容支柱与主从簇、竞争缺口、被 AI 引用机会地图、可量化指标与 90 天路线图。",
+   "oneline": "博客内容战略：受众分群、3–5 根内容支柱与主从簇、竞争缺口、被 AI 引用机会地图、可量化…",
+   "category": "write",
+   "category_name": "写东西",
+   "url": "https://todayaiku.cn/skills/blog-strategy.html",
+   "repo": "today-blog-strategy",
+   "repo_url": "https://github.com/AlibabaDamo888/today-blog-strategy",
+   "install": "git clone https://github.com/AlibabaDamo888/today-blog-strategy.git ~/.today/skills/user/blog-strategy",
+   "tags": [
+    "博客内容战略",
+    "内容支柱怎么定",
+    "博客该写什么",
+    "做个三个月内容规划"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "blog-style",
+   "title": "blog-style",
+   "description": "从你或客户写的 5–10 篇文章里量出写作习惯（句长、词汇、过渡词、常用说法），生成一份可复用的声音档案，让后续 AI 写稿像本人。",
+   "oneline": "从你或客户写的 5–10 篇文章里量出写作习惯（句长、词汇、过渡词、常用说法），生成一份可复…",
+   "category": "write",
+   "category_name": "写东西",
+   "url": "https://todayaiku.cn/skills/blog-style.html",
+   "repo": "today-blog-style",
+   "repo_url": "https://github.com/AlibabaDamo888/today-blog-style",
+   "install": "git clone https://github.com/AlibabaDamo888/today-blog-style.git ~/.today/skills/user/blog-style",
+   "tags": [
+    "学我写文章的风格",
+    "建个写作声音档案",
+    "让我口吻的博客",
+    "分析下他们文章的文风"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "blue-ocean-strategy",
+   "title": "blue-ocean-strategy",
+   "description": "蓝海战略：当你陷在价格战里、或评估一个新市场时，用「战略画布」「四项行动（删减-减少-增加-创造）」跳出竞争，找到没人抢的买家需求。",
+   "oneline": "蓝海战略：当你陷在价格战里、或评估一个新市场时，用「战略画布」「四项行动（删减-减少-增加-…",
+   "category": "think",
+   "category_name": "想清楚再说",
+   "url": "https://todayaiku.cn/skills/blue-ocean-strategy.html",
+   "repo": "today-blue-ocean-strategy",
+   "repo_url": "https://github.com/AlibabaDamo888/today-blue-ocean-strategy",
+   "install": "git clone https://github.com/AlibabaDamo888/today-blue-ocean-strategy.git ~/.today/skills/user/blue-ocean-strategy",
+   "tags": [
+    "怎么跳出价格战",
+    "蓝海在哪",
+    "新市场值不值得进",
+    "差别化怎么做"
+   ],
+   "batch": "第五批"
+  },
+  {
    "slug": "book-methods",
    "title": "book-methods",
    "description": "十本经典商业/沟通/管理书的可执行方法（各带案例与工作表）：好战略坏战略、谈判、妈妈测试（用户访谈）、 Obviously Awesome（定位）、Jobs to be Done、Continuous Discovery、Made to Stick、跨越鸿沟、影响力、格鲁夫给经理人的第一课。",
@@ -234,6 +538,24 @@
     "用影响力那本书分析这个说服场景"
    ],
    "batch": "第三批"
+  },
+  {
+   "slug": "book-to-skill",
+   "title": "book-to-skill",
+   "description": "把一本书/一份文档（PDF、EPUB、DOCX、Markdown、TXT、HTML 等）拆成一个可用的技能：自动抽目录与正文→按章提炼→生成带适用场景的 SKILL.md 与参考资料，把书变成能随时查的方法。",
+   "oneline": "把一本书/一份文档（PDF、EPUB、DOCX、Markdown、TXT、HTML 等）拆成…",
+   "category": "write",
+   "category_name": "写东西",
+   "url": "https://todayaiku.cn/skills/book-to-skill.html",
+   "repo": "today-book-to-skill",
+   "repo_url": "https://github.com/AlibabaDamo888/today-book-to-skill",
+   "install": "git clone https://github.com/AlibabaDamo888/today-book-to-skill.git ~/.today/skills/user/book-to-skill",
+   "tags": [
+    "把这本书做成技能",
+    "把 PDF 变成技能",
+    "这本书蒸馏一下"
+   ],
+   "batch": "第五批"
   },
   {
    "slug": "brag-brief",
@@ -271,6 +593,44 @@
     "帮我把需求想清楚"
    ],
    "batch": "第三批"
+  },
+  {
+   "slug": "brand-identity",
+   "title": "brand-identity",
+   "description": "品牌视觉识别套件：从一个 brief 出发，把 logo、字体、配色成套做出来，并用脚本实测——对比度、色盲可辨、字形覆盖、字体许可、小尺寸 logo 渲染——再并排对比挑一套。带本地渲染（Chromium）与设计 token 导出。",
+   "oneline": "品牌视觉识别套件：从一个 brief 出发，把 logo、字体、配色成套做出来，并用脚本实测…",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/brand-identity.html",
+   "repo": "today-brand-identity",
+   "repo_url": "https://github.com/AlibabaDamo888/today-brand-identity",
+   "install": "git clone https://github.com/AlibabaDamo888/today-brand-identity.git ~/.today/skills/user/brand-identity",
+   "tags": [
+    "做一套品牌视觉",
+    "logo 配色 字体 一套",
+    "帮我定 brand identity",
+    "检查配色对比度"
+   ],
+   "batch": "第五批"
+  },
+  {
+   "slug": "brand-language-codifier",
+   "title": "brand-language-codifier",
+   "description": "把品牌语调写成规范：语域、语气光谱、禁用词表、只取自品牌自己已发内容的示例，再加产品/功能/档位命名规则。",
+   "oneline": "把品牌语调写成规范：语域、语气光谱、禁用词表、只取自品牌自己已发内容的示例，再加产品/功能/…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/brand-language-codifier.html",
+   "repo": "today-brand-language-codifier",
+   "repo_url": "https://github.com/AlibabaDamo888/today-brand-language-codifier",
+   "install": "git clone https://github.com/AlibabaDamo888/today-brand-language-codifier.git ~/.today/skills/user/brand-language-codifier",
+   "tags": [
+    "统一一下我们的品牌语调",
+    "起名有没有规则",
+    "列个禁用词表",
+    "写个语气指南"
+   ],
+   "batch": "第六批"
   },
   {
    "slug": "breakdown",
@@ -380,6 +740,138 @@
     "检查这部小说每章字数够不够"
    ],
    "batch": "第三批"
+  },
+  {
+   "slug": "choreograph",
+   "title": "choreograph",
+   "description": "多个元素一起动时怎么排：谁先动、重叠多少、谁不动，让一组动画读起来像一个连贯动作。",
+   "oneline": "多个元素一起动时怎么排：谁先动、重叠多少、谁不动，让一组动画读起来像一个连贯动作。",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/choreograph.html",
+   "repo": "today-choreograph",
+   "repo_url": "https://github.com/AlibabaDamo888/today-choreograph",
+   "install": "git clone https://github.com/AlibabaDamo888/today-choreograph.git ~/.today/skills/user/choreograph",
+   "tags": [
+    "错峰动画怎么做",
+    "多个元素一起动很乱",
+    "编排下这几个元素的动画"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "claude-drawing",
+   "title": "claude-drawing",
+   "description": "用代码一笔一笔画图（不调用任何生图模型）：内置 83 种画风——水墨、水彩、油画、浮世绘、像素、黏土定格、蓝晒、黑板板书、赛博朋克、等轴 2.5D、单线画、报童拼贴…只依赖 numpy + Pillow，可复现、可做「逐步画出」的动画。",
+   "oneline": "用代码一笔一笔画图（不调用任何生图模型）：内置 83 种画风——水墨、水彩、油画、浮世绘、像…",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/claude-drawing.html",
+   "repo": "today-claude-drawing",
+   "repo_url": "https://github.com/AlibabaDamo888/today-claude-drawing",
+   "install": "git clone https://github.com/AlibabaDamo888/today-claude-drawing.git ~/.today/skills/user/claude-drawing",
+   "tags": [
+    "用代码画一张",
+    "水墨风插画",
+    "不要生图模型的插画",
+    "画个像素风咖啡店",
+    "有过程感的画"
+   ],
+   "batch": "第五批"
+  },
+  {
+   "slug": "code-review-and-quality",
+   "title": "code-review-and-quality",
+   "description": "按五个维度（正确性、可读性、架构、安全、性能）审一遍代码改动，给出合并/打回的结论与具体修改点。上游 12.7 万星的 agent-skills 之一。",
+   "oneline": "按五个维度（正确性、可读性、架构、安全、性能）审一遍代码改动，给出合并/打回的结论与具体修改…",
+   "category": "automation",
+   "category_name": "数据与自动化",
+   "url": "https://todayaiku.cn/skills/code-review-and-quality.html",
+   "repo": "today-code-review-and-quality",
+   "repo_url": "https://github.com/AlibabaDamo888/today-code-review-and-quality",
+   "install": "git clone https://github.com/AlibabaDamo888/today-code-review-and-quality.git ~/.today/skills/user/code-review-and-quality",
+   "tags": [
+    "帮我审下这段代码",
+    "review 一下这个改动",
+    "这改动能不能合",
+    "看看有没有问题"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "code-simplification",
+   "title": "code-simplification",
+   "description": "在不改变行为的前提下简化代码：去重复、削嵌套、起好名、删死代码，让代码好读好维护。",
+   "oneline": "在不改变行为的前提下简化代码：去重复、削嵌套、起好名、删死代码，让代码好读好维护。",
+   "category": "automation",
+   "category_name": "数据与自动化",
+   "url": "https://todayaiku.cn/skills/code-simplification.html",
+   "repo": "today-code-simplification",
+   "repo_url": "https://github.com/AlibabaDamo888/today-code-simplification",
+   "install": "git clone https://github.com/AlibabaDamo888/today-code-simplification.git ~/.today/skills/user/code-simplification",
+   "tags": [
+    "帮我把这段代码简化",
+    "这函数太绕了",
+    "重构一下让它好读"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "contagious",
+   "title": "contagious",
+   "description": "疯传染（Contagious）：一步步过「STEPPS」六原则——社交货币、诱因、情绪、公开可见、实用价值、故事，诊断为什么没人转，怎么改。",
+   "oneline": "疯传染（Contagious）：一步步过「STEPPS」六原则——社交货币、诱因、情绪、公开…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/contagious.html",
+   "repo": "today-contagious",
+   "repo_url": "https://github.com/AlibabaDamo888/today-contagious",
+   "install": "git clone https://github.com/AlibabaDamo888/today-contagious.git ~/.today/skills/user/contagious",
+   "tags": [
+    "为什么没人转发",
+    "怎么让内容被传开",
+    "分享机制怎么设计",
+    "这条能不能火"
+   ],
+   "batch": "第五批"
+  },
+  {
+   "slug": "content-planner",
+   "title": "content-planner",
+   "description": "按 Search Console 数据排有日期的编辑日历：优先「差一点就上首页」的词、内容缺口、CTR 偏低要改标题的老页面、自己吃自己的重复内容。",
+   "oneline": "按 Search Console 数据排有日期的编辑日历：优先「差一点就上首页」的词、内容缺…",
+   "category": "trade",
+   "category_name": "做外贸",
+   "url": "https://todayaiku.cn/skills/content-planner.html",
+   "repo": "today-content-planner",
+   "repo_url": "https://github.com/AlibabaDamo888/today-content-planner",
+   "install": "git clone https://github.com/AlibabaDamo888/today-content-planner.git ~/.today/skills/user/content-planner",
+   "tags": [
+    "排个内容日历",
+    "下周写什么",
+    "哪些关键词差一点排名",
+    "GSC 数据怎么用"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "content-quality-auditor",
+   "title": "content-quality-auditor",
+   "description": "内容质量与 E-E-A-T 审查：按 80 项 CORE-EEAT 清单逐项打分，查证据覆盖与一票否决项，给修改计划。",
+   "oneline": "内容质量与 E-E-A-T 审查：按 80 项 CORE-EEAT 清单逐项打分，查证据覆盖…",
+   "category": "write",
+   "category_name": "写东西",
+   "url": "https://todayaiku.cn/skills/content-quality-auditor.html",
+   "repo": "today-content-quality-auditor",
+   "repo_url": "https://github.com/AlibabaDamo888/today-content-quality-auditor",
+   "install": "git clone https://github.com/AlibabaDamo888/today-content-quality-auditor.git ~/.today/skills/user/content-quality-auditor",
+   "tags": [
+    "审一下这篇内容",
+    "E-E-A-T 打分",
+    "这文章能发吗",
+    "内容质量怎么样"
+   ],
+   "batch": "第六批"
   },
   {
    "slug": "council",
@@ -493,6 +985,25 @@
    "batch": "第二批"
   },
   {
+   "slug": "data-storytelling",
+   "title": "data-storytelling",
+   "description": "把数据讲成给决策者听的故事：结论先行、图表选型、对比语境、有说服力的结构，适合汇报和数据报告。",
+   "oneline": "把数据讲成给决策者听的故事：结论先行、图表选型、对比语境、有说服力的结构，适合汇报和数据报告。",
+   "category": "automation",
+   "category_name": "数据与自动化",
+   "url": "https://todayaiku.cn/skills/data-storytelling.html",
+   "repo": "today-data-storytelling",
+   "repo_url": "https://github.com/AlibabaDamo888/today-data-storytelling",
+   "install": "git clone https://github.com/AlibabaDamo888/today-data-storytelling.git ~/.today/skills/user/data-storytelling",
+   "tags": [
+    "帮我把这组数据讲清楚",
+    "数据汇报怎么写",
+    "做个汇报演示",
+    "这个结论怎么讲才有说服力"
+   ],
+   "batch": "第六批"
+  },
+  {
    "slug": "data-viz-discipline",
    "title": "data-viz-discipline",
    "description": "图表设计前的判断层：先定结论与比较对象，再选图形、聚合方式、坐标轴、配色与标注；也用于评审已有图表。",
@@ -511,6 +1022,25 @@
     "可视化规范"
    ],
    "batch": "第四批"
+  },
+  {
+   "slug": "debugging-and-error-recovery",
+   "title": "debugging-and-error-recovery",
+   "description": "系统化找根因的调试流程：先止损保现场，再分诊、复现、缩小范围、验证修复，不靠猜。",
+   "oneline": "系统化找根因的调试流程：先止损保现场，再分诊、复现、缩小范围、验证修复，不靠猜。",
+   "category": "automation",
+   "category_name": "数据与自动化",
+   "url": "https://todayaiku.cn/skills/debugging-and-error-recovery.html",
+   "repo": "today-debugging-and-error-recovery",
+   "repo_url": "https://github.com/AlibabaDamo888/today-debugging-and-error-recovery",
+   "install": "git clone https://github.com/AlibabaDamo888/today-debugging-and-error-recovery.git ~/.today/skills/user/debugging-and-error-recovery",
+   "tags": [
+    "这个报错怎么回事",
+    "昨天还好好的今天坏了",
+    "帮我 debug",
+    "测试挂了帮我看看"
+   ],
+   "batch": "第六批"
   },
   {
    "slug": "decision-journal",
@@ -567,6 +1097,62 @@
    "batch": "第三批"
   },
   {
+   "slug": "design-artifact",
+   "title": "design-artifact",
+   "description": "HTML 产出的设计底子：先给 brief 掂量分量，再定配色、字体搭配、版式、主题与暗色模式，含编辑风、出版物风、报告风的做法。",
+   "oneline": "HTML 产出的设计底子：先给 brief 掂量分量，再定配色、字体搭配、版式、主题与暗色模…",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/design-artifact.html",
+   "repo": "today-design-artifact",
+   "repo_url": "https://github.com/AlibabaDamo888/today-design-artifact",
+   "install": "git clone https://github.com/AlibabaDamo888/today-design-artifact.git ~/.today/skills/user/design-artifact",
+   "tags": [
+    "这个页面配色怎么选",
+    "网页怎么做好看",
+    "定个视觉风格",
+    "编辑风格怎么做"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "design-sprint",
+   "title": "design-sprint",
+   "description": "设计冲刺（Design Sprint）：一周五天——理解 → 草图 → 决定 → 做原型 → 找 5 个真人测试，解决一个具体的产品难题。",
+   "oneline": "设计冲刺（Design Sprint）：一周五天——理解 → 草图 → 决定 → 做原型 →…",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/design-sprint.html",
+   "repo": "today-design-sprint",
+   "repo_url": "https://github.com/AlibabaDamo888/today-design-sprint",
+   "install": "git clone https://github.com/AlibabaDamo888/today-design-sprint.git ~/.today/skills/user/design-sprint",
+   "tags": [
+    "排一个设计冲刺",
+    "五天验证一个想法",
+    "怎么做原型测试"
+   ],
+   "batch": "第五批"
+  },
+  {
+   "slug": "design-taste-frontend",
+   "title": "design-taste-frontend",
+   "description": "做或评有辨识度的网站/落地页/产品页/仪表盘：按 brief 定艺术方向，配合普通语言文案与本地响应式浏览器检查；附 subskills、library、tools 脚本。",
+   "oneline": "做或评有辨识度的网站/落地页/产品页/仪表盘：按 brief 定艺术方向，配合普通语言文案与…",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/design-taste-frontend.html",
+   "repo": "today-design-taste-frontend",
+   "repo_url": "https://github.com/AlibabaDamo888/today-design-taste-frontend",
+   "install": "git clone https://github.com/AlibabaDamo888/today-design-taste-frontend.git ~/.today/skills/user/design-taste-frontend",
+   "tags": [
+    "帮我做个落地页",
+    "这设计太 AI 了",
+    "这个页面好不好看",
+    "重做下首页设计"
+   ],
+   "batch": "第六批"
+  },
+  {
    "slug": "diagram-design",
    "title": "diagram-design",
    "description": "把文字说明做成一张可交付的 HTML/SVG 示意图：60 种图型参考、多套风格预设与模板，带自检脚本（无三方依赖）与 SVG 导出。",
@@ -605,6 +1191,25 @@
    "batch": "第四批"
   },
   {
+   "slug": "documentation-and-adrs",
+   "title": "documentation-and-adrs",
+   "description": "写决策记录（ADR）和随代码走的文档：记录「为什么这么选」，并发现文档已经跟不上代码的地方。",
+   "oneline": "写决策记录（ADR）和随代码走的文档：记录「为什么这么选」，并发现文档已经跟不上代码的地方。",
+   "category": "automation",
+   "category_name": "数据与自动化",
+   "url": "https://todayaiku.cn/skills/documentation-and-adrs.html",
+   "repo": "today-documentation-and-adrs",
+   "repo_url": "https://github.com/AlibabaDamo888/today-documentation-and-adrs",
+   "install": "git clone https://github.com/AlibabaDamo888/today-documentation-and-adrs.git ~/.today/skills/user/documentation-and-adrs",
+   "tags": [
+    "记个 ADR",
+    "写一下为什么这么选",
+    "更新下 README",
+    "文档是不是过时了"
+   ],
+   "batch": "第六批"
+  },
+  {
    "slug": "earnings-call-analysis",
    "title": "earnings-call-analysis",
    "description": "财报电话会分析：把一份财报电话会纪要（录音转写或你贴的文本）拆成「管理层口径 → 关键数字 → 指引变化 → 分析师追问 → 回避的问题」并出要点清单。",
@@ -621,6 +1226,44 @@
     "管理层说了啥"
    ],
    "batch": "第五批"
+  },
+  {
+   "slug": "ecommerce-seo",
+   "title": "ecommerce-seo",
+   "description": "电商站 SEO 体检：分类页/商品页（PLP/PDP）、筛选导航的抓取与重复内容坑、分页、变体与筛选的 canonical、缺货下架页、内链与结构化数据。",
+   "oneline": "电商站 SEO 体检：分类页/商品页（PLP/PDP）、筛选导航的抓取与重复内容坑、分页、变…",
+   "category": "trade",
+   "category_name": "做外贸",
+   "url": "https://todayaiku.cn/skills/ecommerce-seo.html",
+   "repo": "today-ecommerce-seo",
+   "repo_url": "https://github.com/AlibabaDamo888/today-ecommerce-seo",
+   "install": "git clone https://github.com/AlibabaDamo888/today-ecommerce-seo.git ~/.today/skills/user/ecommerce-seo",
+   "tags": [
+    "电商站 SEO 怎么做",
+    "分类页怎么优化",
+    "筛选页重复内容",
+    "商品下架要不要删"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "effective-html",
+   "title": "effective-html",
+   "description": "做自包含单文件 HTML 的总入口：报告、讲解页、落地页、演示、小工具都行。先判类型→看对象和场合→只读用得上的参考→按构建契约交付并核对。",
+   "oneline": "做自包含单文件 HTML 的总入口：报告、讲解页、落地页、演示、小工具都行。先判类型→看对象…",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/effective-html.html",
+   "repo": "today-effective-html",
+   "repo_url": "https://github.com/AlibabaDamo888/today-effective-html",
+   "install": "git clone https://github.com/AlibabaDamo888/today-effective-html.git ~/.today/skills/user/effective-html",
+   "tags": [
+    "做成网页",
+    "做个 HTML 页面",
+    "帮我出个页面",
+    "做成单文件网页"
+   ],
+   "batch": "第六批"
   },
   {
    "slug": "eli5",
@@ -794,6 +1437,248 @@
    "batch": "第四批"
   },
   {
+   "slug": "fix-layout-shift",
+   "title": "fix-layout-shift",
+   "description": "专门治界面乱跳：字体图片数据晚到导致的内容跳动、按钮点了就跑、数字刷新时抖动、标签变长把别的挤走。",
+   "oneline": "专门治界面乱跳：字体图片数据晚到导致的内容跳动、按钮点了就跑、数字刷新时抖动、标签变长把别的…",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/fix-layout-shift.html",
+   "repo": "today-fix-layout-shift",
+   "repo_url": "https://github.com/AlibabaDamo888/today-fix-layout-shift",
+   "install": "git clone https://github.com/AlibabaDamo888/today-fix-layout-shift.git ~/.today/skills/user/fix-layout-shift",
+   "tags": [
+    "页面加载时跳一下",
+    "按钮怎么一碰就动",
+    "数字刷新在抖",
+    "布局偏移"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "fluent-progress",
+   "title": "fluent-progress",
+   "description": "Fluent 学习进度看板：读本地数据给统计——词汇掌握度、连续学习天数、练习次数、最强/最弱项目标、下个里程碑。只读，不改数据。",
+   "oneline": "Fluent 学习进度看板：读本地数据给统计——词汇掌握度、连续学习天数、练习次数、最强/最…",
+   "category": "learn",
+   "category_name": "学新东西",
+   "url": "https://todayaiku.cn/skills/fluent-progress.html",
+   "repo": "today-fluent-progress",
+   "repo_url": "https://github.com/AlibabaDamo888/today-fluent-progress",
+   "install": "git clone https://github.com/AlibabaDamo888/today-fluent-progress.git ~/.today/skills/user/fluent-progress",
+   "tags": [
+    "看看我的学习进度",
+    "我学得怎么样",
+    "连续打卡多少天"
+   ],
+   "batch": "第五批"
+  },
+  {
+   "slug": "fluent-reading",
+   "title": "fluent-reading",
+   "description": "Fluent 阅读理解练习：给你一篇略高于你水平的短文，然后按主旨、细节、词义推测、推断、正误判断五类出题，答完逐题解析。",
+   "oneline": "Fluent 阅读理解练习：给你一篇略高于你水平的短文，然后按主旨、细节、词义推测、推断、正…",
+   "category": "learn",
+   "category_name": "学新东西",
+   "url": "https://todayaiku.cn/skills/fluent-reading.html",
+   "repo": "today-fluent-reading",
+   "repo_url": "https://github.com/AlibabaDamo888/today-fluent-reading",
+   "install": "git clone https://github.com/AlibabaDamo888/today-fluent-reading.git ~/.today/skills/user/fluent-reading",
+   "tags": [
+    "给我做阅读理解",
+    "来篇英文短文做题",
+    "练一下阅读"
+   ],
+   "batch": "第五批"
+  },
+  {
+   "slug": "fluent-review",
+   "title": "fluent-review",
+   "description": "Fluent 今日复习队列：取出 SM-2 算法排到期的词与表达，逐条快问快答；忘了就重排，记住就推后下次复习时间。",
+   "oneline": "Fluent 今日复习队列：取出 SM-2 算法排到期的词与表达，逐条快问快答；忘了就重排，…",
+   "category": "learn",
+   "category_name": "学新东西",
+   "url": "https://todayaiku.cn/skills/fluent-review.html",
+   "repo": "today-fluent-review",
+   "repo_url": "https://github.com/AlibabaDamo888/today-fluent-review",
+   "install": "git clone https://github.com/AlibabaDamo888/today-fluent-review.git ~/.today/skills/user/fluent-review",
+   "tags": [
+    "今天复习什么",
+    "把到期的词过一遍",
+    "到期复习"
+   ],
+   "batch": "第五批"
+  },
+  {
+   "slug": "fluent-speaking",
+   "title": "fluent-speaking",
+   "description": "Fluent 打字对话练习：用目标语言跟你自由对话、角色扮演、表达观点——优先「能说清楚」而不是「语法全对」，顺手给一句更自然的说法。",
+   "oneline": "Fluent 打字对话练习：用目标语言跟你自由对话、角色扮演、表达观点——优先「能说清楚」而…",
+   "category": "learn",
+   "category_name": "学新东西",
+   "url": "https://todayaiku.cn/skills/fluent-speaking.html",
+   "repo": "today-fluent-speaking",
+   "repo_url": "https://github.com/AlibabaDamo888/today-fluent-speaking",
+   "install": "git clone https://github.com/AlibabaDamo888/today-fluent-speaking.git ~/.today/skills/user/fluent-speaking",
+   "tags": [
+    "用英语陪我聊",
+    "练口语对话",
+    "角色扮演练英语"
+   ],
+   "batch": "第五批"
+  },
+  {
+   "slug": "fluent-vocab",
+   "title": "fluent-vocab",
+   "description": "Fluent 词汇闪卡：按间隔重复抽词、一题一答、每答即反馈（对/错、例句、下次复习时间），答完回写词汇库。是 Fluent 语言学习系统里的一环。",
+   "oneline": "Fluent 词汇闪卡：按间隔重复抽词、一题一答、每答即反馈（对/错、例句、下次复习时间），…",
+   "category": "learn",
+   "category_name": "学新东西",
+   "url": "https://todayaiku.cn/skills/fluent-vocab.html",
+   "repo": "today-fluent-vocab",
+   "repo_url": "https://github.com/AlibabaDamo888/today-fluent-vocab",
+   "install": "git clone https://github.com/AlibabaDamo888/today-fluent-vocab.git ~/.today/skills/user/fluent-vocab",
+   "tags": [
+    "背单词",
+    "来一组闪卡",
+    "考我单词",
+    "词汇复习"
+   ],
+   "batch": "第五批"
+  },
+  {
+   "slug": "founder-board",
+   "title": "founder-board",
+   "description": "创业董事会：把你的生意点子摆到三位董事面前各评一遍——报价视角（Hormozi《$100M Offers》）、垄断视角（Thiel《从 0 到 1》）、产品视角（乔布斯传）——每位打分并给出最大的一条反对意见，最后合成 Go / No-Go。",
+   "oneline": "创业董事会：把你的生意点子摆到三位董事面前各评一遍——报价视角（Hormozi《$100M …",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/founder-board.html",
+   "repo": "today-founder-board",
+   "repo_url": "https://github.com/AlibabaDamo888/today-founder-board",
+   "install": "git clone https://github.com/AlibabaDamo888/today-founder-board.git ~/.today/skills/user/founder-board",
+   "tags": [
+    "这个点子怎么样",
+    "帮我挑挑毛病",
+    "这事值不值得做",
+    "董事会评审一下"
+   ],
+   "batch": "第五批"
+  },
+  {
+   "slug": "founder-cfo",
+   "title": "founder-cfo",
+   "description": "创业 CFO：花钱前先算账——单件毛利、达量后的真利润、每天/每月的盈亏平衡点、第一年逐月现金流、回本前要垫多少钱、回本要多久，以及降价/促销/退货时利润怎么变。",
+   "oneline": "创业 CFO：花钱前先算账——单件毛利、达量后的真利润、每天/每月的盈亏平衡点、第一年逐月现…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/founder-cfo.html",
+   "repo": "today-founder-cfo",
+   "repo_url": "https://github.com/AlibabaDamo888/today-founder-cfo",
+   "install": "git clone https://github.com/AlibabaDamo888/today-founder-cfo.git ~/.today/skills/user/founder-cfo",
+   "tags": [
+    "这生意赚钱吗",
+    "要垫多少钱",
+    "多久回本",
+    "卖多少才保本",
+    "毛利怎么算"
+   ],
+   "batch": "第五批"
+  },
+  {
+   "slug": "founder-consumer",
+   "title": "founder-consumer",
+   "description": "模拟买家面板：生成一批（默认 100 个，--quick 20 个）不同收入/年龄/消费习惯/顾虑的虚拟买家，看同一份 pitch，统计谁买、谁不买、为什么（价格？信任？不需要？），用来赛前验卖点。",
+   "oneline": "模拟买家面板：生成一批（默认 100 个，--quick 20 个）不同收入/年龄/消费习惯…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/founder-consumer.html",
+   "repo": "today-founder-consumer",
+   "repo_url": "https://github.com/AlibabaDamo888/today-founder-consumer",
+   "install": "git clone https://github.com/AlibabaDamo888/today-founder-consumer.git ~/.today/skills/user/founder-consumer",
+   "tags": [
+    "模拟买家试试",
+    "找一百个人挑毛病",
+    "这个 pitch 能不能卖"
+   ],
+   "batch": "第五批"
+  },
+  {
+   "slug": "founder-marketing",
+   "title": "founder-marketing",
+   "description": "市场总监：把买家画像和竞品地图变成定位语、选对渠道、排出 30 天带日期的上线计划、写前 10 个钩子、分预算，并列出要盯的 3 个数；每条信息都在回应买家真实的反对理由。",
+   "oneline": "市场总监：把买家画像和竞品地图变成定位语、选对渠道、排出 30 天带日期的上线计划、写前 1…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/founder-marketing.html",
+   "repo": "today-founder-marketing",
+   "repo_url": "https://github.com/AlibabaDamo888/today-founder-marketing",
+   "install": "git clone https://github.com/AlibabaDamo888/today-founder-marketing.git ~/.today/skills/user/founder-marketing",
+   "tags": [
+    "怎么推广",
+    "定位语怎么写",
+    "30 天上线计划",
+    "前十个钩子"
+   ],
+   "batch": "第五批"
+  },
+  {
+   "slug": "founder-offer",
+   "title": "founder-offer",
+   "description": "把产品做成「无法拒绝的报价」：列出买家达成目标路上的每个障碍→每个障碍给一个方案→只留「便宜交付、买家看重」的→加上诚实的赠品、能兑现的保证、真实的紧迫感和一个说得出嘴的名字；用价值公式打分。",
+   "oneline": "把产品做成「无法拒绝的报价」：列出买家达成目标路上的每个障碍→每个障碍给一个方案→只留「便宜…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/founder-offer.html",
+   "repo": "today-founder-offer",
+   "repo_url": "https://github.com/AlibabaDamo888/today-founder-offer",
+   "install": "git clone https://github.com/AlibabaDamo888/today-founder-offer.git ~/.today/skills/user/founder-offer",
+   "tags": [
+    "报价怎么设计",
+    "怎么让客户觉得值",
+    "套餐怎么搭",
+    "起个报价名字"
+   ],
+   "batch": "第五批"
+  },
+  {
+   "slug": "founder-plan",
+   "title": "founder-plan",
+   "description": "商业计划书汇总：把其他 founder 技能写下的结论（董事会裁定、竞品、买家面板、定价、报价、财务、营销、品牌、运营、上线计划）合成一份完整计划；顶部的结论「能赚钱 / 还不能」由数字算出来，不是手写。",
+   "oneline": "商业计划书汇总：把其他 founder 技能写下的结论（董事会裁定、竞品、买家面板、定价、报…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/founder-plan.html",
+   "repo": "today-founder-plan",
+   "repo_url": "https://github.com/AlibabaDamo888/today-founder-plan",
+   "install": "git clone https://github.com/AlibabaDamo888/today-founder-plan.git ~/.today/skills/user/founder-plan",
+   "tags": [
+    "合成一份商业计划",
+    "汇总一下",
+    "出一份 business plan"
+   ],
+   "batch": "第五批"
+  },
+  {
+   "slug": "founder-pricing",
+   "title": "founder-pricing",
+   "description": "定价研究：用「太便宜 / 划算 / 偏贵 / 太贵」四个价格的 Van Westendorp 价格敏感度区间，对照竞品实价与你的毛利，给出建议价、好/更好/最好三档阶梯与首批用户的开价。",
+   "oneline": "定价研究：用「太便宜 / 划算 / 偏贵 / 太贵」四个价格的 Van Westendorp…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/founder-pricing.html",
+   "repo": "today-founder-pricing",
+   "repo_url": "https://github.com/AlibabaDamo888/today-founder-pricing",
+   "install": "git clone https://github.com/AlibabaDamo888/today-founder-pricing.git ~/.today/skills/user/founder-pricing",
+   "tags": [
+    "定多少钱合适",
+    "价格怎么定",
+    "贵了还是便宜了",
+    "三档价格怎么设"
+   ],
+   "batch": "第五批"
+  },
+  {
    "slug": "geo-cn",
    "title": "geo-cn",
    "description": "外贸独立站 AI 搜索优化（GEO）· 国内篇：输入域名 → 体检 → 中文报告与优化清单；附国内 AI 爬虫/索引来源卡片与模板。",
@@ -840,6 +1725,25 @@
     "Perplexity 引用竞品"
    ],
    "batch": "自研 · 外贸独立站 GEO"
+  },
+  {
+   "slug": "geo-optimizer",
+   "title": "geo-optimizer",
+   "description": "AI 搜索可见度优化：查 ChatGPT/Claude/Perplexity/Gemini/AI Overviews 里的品牌提及与引用，做买家问题基线、事实一致性检查与优化策略。",
+   "oneline": "AI 搜索可见度优化：查 ChatGPT/Claude/Perplexity/Gemini/…",
+   "category": "trade",
+   "category_name": "做外贸",
+   "url": "https://todayaiku.cn/skills/geo-optimizer.html",
+   "repo": "today-geo-optimizer",
+   "repo_url": "https://github.com/AlibabaDamo888/today-geo-optimizer",
+   "install": "git clone https://github.com/AlibabaDamo888/today-geo-optimizer.git ~/.today/skills/user/geo-optimizer",
+   "tags": [
+    "AI 搜索里有没有我们",
+    "ChatGPT 会推荐我们吗",
+    "做 GEO 优化",
+    "AI 回答把我们说错了"
+   ],
+   "batch": "第六批"
   },
   {
    "slug": "geo-sleuth",
@@ -989,6 +1893,25 @@
    "batch": "第二批"
   },
   {
+   "slug": "hooked-ux",
+   "title": "hooked-ux",
+   "description": "上瘾模型（Hooked）：用「触发 → 行动 → 可变奖励 → 投入」四步设计习惯循环（通知、连续打卡、奖励、动态流），也能用它检查这东西是不是在操纵人。",
+   "oneline": "上瘾模型（Hooked）：用「触发 → 行动 → 可变奖励 → 投入」四步设计习惯循环（通知…",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/hooked-ux.html",
+   "repo": "today-hooked-ux",
+   "repo_url": "https://github.com/AlibabaDamo888/today-hooked-ux",
+   "install": "git clone https://github.com/AlibabaDamo888/today-hooked-ux.git ~/.today/skills/user/hooked-ux",
+   "tags": [
+    "怎么让用户经常来",
+    "打卡机制怎么设计",
+    "通知怎么推",
+    "这设计是不是在操纵人"
+   ],
+   "batch": "第五批"
+  },
+  {
    "slug": "hot-radar",
    "title": "hot-radar",
    "description": "多平台热榜雷达：一次抓取今日头条、百度、微博、知乎、抖音、B站热搜、澎湃、财联社、华尔街见闻、凤凰、贴吧共 11 个公开热榜，按你的关注词筛出相关热点，并与上次快照对比标出新增。",
@@ -1001,6 +1924,82 @@
    "install": "git clone https://github.com/AlibabaDamo888/today-hot-radar.git ~/.today/skills/user/hot-radar",
    "tags": [],
    "batch": "第一批"
+  },
+  {
+   "slug": "html-diagram",
+   "title": "html-diagram",
+   "description": "用自包含 HTML 画图：选对模型（流程/拓扑/状态/层级/时间线/数量）与渲染方式（内联 SVG、HTML/CSS 布局、canvas），让关系一眼看懂。",
+   "oneline": "用自包含 HTML 画图：选对模型（流程/拓扑/状态/层级/时间线/数量）与渲染方式（内联 …",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/html-diagram.html",
+   "repo": "today-html-diagram",
+   "repo_url": "https://github.com/AlibabaDamo888/today-html-diagram",
+   "install": "git clone https://github.com/AlibabaDamo888/today-html-diagram.git ~/.today/skills/user/html-diagram",
+   "tags": [
+    "画个流程图",
+    "画张架构图",
+    "状态机图",
+    "做个交互图"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "html-plan",
+   "title": "html-plan",
+   "description": "把现有材料（PRD、笔记、会议记录）做成清晰的 HTML 计划页：保留原文可追溯，理顺层级、顺序、负责人、依赖与评审点。",
+   "oneline": "把现有材料（PRD、笔记、会议记录）做成清晰的 HTML 计划页：保留原文可追溯，理顺层级、…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/html-plan.html",
+   "repo": "today-html-plan",
+   "repo_url": "https://github.com/AlibabaDamo888/today-html-plan",
+   "install": "git clone https://github.com/AlibabaDamo888/today-html-plan.git ~/.today/skills/user/html-plan",
+   "tags": [
+    "做成计划页面",
+    "把这份 PRD 排成 HTML",
+    "做成带依赖和负责人的计划页",
+    "plan 做成网页"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "html-prototype",
+   "title": "html-prototype",
+   "description": "做能点、能响应式的单文件 HTML 原型/高保真模型：从对话里推设计语言，选定一个可信场景，做全状态与完整交互，并核对后交付。",
+   "oneline": "做能点、能响应式的单文件 HTML 原型/高保真模型：从对话里推设计语言，选定一个可信场景，…",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/html-prototype.html",
+   "repo": "today-html-prototype",
+   "repo_url": "https://github.com/AlibabaDamo888/today-html-prototype",
+   "install": "git clone https://github.com/AlibabaDamo888/today-html-prototype.git ~/.today/skills/user/html-prototype",
+   "tags": [
+    "做个可点的原型",
+    "做一个界面模型",
+    "高保真原型",
+    "mockup 做成网页"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "html-wireframe",
+   "title": "html-wireframe",
+   "description": "低保真 HTML 线框：先验证信息层级、内容、导航、任务流与响应式结构，再谈视觉。故意保持粗糙，别在上面描细节。",
+   "oneline": "低保真 HTML 线框：先验证信息层级、内容、导航、任务流与响应式结构，再谈视觉。故意保持粗…",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/html-wireframe.html",
+   "repo": "today-html-wireframe",
+   "repo_url": "https://github.com/AlibabaDamo888/today-html-wireframe",
+   "install": "git clone https://github.com/AlibabaDamo888/today-html-wireframe.git ~/.today/skills/user/html-wireframe",
+   "tags": [
+    "画个线框",
+    "先看结构不看样式",
+    "线框图",
+    "wireframe"
+   ],
+   "batch": "第六批"
   },
   {
    "slug": "huashu-design",
@@ -1068,6 +2067,63 @@
    "install": "git clone https://github.com/AlibabaDamo888/today-i-have-adhd.git ~/.today/skills/user/i-have-adhd",
    "tags": [],
    "batch": "第一批"
+  },
+  {
+   "slug": "impeccable",
+   "title": "impeccable",
+   "description": "前端设计全套：设计、重设计、评审、审计、打磨、动效，覆盖网站/落地页/仪表盘/组件/设计系统；有多模式命令表与本地脚本。",
+   "oneline": "前端设计全套：设计、重设计、评审、审计、打磨、动效，覆盖网站/落地页/仪表盘/组件/设计系统…",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/impeccable.html",
+   "repo": "today-impeccable",
+   "repo_url": "https://github.com/AlibabaDamo888/today-impeccable",
+   "install": "git clone https://github.com/AlibabaDamo888/today-impeccable.git ~/.today/skills/user/impeccable",
+   "tags": [
+    "帮我做前端设计",
+    "评审下这个界面",
+    "打磨一下 UI",
+    "审计下这个页面的设计"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "improve-animations",
+   "title": "improve-animations",
+   "description": "审查并修已有动效：六个入口（review 评审 / audit 全站 / find 找问题 / remove 该删的 / plan 方案 / interrupt 打断问题），每个都有独立清单文件。",
+   "oneline": "审查并修已有动效：六个入口（review 评审 / audit 全站 / find 找问题 …",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/improve-animations.html",
+   "repo": "today-improve-animations",
+   "repo_url": "https://github.com/AlibabaDamo888/today-improve-animations",
+   "install": "git clone https://github.com/AlibabaDamo888/today-improve-animations.git ~/.today/skills/user/improve-animations",
+   "tags": [
+    "帮我看看这段动画",
+    "动画很卡",
+    "这个动效要不要留",
+    "为什么掉帧"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "interaction-design",
+   "title": "interaction-design",
+   "description": "微交互与动效设计：按钮/开关/加载/空态/错误反馈的过渡与状态，何时用多长、怎么做到无障碍。",
+   "oneline": "微交互与动效设计：按钮/开关/加载/空态/错误反馈的过渡与状态，何时用多长、怎么做到无障碍。",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/interaction-design.html",
+   "repo": "today-interaction-design",
+   "repo_url": "https://github.com/AlibabaDamo888/today-interaction-design",
+   "install": "git clone https://github.com/AlibabaDamo888/today-interaction-design.git ~/.today/skills/user/interaction-design",
+   "tags": [
+    "按钮点下去没反馈",
+    "加载状态怎么设计",
+    "交互动效怎么做",
+    "微交互细节"
+   ],
+   "batch": "第六批"
   },
   {
    "slug": "interview-prep",
@@ -1160,6 +2216,25 @@
    "batch": "第四批"
   },
   {
+   "slug": "kaogong-study-tracker",
+   "title": "kaogong-study-tracker",
+   "description": "朱批录 · 考公备考追踪：汇报做题成绩（「今天判断推理错了 8 道」）就自动记错题、分错因、每日打卡、统计弱项、安排二刷，还能导出 Excel。国考/省考/事业单位通用。",
+   "oneline": "朱批录 · 考公备考追踪：汇报做题成绩（「今天判断推理错了 8 道」）就自动记错题、分错因、…",
+   "category": "learn",
+   "category_name": "学新东西",
+   "url": "https://todayaiku.cn/skills/kaogong-study-tracker.html",
+   "repo": "today-kaogong-study-tracker",
+   "repo_url": "https://github.com/AlibabaDamo888/today-kaogong-study-tracker",
+   "install": "git clone https://github.com/AlibabaDamo888/today-kaogong-study-tracker.git ~/.today/skills/user/kaogong-study-tracker",
+   "tags": [
+    "今天做题错了几个",
+    "帮我记一下今天的行测",
+    "看看我的弱项",
+    "导出错题本"
+   ],
+   "batch": "第五批"
+  },
+  {
    "slug": "khazix",
    "title": "khazix",
    "description": "卡兹克（Khazix）写作 + 横纵分析法深度研究：公众号长文按写作规范与质量检查成稿；产品或公司、概念、技术、人物用「纵轴历史 + 横轴对比 + 交汇判断」做万字级深度报告。",
@@ -1176,6 +2251,25 @@
     "帮我深入研究一下这家公司"
    ],
    "batch": "第三批"
+  },
+  {
+   "slug": "kpi-dashboard-design",
+   "title": "kpi-dashboard-design",
+   "description": "设计 KPI 看板：选指标（MRR、流失、LTV/CAC 等）、定层级与刷新频率、选图表、设告警阈值与排障路径。",
+   "oneline": "设计 KPI 看板：选指标（MRR、流失、LTV/CAC 等）、定层级与刷新频率、选图表、设…",
+   "category": "automation",
+   "category_name": "数据与自动化",
+   "url": "https://todayaiku.cn/skills/kpi-dashboard-design.html",
+   "repo": "today-kpi-dashboard-design",
+   "repo_url": "https://github.com/AlibabaDamo888/today-kpi-dashboard-design",
+   "install": "git clone https://github.com/AlibabaDamo888/today-kpi-dashboard-design.git ~/.today/skills/user/kpi-dashboard-design",
+   "tags": [
+    "设计一个 KPI 看板",
+    "管理层看板放哪些指标",
+    "SaaS 该看什么指标",
+    "看板怎么排"
+   ],
+   "batch": "第六批"
   },
   {
    "slug": "language-learning-plan",
@@ -1231,6 +2325,44 @@
    "batch": "第五批"
   },
   {
+   "slug": "launch-readiness-auditor",
+   "title": "launch-readiness-auditor",
+   "description": "发布就绪审计：一次只跑一个 RAMP 剖面（发布前 / 执行中 / 发布后），按清单判定能不能往下走，给报告与结论。",
+   "oneline": "发布就绪审计：一次只跑一个 RAMP 剖面（发布前 / 执行中 / 发布后），按清单判定能不…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/launch-readiness-auditor.html",
+   "repo": "today-launch-readiness-auditor",
+   "repo_url": "https://github.com/AlibabaDamo888/today-launch-readiness-auditor",
+   "install": "git clone https://github.com/AlibabaDamo888/today-launch-readiness-auditor.git ~/.today/skills/user/launch-readiness-auditor",
+   "tags": [
+    "我们准备好发布了吗",
+    "发布前查一遍",
+    "发布复盘",
+    "发布有没有漏洞"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "lean-analytics",
+   "title": "lean-analytics",
+   "description": "精益分析：给创业公司挑一个唯一的北极星指标、定合理目标、判断一个数是「好」还是「差」、审一张看板——面向增长阶段的漏斗与留存分析。",
+   "oneline": "精益分析：给创业公司挑一个唯一的北极星指标、定合理目标、判断一个数是「好」还是「差」、审一张…",
+   "category": "automation",
+   "category_name": "数据与自动化",
+   "url": "https://todayaiku.cn/skills/lean-analytics.html",
+   "repo": "today-lean-analytics",
+   "repo_url": "https://github.com/AlibabaDamo888/today-lean-analytics",
+   "install": "git clone https://github.com/AlibabaDamo888/today-lean-analytics.git ~/.today/skills/user/lean-analytics",
+   "tags": [
+    "该盯哪个指标",
+    "这个数据算好还是差",
+    "看板怎么精简",
+    "北极星指标"
+   ],
+   "batch": "第五批"
+  },
+  {
    "slug": "learn-from-materials",
    "title": "learn-from-materials",
    "description": "把一份长材料拆成可追溯的学习单元（原文定位 → 解释 → 关系 → 自测），再生成带出处标注的学习页。",
@@ -1251,6 +2383,25 @@
    "batch": "第四批"
   },
   {
+   "slug": "learn-taste",
+   "title": "learn-taste",
+   "description": "把你在这次会话里的设计纠正沉淀成规则（带原因）写进 DESIGN.md、项目技能或 lint 检查，下次不再犯同一个错。",
+   "oneline": "把你在这次会话里的设计纠正沉淀成规则（带原因）写进 DESIGN.md、项目技能或 lint…",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/learn-taste.html",
+   "repo": "today-learn-taste",
+   "repo_url": "https://github.com/AlibabaDamo888/today-learn-taste",
+   "install": "git clone https://github.com/AlibabaDamo888/today-learn-taste.git ~/.today/skills/user/learn-taste",
+   "tags": [
+    "把刚才的纠正记下来",
+    "以后都按这个来",
+    "写进设计规范",
+    "记住这个偏好"
+   ],
+   "batch": "第六批"
+  },
+  {
    "slug": "lenny-skills",
    "title": "lenny-skills",
    "description": "产品/职场/管理的实战方法集（取 14 个子技能）：职业转型、谈薪、定位、用户访谈、竞争战略、ICP、取舍评估、高风险决策、向上管理、OKR、时间精力、书面沟通、公开演讲、高管沟通。",
@@ -1267,6 +2418,78 @@
     "帮我写个工作定位"
    ],
    "batch": "第三批"
+  },
+  {
+   "slug": "li-audit",
+   "title": "li-audit",
+   "description": "LinkedIn 内容复盘：把你已发过的帖子和数据（曝光、互动、涨粉）拿来小结——哪类帖真的有效、为什么、该停什么、该加倍什么。",
+   "oneline": "LinkedIn 内容复盘：把你已发过的帖子和数据（曝光、互动、涨粉）拿来小结——哪类帖真的…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/li-audit.html",
+   "repo": "today-li-audit",
+   "repo_url": "https://github.com/AlibabaDamo888/today-li-audit",
+   "install": "git clone https://github.com/AlibabaDamo888/today-li-audit.git ~/.today/skills/user/li-audit",
+   "tags": [
+    "我的领英数据怎么样",
+    "哪类帖子有效",
+    "为什么没人看"
+   ],
+   "batch": "第五批"
+  },
+  {
+   "slug": "li-comment",
+   "title": "li-comment",
+   "description": "写 LinkedIn 评论：别人帖子下留一条像「有观点的人」而不是机器人的评论——针对原文某个具体点，加自己的经验或反对。",
+   "oneline": "写 LinkedIn 评论：别人帖子下留一条像「有观点的人」而不是机器人的评论——针对原文某…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/li-comment.html",
+   "repo": "today-li-comment",
+   "repo_url": "https://github.com/AlibabaDamo888/today-li-comment",
+   "install": "git clone https://github.com/AlibabaDamo888/today-li-comment.git ~/.today/skills/user/li-comment",
+   "tags": [
+    "帮我评论这条",
+    "这条怎么回",
+    "写条有观点的评论"
+   ],
+   "batch": "第五批"
+  },
+  {
+   "slug": "li-profile",
+   "title": "li-profile",
+   "description": "LinkedIn 个人主页打分与改写：按 12 项评分表给 100 分制打分，逐项改写失分处——标题、关于、经历、精选、横幅。",
+   "oneline": "LinkedIn 个人主页打分与改写：按 12 项评分表给 100 分制打分，逐项改写失分处…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/li-profile.html",
+   "repo": "today-li-profile",
+   "repo_url": "https://github.com/AlibabaDamo888/today-li-profile",
+   "install": "git clone https://github.com/AlibabaDamo888/today-li-profile.git ~/.today/skills/user/li-profile",
+   "tags": [
+    "帮我看看领英主页",
+    "改一下我的 headline",
+    "主页怎么优化"
+   ],
+   "batch": "第五批"
+  },
+  {
+   "slug": "li-reply",
+   "title": "li-reply",
+   "description": "回复自己帖下的评论：逐条拟回复，先分类「值得回 / 可以回 / 不必回」（潜客、同行、批评、喷子），潜客与批评优先，每条给一句能继续对话的回复。",
+   "oneline": "回复自己帖下的评论：逐条拟回复，先分类「值得回 / 可以回 / 不必回」（潜客、同行、批评、…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/li-reply.html",
+   "repo": "today-li-reply",
+   "repo_url": "https://github.com/AlibabaDamo888/today-li-reply",
+   "install": "git clone https://github.com/AlibabaDamo888/today-li-reply.git ~/.today/skills/user/li-reply",
+   "tags": [
+    "帮我看下评论怎么回",
+    "这个人怎么答",
+    "评论区怎么回"
+   ],
+   "batch": "第五批"
   },
   {
    "slug": "linkedin-post",
@@ -1532,6 +2755,25 @@
    "batch": "第四批"
   },
   {
+   "slug": "message-house-builder",
+   "title": "message-house-builder",
+   "description": "从定位画布搭信息屋：一句话定位、标语、三根价值支柱、分人群的证据点（标实测/用户提供/待补），外加 PR-FAQ 叙述骨架与分渠道说法。",
+   "oneline": "从定位画布搭信息屋：一句话定位、标语、三根价值支柱、分人群的证据点（标实测/用户提供/待补）…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/message-house-builder.html",
+   "repo": "today-message-house-builder",
+   "repo_url": "https://github.com/AlibabaDamo888/today-message-house-builder",
+   "install": "git clone https://github.com/AlibabaDamo888/today-message-house-builder.git ~/.today/skills/user/message-house-builder",
+   "tags": [
+    "搭个信息屋",
+    "写个 PR-FAQ",
+    "发布要说的核心话是什么",
+    "列三根价值支柱"
+   ],
+   "batch": "第六批"
+  },
+  {
    "slug": "minimalistic-graphics",
    "title": "minimalistic-graphics",
    "description": "极简黑白线稿动画：细线台阶一级级升起、小白点一级级跳上去，到顶后绕它画一圈轨道，再换成第二行短字；顶部一行安静的小写文字。",
@@ -1546,6 +2788,25 @@
     "极简线条动画",
     "台阶动画",
     "黑白线稿动效"
+   ],
+   "batch": "第五批"
+  },
+  {
+   "slug": "monetizing-innovation",
+   "title": "monetizing-innovation",
+   "description": "创新变现（定价与包装）：怎么给产品定价、怎么把功能分进套餐、免费试用还是免费版、怎么测客户到底愿意付多少——用「无差别价格点」等方法而不是拍脑袋。",
+   "oneline": "创新变现（定价与包装）：怎么给产品定价、怎么把功能分进套餐、免费试用还是免费版、怎么测客户到…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/monetizing-innovation.html",
+   "repo": "today-monetizing-innovation",
+   "repo_url": "https://github.com/AlibabaDamo888/today-monetizing-innovation",
+   "install": "git clone https://github.com/AlibabaDamo888/today-monetizing-innovation.git ~/.today/skills/user/monetizing-innovation",
+   "tags": [
+    "定价怎么定",
+    "功能怎么分套餐",
+    "要不要做免费版",
+    "怎么测付费意愿"
    ],
    "batch": "第五批"
   },
@@ -1822,6 +3083,25 @@
    "batch": "第五批"
   },
   {
+   "slug": "nda-review",
+   "title": "nda-review",
+   "description": "收进来的 NDA 快速分级：绿（常规可签）/ 黄（要点需律师看）/ 红（有阻断条款），只为省律师时间，不做终签。",
+   "oneline": "收进来的 NDA 快速分级：绿（常规可签）/ 黄（要点需律师看）/ 红（有阻断条款），只为省…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/nda-review.html",
+   "repo": "today-nda-review",
+   "repo_url": "https://github.com/AlibabaDamo888/today-nda-review",
+   "install": "git clone https://github.com/AlibabaDamo888/today-nda-review.git ~/.today/skills/user/nda-review",
+   "tags": [
+    "审一下这份 NDA",
+    "这个保密协议能签吗",
+    "NDA 有坑吗",
+    "帮我看看这份保密协议"
+   ],
+   "batch": "第六批"
+  },
+  {
    "slug": "nuwa",
    "title": "nuwa",
    "description": "女娲造人：输入人名/主题/模糊需求，自动调研 → 提炼思维框架 → 生成可运行的人物 Skill。",
@@ -1856,6 +3136,63 @@
     "写一个 Obsidian Bases 视图"
    ],
    "batch": "第三批"
+  },
+  {
+   "slug": "offer-claims-registry",
+   "title": "offer-claims-registry",
+   "description": "销售主张台账：把每条宣传说法、它的证据、必要披露、条款与复审日期记下来，并追踪当前在用的优惠（只追加、不改旧记录）。",
+   "oneline": "销售主张台账：把每条宣传说法、它的证据、必要披露、条款与复审日期记下来，并追踪当前在用的优惠…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/offer-claims-registry.html",
+   "repo": "today-offer-claims-registry",
+   "repo_url": "https://github.com/AlibabaDamo888/today-offer-claims-registry",
+   "install": "git clone https://github.com/AlibabaDamo888/today-offer-claims-registry.git ~/.today/skills/user/offer-claims-registry",
+   "tags": [
+    "把这个说法记入台账",
+    "这句宣传有证据吗",
+    "记录下在用优惠",
+    "这个数字出处在哪"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "one-page-marketing",
+   "title": "one-page-marketing",
+   "description": "一页纸营销计划：小生意也能写完——定位目标客户、写一句话卖点、选渠道、定跟进与转介绍；一张纸讲清。",
+   "oneline": "一页纸营销计划：小生意也能写完——定位目标客户、写一句话卖点、选渠道、定跟进与转介绍；一张纸…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/one-page-marketing.html",
+   "repo": "today-one-page-marketing",
+   "repo_url": "https://github.com/AlibabaDamo888/today-one-page-marketing",
+   "install": "git clone https://github.com/AlibabaDamo888/today-one-page-marketing.git ~/.today/skills/user/one-page-marketing",
+   "tags": [
+    "一页纸营销计划",
+    "小生意怎么推广",
+    "客户从哪来",
+    "怎么做转介绍"
+   ],
+   "batch": "第五批"
+  },
+  {
+   "slug": "one-pager",
+   "title": "one-pager",
+   "description": "做给同事看的一页纸：一个想法早期征求反应，或工作复盘。读者是新手、只有一分钟：图大、字少，但关键细节不少。",
+   "oneline": "做给同事看的一页纸：一个想法早期征求反应，或工作复盘。读者是新手、只有一分钟：图大、字少，但…",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/one-pager.html",
+   "repo": "today-one-pager",
+   "repo_url": "https://github.com/AlibabaDamo888/today-one-pager",
+   "install": "git clone https://github.com/AlibabaDamo888/today-one-pager.git ~/.today/skills/user/one-pager",
+   "tags": [
+    "做一页纸",
+    "给同事看的介绍页",
+    "一页讲清这个想法",
+    "one-pager"
+   ],
+   "batch": "第六批"
   },
   {
    "slug": "options-strategy-advisor",
@@ -1916,6 +3253,25 @@
    "batch": "第四批"
   },
   {
+   "slug": "performance-optimization",
+   "title": "performance-optimization",
+   "description": "先测再优化：从前端 Core Web Vitals 到后端查询与数据库，按「测量→找瓶颈→改→再测」的流程走。",
+   "oneline": "先测再优化：从前端 Core Web Vitals 到后端查询与数据库，按「测量→找瓶颈→改…",
+   "category": "automation",
+   "category_name": "数据与自动化",
+   "url": "https://todayaiku.cn/skills/performance-optimization.html",
+   "repo": "today-performance-optimization",
+   "repo_url": "https://github.com/AlibabaDamo888/today-performance-optimization",
+   "install": "git clone https://github.com/AlibabaDamo888/today-performance-optimization.git ~/.today/skills/user/performance-optimization",
+   "tags": [
+    "这个页面好慢",
+    "优化下性能",
+    "N+1 查询怎么查",
+    "LCP 怎么降"
+   ],
+   "batch": "第六批"
+  },
+  {
    "slug": "photo-to-scanned-pdf",
    "title": "photo-to-scanned-pdf",
    "description": "把手机拍的多页纸质文档（合同、收据、证书、手写笔记）处理成干净的 A4 扫描质 PDF，并可替换已有扫描件里的页。",
@@ -1934,6 +3290,44 @@
     "A4 拼 PDF"
    ],
    "batch": "第四批"
+  },
+  {
+   "slug": "pick-ui-library",
+   "title": "pick-ui-library",
+   "description": "前端小部件选库速查：toast、抽屉、命令面板、OTP 输入、数字动画、图表、虚拟列表、拖拽、状态管理、样式方案，直接给库名与常见选错的坑。",
+   "oneline": "前端小部件选库速查：toast、抽屉、命令面板、OTP 输入、数字动画、图表、虚拟列表、拖拽…",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/pick-ui-library.html",
+   "repo": "today-pick-ui-library",
+   "repo_url": "https://github.com/AlibabaDamo888/today-pick-ui-library",
+   "install": "git clone https://github.com/AlibabaDamo888/today-pick-ui-library.git ~/.today/skills/user/pick-ui-library",
+   "tags": [
+    "toast 用哪个库",
+    "拖拽排序用什么",
+    "前端选型推荐",
+    "命令面板用什么库"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "planning-and-task-breakdown",
+   "title": "planning-and-task-breakdown",
+   "description": "把需求或规格拆成有顺序、有验收标准的小任务，每个任务小到能一口气做完并验证，还标出可并行的部分。",
+   "oneline": "把需求或规格拆成有顺序、有验收标准的小任务，每个任务小到能一口气做完并验证，还标出可并行的部分。",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/planning-and-task-breakdown.html",
+   "repo": "today-planning-and-task-breakdown",
+   "repo_url": "https://github.com/AlibabaDamo888/today-planning-and-task-breakdown",
+   "install": "git clone https://github.com/AlibabaDamo888/today-planning-and-task-breakdown.git ~/.today/skills/user/planning-and-task-breakdown",
+   "tags": [
+    "帮我把这个拆成任务",
+    "这活从哪开始",
+    "做个实施计划",
+    "拆一下步骤"
+   ],
+   "batch": "第六批"
   },
   {
    "slug": "planning-with-files",
@@ -1992,6 +3386,44 @@
    "batch": "第五批"
   },
   {
+   "slug": "positioning-mapper",
+   "title": "positioning-mapper",
+   "description": "用 Dunford 定位画布理清定位：竞品替代方案（含「表格」和「现状」）、独特属性、价值链、滩头人群打分，输出定位画布。",
+   "oneline": "用 Dunford 定位画布理清定位：竞品替代方案（含「表格」和「现状」）、独特属性、价值链…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/positioning-mapper.html",
+   "repo": "today-positioning-mapper",
+   "repo_url": "https://github.com/AlibabaDamo888/today-positioning-mapper",
+   "install": "git clone https://github.com/AlibabaDamo888/today-positioning-mapper.git ~/.today/skills/user/positioning-mapper",
+   "tags": [
+    "帮我们定位",
+    "我们跟谁竞争",
+    "选个目标人群",
+    "写定位话术"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "postmortem-writing",
+   "title": "postmortem-writing",
+   "description": "写复盘/事故报告：对事不对人，时间线、根因分析、影响范围、补救动作与负责人期限。",
+   "oneline": "写复盘/事故报告：对事不对人，时间线、根因分析、影响范围、补救动作与负责人期限。",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/postmortem-writing.html",
+   "repo": "today-postmortem-writing",
+   "repo_url": "https://github.com/AlibabaDamo888/today-postmortem-writing",
+   "install": "git clone https://github.com/AlibabaDamo888/today-postmortem-writing.git ~/.today/skills/user/postmortem-writing",
+   "tags": [
+    "写个复盘",
+    "事故报告怎么写",
+    "这次故障怎么总结",
+    "无责复盘模板"
+   ],
+   "batch": "第六批"
+  },
+  {
    "slug": "pptx-posters",
    "title": "pptx-posters",
    "description": "用 python-pptx 生成可编辑、无宏的学术/会议海报 PPTX，或审已有 PPT：排版、可读性、图、字号。",
@@ -2026,6 +3458,63 @@
     "假设已经失败了找原因"
    ],
    "batch": "第四批"
+  },
+  {
+   "slug": "predictable-revenue",
+   "title": "predictable-revenue",
+   "description": "可预测收入（Predictable Revenue）：B2B 销售团队怎么分工——勘探与成交拆开、写开发信、算要几个销售和多少线索才够数。",
+   "oneline": "可预测收入（Predictable Revenue）：B2B 销售团队怎么分工——勘探与成交…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/predictable-revenue.html",
+   "repo": "today-predictable-revenue",
+   "repo_url": "https://github.com/AlibabaDamo888/today-predictable-revenue",
+   "install": "git clone https://github.com/AlibabaDamo888/today-predictable-revenue.git ~/.today/skills/user/predictable-revenue",
+   "tags": [
+    "销售团队怎么分工",
+    "要多少线索",
+    "怎么开发客户",
+    "B2B 销售流程"
+   ],
+   "batch": "第五批"
+  },
+  {
+   "slug": "pricing-packaging-planner",
+   "title": "pricing-packaging-planner",
+   "description": "发布定价与打包：档位结构与命名、价值-价格对应、早鸟/发布优惠阶梯（要有真实截止理由）、测试价到正式价的升级路径、保证与退款条款。",
+   "oneline": "发布定价与打包：档位结构与命名、价值-价格对应、早鸟/发布优惠阶梯（要有真实截止理由）、测试…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/pricing-packaging-planner.html",
+   "repo": "today-pricing-packaging-planner",
+   "repo_url": "https://github.com/AlibabaDamo888/today-pricing-packaging-planner",
+   "install": "git clone https://github.com/AlibabaDamo888/today-pricing-packaging-planner.git ~/.today/skills/user/pricing-packaging-planner",
+   "tags": [
+    "帮我设计定价档位",
+    "早鸟价怎么定",
+    "免费版给多少",
+    "发布优惠怎么做"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "prompt-engineering-patterns",
+   "title": "prompt-engineering-patterns",
+   "description": "提示词工程模式库：结构化提示、少样本、思维链、输出格式约束、模板与评测。附带上游参考文档与脚本（高级模式）。",
+   "oneline": "提示词工程模式库：结构化提示、少样本、思维链、输出格式约束、模板与评测。附带上游参考文档与脚…",
+   "category": "automation",
+   "category_name": "数据与自动化",
+   "url": "https://todayaiku.cn/skills/prompt-engineering-patterns.html",
+   "repo": "today-prompt-engineering-patterns",
+   "repo_url": "https://github.com/AlibabaDamo888/today-prompt-engineering-patterns",
+   "install": "git clone https://github.com/AlibabaDamo888/today-prompt-engineering-patterns.git ~/.today/skills/user/prompt-engineering-patterns",
+   "tags": [
+    "优化一下这个提示词",
+    "输出格式总是不对",
+    "帮我写个提示词模板",
+    "few-shot 怎么写"
+   ],
+   "batch": "第六批"
   },
   {
    "slug": "prompt-master",
@@ -2065,6 +3554,25 @@
    "batch": "第四批"
   },
   {
+   "slug": "renewal-tracker",
+   "title": "renewal-tracker",
+   "description": "订阅续约台账：记下合同名、续约日、取消通知截止日（提前几天、自然日还是工作日），查近 90 天要到期的、有没有错过取消窗口。",
+   "oneline": "订阅续约台账：记下合同名、续约日、取消通知截止日（提前几天、自然日还是工作日），查近 90 …",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/renewal-tracker.html",
+   "repo": "today-renewal-tracker",
+   "repo_url": "https://github.com/AlibabaDamo888/today-renewal-tracker",
+   "install": "git clone https://github.com/AlibabaDamo888/today-renewal-tracker.git ~/.today/skills/user/renewal-tracker",
+   "tags": [
+    "最近什么要续约",
+    "有没有快到期的合同",
+    "提醒我取消窗口",
+    "把这份合同加进续约台账"
+   ],
+   "batch": "第六批"
+  },
+  {
    "slug": "research-grants",
    "title": "research-grants",
    "description": "科研项目申请：按 NSF/NIH/DOE/DARPA/国科会等机构的评审要点写研究目标、方案、预算、影响与重新提交。",
@@ -2083,6 +3591,25 @@
    "batch": "第五批"
   },
   {
+   "slug": "responsive-design",
+   "title": "responsive-design",
+   "description": "做响应式布局的现代做法：容器查询、流体字号（clamp）、CSS Grid、移动优先断点与组件级自适应。",
+   "oneline": "做响应式布局的现代做法：容器查询、流体字号（clamp）、CSS Grid、移动优先断点与组…",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/responsive-design.html",
+   "repo": "today-responsive-design",
+   "repo_url": "https://github.com/AlibabaDamo888/today-responsive-design",
+   "install": "git clone https://github.com/AlibabaDamo888/today-responsive-design.git ~/.today/skills/user/responsive-design",
+   "tags": [
+    "响应式怎么写",
+    "手机上错位了",
+    "容器查询怎么用",
+    "字号怎么自适应"
+   ],
+   "batch": "第六批"
+  },
+  {
    "slug": "resume-skills",
    "title": "resume-skills",
    "description": "求职简历与面试工具箱（10 个子技能）：按 JD 改简历、写量化要点、ATS 优化、求职信、JD 拆解、薪资谈判、offer 对比、转行改写、LinkedIn 优化。",
@@ -2099,6 +3626,44 @@
     "帮我写封求职信"
    ],
    "batch": "第三批"
+  },
+  {
+   "slug": "review-proposals",
+   "title": "review-proposals",
+   "description": "审 playbook 更新提案：把审合同时发现的新偏差做法逐条过（采纳/改/拒），采纳后再写进立场手册。",
+   "oneline": "审 playbook 更新提案：把审合同时发现的新偏差做法逐条过（采纳/改/拒），采纳后再写…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/review-proposals.html",
+   "repo": "today-review-proposals",
+   "repo_url": "https://github.com/AlibabaDamo888/today-review-proposals",
+   "install": "git clone https://github.com/AlibabaDamo888/today-review-proposals.git ~/.today/skills/user/review-proposals",
+   "tags": [
+    "看看有哪些手册更新提案",
+    "把手里的偏差变成规则",
+    "定一下以后这类条款怎么处理",
+    "更新立场手册"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "saas-msa-review",
+   "title": "saas-msa-review",
+   "description": "专门审 SaaS/订阅协议：自动续约与取消窗口、涨价机制、数据导出与可迁移性、可用性 SLA、分处理者与 AI 权利。",
+   "oneline": "专门审 SaaS/订阅协议：自动续约与取消窗口、涨价机制、数据导出与可迁移性、可用性 SLA…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/saas-msa-review.html",
+   "repo": "today-saas-msa-review",
+   "repo_url": "https://github.com/AlibabaDamo888/today-saas-msa-review",
+   "install": "git clone https://github.com/AlibabaDamo888/today-saas-msa-review.git ~/.today/skills/user/saas-msa-review",
+   "tags": [
+    "审下这份 SaaS 合同",
+    "自动续约条款有没有问题",
+    "涨价条款能接受吗",
+    "SLA 达标吗"
+   ],
+   "batch": "第六批"
   },
   {
    "slug": "scenario-analyzer",
@@ -2246,6 +3811,234 @@
    "batch": "第五批"
   },
   {
+   "slug": "security-and-hardening",
+   "title": "security-and-hardening",
+   "description": "写代码时顺手做安全加固：先画信任边界（外部输入、鉴权、数据、密钥），再按 OWASP 清单逐项查。",
+   "oneline": "写代码时顺手做安全加固：先画信任边界（外部输入、鉴权、数据、密钥），再按 OWASP 清单逐…",
+   "category": "automation",
+   "category_name": "数据与自动化",
+   "url": "https://todayaiku.cn/skills/security-and-hardening.html",
+   "repo": "today-security-and-hardening",
+   "repo_url": "https://github.com/AlibabaDamo888/today-security-and-hardening",
+   "install": "git clone https://github.com/AlibabaDamo888/today-security-and-hardening.git ~/.today/skills/user/security-and-hardening",
+   "tags": [
+    "这段代码安全吗",
+    "做个安全审查",
+    "有没有注入风险",
+    "查下有没有密钥泄漏"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "security-reviewer",
+   "title": "security-reviewer",
+   "description": "安全审查：对代码与配置找漏洞，按严重度出结构化报告（位置、风险、利用方式、修法），涵盖 OWASP、依赖与云配置。",
+   "oneline": "安全审查：对代码与配置找漏洞，按严重度出结构化报告（位置、风险、利用方式、修法），涵盖 OW…",
+   "category": "automation",
+   "category_name": "数据与自动化",
+   "url": "https://todayaiku.cn/skills/security-reviewer.html",
+   "repo": "today-security-reviewer",
+   "repo_url": "https://github.com/AlibabaDamo888/today-security-reviewer",
+   "install": "git clone https://github.com/AlibabaDamo888/today-security-reviewer.git ~/.today/skills/user/security-reviewer",
+   "tags": [
+    "安全审查一下",
+    "查下有没有漏洞",
+    "这段代码有安全风险吗",
+    "帮我做安全审计"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "seo-audit",
+   "title": "seo-audit",
+   "description": "整站 SEO 体检：抓取分析，给带评分的优先级报告（技术、内容、结构化数据等）。DataForSEO/Google API 都是可选项，不做也能跑。",
+   "oneline": "整站 SEO 体检：抓取分析，给带评分的优先级报告（技术、内容、结构化数据等）。DataFo…",
+   "category": "trade",
+   "category_name": "做外贸",
+   "url": "https://todayaiku.cn/skills/seo-audit.html",
+   "repo": "today-seo-audit",
+   "repo_url": "https://github.com/AlibabaDamo888/today-seo-audit",
+   "install": "git clone https://github.com/AlibabaDamo888/today-seo-audit.git ~/.today/skills/user/seo-audit",
+   "tags": [
+    "做个 SEO 体检",
+    "整站 SEO 有没有问题",
+    "帮我出 SEO 报告",
+    "网站哪里的 SEO 要改"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "seo-cluster",
+   "title": "seo-cluster",
+   "description": "关键词聚类与内容架构：按搜索结果重叠度分簇，设计主从页（hub-and-spoke）和内链布局，给出每篇要写什么。",
+   "oneline": "关键词聚类与内容架构：按搜索结果重叠度分簇，设计主从页（hub-and-spoke）和内链布…",
+   "category": "trade",
+   "category_name": "做外贸",
+   "url": "https://todayaiku.cn/skills/seo-cluster.html",
+   "repo": "today-seo-cluster",
+   "repo_url": "https://github.com/AlibabaDamo888/today-seo-cluster",
+   "install": "git clone https://github.com/AlibabaDamo888/today-seo-cluster.git ~/.today/skills/user/seo-cluster",
+   "tags": [
+    "规划下内容 Cluster",
+    "这些关键词分几篇写",
+    "主从页怎么搭",
+    "内链怎么布"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "seo-content-brief",
+   "title": "seo-content-brief",
+   "description": "写 SEO 内容简报：每节字数、关键词放置、H 标签与 meta 规则、要覆盖的问题、内链位置、必须有的独特信息。",
+   "oneline": "写 SEO 内容简报：每节字数、关键词放置、H 标签与 meta 规则、要覆盖的问题、内链位…",
+   "category": "trade",
+   "category_name": "做外贸",
+   "url": "https://todayaiku.cn/skills/seo-content-brief.html",
+   "repo": "today-seo-content-brief",
+   "repo_url": "https://github.com/AlibabaDamo888/today-seo-content-brief",
+   "install": "git clone https://github.com/AlibabaDamo888/today-seo-content-brief.git ~/.today/skills/user/seo-content-brief",
+   "tags": [
+    "写个内容简报",
+    "这篇文章要覆盖什么",
+    "出个 outline brief",
+    "给写手的要求清单"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "seo-geo",
+   "title": "seo-geo",
+   "description": "让内容被 AI 搜索（AI Overviews、ChatGPT、Perplexity 等）引用：可引用性、实体清晰度、爬虫可抓性、llms.txt、段落结构。",
+   "oneline": "让内容被 AI 搜索（AI Overviews、ChatGPT、Perplexity 等）引…",
+   "category": "trade",
+   "category_name": "做外贸",
+   "url": "https://todayaiku.cn/skills/seo-geo.html",
+   "repo": "today-seo-geo",
+   "repo_url": "https://github.com/AlibabaDamo888/today-seo-geo",
+   "install": "git clone https://github.com/AlibabaDamo888/today-seo-geo.git ~/.today/skills/user/seo-geo",
+   "tags": [
+    "为什么 AI 不引用我",
+    "GEO 怎么做",
+    "AI 搜索优化",
+    "怎么被 ChatGPT 引用"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "short-drama-develop",
+   "title": "short-drama-develop",
+   "description": "把短剧点子、梗概、拆好的原著或多集剧本整理成改编方案：立项简报、导演阐述、核心冲突设定、分集大纲。",
+   "oneline": "把短剧点子、梗概、拆好的原著或多集剧本整理成改编方案：立项简报、导演阐述、核心冲突设定、分集…",
+   "category": "write",
+   "category_name": "写东西",
+   "url": "https://todayaiku.cn/skills/short-drama-develop.html",
+   "repo": "today-short-drama-develop",
+   "repo_url": "https://github.com/AlibabaDamo888/today-short-drama-develop",
+   "install": "git clone https://github.com/AlibabaDamo888/today-short-drama-develop.git ~/.today/skills/user/short-drama-develop",
+   "tags": [
+    "开发这个短剧",
+    "做个立项简报",
+    "写导演阐述",
+    "排分集大纲"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "short-drama-novel-analyze",
+   "title": "short-drama-novel-analyze",
+   "description": "拆长篇小说、连载网文或多章原著：章节索引、改编价值评估、情节提取、爽点与人物成长线梳理、给分集候选。",
+   "oneline": "拆长篇小说、连载网文或多章原著：章节索引、改编价值评估、情节提取、爽点与人物成长线梳理、给分…",
+   "category": "write",
+   "category_name": "写东西",
+   "url": "https://todayaiku.cn/skills/short-drama-novel-analyze.html",
+   "repo": "today-short-drama-novel-analyze",
+   "repo_url": "https://github.com/AlibabaDamo888/today-short-drama-novel-analyze",
+   "install": "git clone https://github.com/AlibabaDamo888/today-short-drama-novel-analyze.git ~/.today/skills/user/short-drama-novel-analyze",
+   "tags": [
+    "拆一下这本小说",
+    "分析下这本原著",
+    "看看适合改短剧吗",
+    "梳理下主线"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "short-drama-review",
+   "title": "short-drama-review",
+   "description": "独立审查短剧产出：原著拆解、大纲、剧本、视觉设定、提示词、分镜、剪辑单与素材成片，做跨场跨镜连戏核查与问题归因。",
+   "oneline": "独立审查短剧产出：原著拆解、大纲、剧本、视觉设定、提示词、分镜、剪辑单与素材成片，做跨场跨镜…",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/short-drama-review.html",
+   "repo": "today-short-drama-review",
+   "repo_url": "https://github.com/AlibabaDamo888/today-short-drama-review",
+   "install": "git clone https://github.com/AlibabaDamo888/today-short-drama-review.git ~/.today/skills/user/short-drama-review",
+   "tags": [
+    "审一下这份剧本",
+    "帮我审下分镜",
+    "查下有没有穿帮",
+    "终审一下"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "short-drama-storyboard",
+   "title": "short-drama-storyboard",
+   "description": "把短剧剧本拆成分镜：切镜有依据、场面调度清楚，每个镜头带首帧/尾帧提示词。也可只草拟单场镜头。",
+   "oneline": "把短剧剧本拆成分镜：切镜有依据、场面调度清楚，每个镜头带首帧/尾帧提示词。也可只草拟单场镜头。",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/short-drama-storyboard.html",
+   "repo": "today-short-drama-storyboard",
+   "repo_url": "https://github.com/AlibabaDamo888/today-short-drama-storyboard",
+   "install": "git clone https://github.com/AlibabaDamo888/today-short-drama-storyboard.git ~/.today/skills/user/short-drama-storyboard",
+   "tags": [
+    "把这场拆成分镜",
+    "镜头怎么设计",
+    "写下首帧提示词",
+    "重头戏怎么拍"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "short-drama-write",
+   "title": "short-drama-write",
+   "description": "写/改/格式化能拍的短剧与漫剧单集剧本：保留作者原文和口吻，按场次与对白格式产出，管去 AI 味润色与续写。",
+   "oneline": "写/改/格式化能拍的短剧与漫剧单集剧本：保留作者原文和口吻，按场次与对白格式产出，管去 AI…",
+   "category": "write",
+   "category_name": "写东西",
+   "url": "https://todayaiku.cn/skills/short-drama-write.html",
+   "repo": "today-short-drama-write",
+   "repo_url": "https://github.com/AlibabaDamo888/today-short-drama-write",
+   "install": "git clone https://github.com/AlibabaDamo888/today-short-drama-write.git ~/.today/skills/user/short-drama-write",
+   "tags": [
+    "写一集短剧",
+    "把大纲写成剧本",
+    "优化下这段对白",
+    "续写下一集"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "short-video-scripter",
+   "title": "short-video-scripter",
+   "description": "写短视频口播脚本（抖音/视频号/TikTok/Reels/Shorts）：按留存闸门分秒节拍（0–2s 钩子 / 2–5s 确认 / 5–15s 兑现 / 结尾循环或 CTA），带字幕、素材关键词与竖屏参数。",
+   "oneline": "写短视频口播脚本（抖音/视频号/TikTok/Reels/Shorts）：按留存闸门分秒节拍…",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/short-video-scripter.html",
+   "repo": "today-short-video-scripter",
+   "repo_url": "https://github.com/AlibabaDamo888/today-short-video-scripter",
+   "install": "git clone https://github.com/AlibabaDamo888/today-short-video-scripter.git ~/.today/skills/user/short-video-scripter",
+   "tags": [
+    "写条短视频脚本",
+    "抖音脚本怎么写",
+    "开头怎么抓住人",
+    "改下这个钩子"
+   ],
+   "batch": "第六批"
+  },
+  {
    "slug": "skillspector",
    "title": "skillspector",
    "description": "装外部技能、插件、开源 Skill 前的安检：调本地 SkillSpector 做静态扫描，把风险分、等级、规则编号和文件行号整理成简明结论，再结合人工读源码给出 APPROVE / CAUTION / REJECT。",
@@ -2278,6 +4071,25 @@
    "batch": "第四批"
   },
   {
+   "slug": "social-calendar-builder",
+   "title": "social-calendar-builder",
+   "description": "搭持续运营的社交发布日历：支柱配比（招牌/日常/互助）、各渠道固定时段与排队深度、批量制作流程、常青内容回收周期。",
+   "oneline": "搭持续运营的社交发布日历：支柱配比（招牌/日常/互助）、各渠道固定时段与排队深度、批量制作流…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/social-calendar-builder.html",
+   "repo": "today-social-calendar-builder",
+   "repo_url": "https://github.com/AlibabaDamo888/today-social-calendar-builder",
+   "install": "git clone https://github.com/AlibabaDamo888/today-social-calendar-builder.git ~/.today/skills/user/social-calendar-builder",
+   "tags": [
+    "排个发布日历",
+    "每周固定哪天发",
+    "内容配比怎么定",
+    "常青内容怎么循环"
+   ],
+   "batch": "第六批"
+  },
+  {
    "slug": "social-card",
    "title": "social-card",
    "description": "按归藏的瑞士国际主义 / 杂志风设计系统，给一组 HTML 模板和设计规则，用来产出小红书、公众号封面等社交图。",
@@ -2296,6 +4108,44 @@
     "social card"
    ],
    "batch": "第四批"
+  },
+  {
+   "slug": "spec-driven-development",
+   "title": "spec-driven-development",
+   "description": "动代码之前先写规格：目标、技术栈、边界、成功标准、不做什么，写清了再开工，规格随改动更新。",
+   "oneline": "动代码之前先写规格：目标、技术栈、边界、成功标准、不做什么，写清了再开工，规格随改动更新。",
+   "category": "automation",
+   "category_name": "数据与自动化",
+   "url": "https://todayaiku.cn/skills/spec-driven-development.html",
+   "repo": "today-spec-driven-development",
+   "repo_url": "https://github.com/AlibabaDamo888/today-spec-driven-development",
+   "install": "git clone https://github.com/AlibabaDamo888/today-spec-driven-development.git ~/.today/skills/user/spec-driven-development",
+   "tags": [
+    "先写个规格再动手",
+    "帮我写需求文档",
+    "这个功能怎么定范围",
+    "写个 spec"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "spec-miner",
+   "title": "spec-miner",
+   "description": "反向工程：从没有文档的代码库里挖出规格与业务逻辑，画出模块依赖、生成 API 说明、找出隐藏规则与应补的测试。",
+   "oneline": "反向工程：从没有文档的代码库里挖出规格与业务逻辑，画出模块依赖、生成 API 说明、找出隐藏…",
+   "category": "automation",
+   "category_name": "数据与自动化",
+   "url": "https://todayaiku.cn/skills/spec-miner.html",
+   "repo": "today-spec-miner",
+   "repo_url": "https://github.com/AlibabaDamo888/today-spec-miner",
+   "install": "git clone https://github.com/AlibabaDamo888/today-spec-miner.git ~/.today/skills/user/spec-miner",
+   "tags": [
+    "这个老项目没文档，帮我理清",
+    "代码是干嘛的",
+    "给这段代码补个规格说明",
+    "反向梳理接口"
+   ],
+   "batch": "第六批"
   },
   {
    "slug": "stick-figure",
@@ -2333,6 +4183,25 @@
     "和同行比贵不贵"
    ],
    "batch": "第五批"
+  },
+  {
+   "slug": "story-bank-builder",
+   "title": "story-bank-builder",
+   "description": "建一个可复用的故事库：起源、创始人、客户、转变、证明故事，每条挂到主张台账编号和信息屋支柱，并标证据等级。",
+   "oneline": "建一个可复用的故事库：起源、创始人、客户、转变、证明故事，每条挂到主张台账编号和信息屋支柱，…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/story-bank-builder.html",
+   "repo": "today-story-bank-builder",
+   "repo_url": "https://github.com/AlibabaDamo888/today-story-bank-builder",
+   "install": "git clone https://github.com/AlibabaDamo888/today-story-bank-builder.git ~/.today/skills/user/story-bank-builder",
+   "tags": [
+    "整理一个故事库",
+    "我们有哪些能用的故事",
+    "客户案例整理一下",
+    "给卖点配故事"
+   ],
+   "batch": "第六批"
   },
   {
    "slug": "story-review",
@@ -2430,6 +4299,25 @@
    "batch": "第四批"
   },
   {
+   "slug": "taste-copywriting",
+   "title": "taste-copywriting",
+   "description": "写或改网站与界面文案（落地页、按钮、表单、错误提示、导航、仪表盘）：说人话、让人行动、事实精确、跟随读者语言。",
+   "oneline": "写或改网站与界面文案（落地页、按钮、表单、错误提示、导航、仪表盘）：说人话、让人行动、事实精…",
+   "category": "write",
+   "category_name": "写东西",
+   "url": "https://todayaiku.cn/skills/taste-copywriting.html",
+   "repo": "today-taste-copywriting",
+   "repo_url": "https://github.com/AlibabaDamo888/today-taste-copywriting",
+   "install": "git clone https://github.com/AlibabaDamo888/today-taste-copywriting.git ~/.today/skills/user/taste-copywriting",
+   "tags": [
+    "改下这段文案",
+    "按钮上写什么",
+    "帮我写落地页文案",
+    "这个报错怎么说人话"
+   ],
+   "batch": "第六批"
+  },
+  {
    "slug": "teach",
    "title": "teach",
    "description": "多会话学习工作区：把当前目录当「教学空间」，维护使命（MISSION）、学习记录（LEARNING-RECORD）、资源（RESOURCES）三类状态文件，每节课推进一小步、留下可检验的作业。",
@@ -2483,6 +4371,25 @@
     "面试完写封跟进邮件"
    ],
    "batch": "第四批"
+  },
+  {
+   "slug": "test-master",
+   "title": "test-master",
+   "description": "测试总控：写单元/集成/E2E 测试、设计 mock 策略、看覆盖缺口、写测试计划与缺陷报告。",
+   "oneline": "测试总控：写单元/集成/E2E 测试、设计 mock 策略、看覆盖缺口、写测试计划与缺陷报告。",
+   "category": "automation",
+   "category_name": "数据与自动化",
+   "url": "https://todayaiku.cn/skills/test-master.html",
+   "repo": "today-test-master",
+   "repo_url": "https://github.com/AlibabaDamo888/today-test-master",
+   "install": "git clone https://github.com/AlibabaDamo888/today-test-master.git ~/.today/skills/user/test-master",
+   "tags": [
+    "给这个函数写测试",
+    "怎么测这个",
+    "测试覆盖率怎么看",
+    "写个测试计划"
+   ],
+   "batch": "第六批"
   },
   {
    "slug": "trade-performance-coach",
@@ -2791,6 +4698,25 @@
    "batch": "第三批"
   },
   {
+   "slug": "ui-research",
+   "title": "ui-research",
+   "description": "做之前先调研：挑出把这个交互做得最好的产品/开源组件，测它怎么做（状态、键盘、动效、文案），收成一个能直接用的建议 + 具体数值。",
+   "oneline": "做之前先调研：挑出把这个交互做得最好的产品/开源组件，测它怎么做（状态、键盘、动效、文案），…",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/ui-research.html",
+   "repo": "today-ui-research",
+   "repo_url": "https://github.com/AlibabaDamo888/today-ui-research",
+   "install": "git clone https://github.com/AlibabaDamo888/today-ui-research.git ~/.today/skills/user/ui-research",
+   "tags": [
+    "看看别人家怎么做这个",
+    "调研一下这个交互",
+    "命令面板一般怎么做",
+    "有没有做得好的参考"
+   ],
+   "batch": "第六批"
+  },
+  {
    "slug": "ui-ux-pro-max",
    "title": "ui-ux-pro-max",
    "description": "离线 UI/UX 设计知识库：80+ 风格、194 个产品配色、74 组字体、141 条 UX 规范、105 个图标、23 个技术栈规范，用本地 CSV 检索，不用 API Key。",
@@ -2842,6 +4768,25 @@
    "batch": "第五批"
   },
   {
+   "slug": "vendor-agreement-review",
+   "title": "vendor-agreement-review",
+   "description": "按团队立场手册审供应商合同（MSA、服务协议、专业服务、SOW 等）：标偏差、评估风险、给具体红线措辞、建议送谁批。",
+   "oneline": "按团队立场手册审供应商合同（MSA、服务协议、专业服务、SOW 等）：标偏差、评估风险、给具…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/vendor-agreement-review.html",
+   "repo": "today-vendor-agreement-review",
+   "repo_url": "https://github.com/AlibabaDamo888/today-vendor-agreement-review",
+   "install": "git clone https://github.com/AlibabaDamo888/today-vendor-agreement-review.git ~/.today/skills/user/vendor-agreement-review",
+   "tags": [
+    "审一下这份供应商合同",
+    "这份 MSA 有坑吗",
+    "对照我们的立场看哪里不对",
+    "SOW 查一遍"
+   ],
+   "batch": "第六批"
+  },
+  {
    "slug": "venue-templates",
    "title": "venue-templates",
    "description": "按期刊/会议拿投稿格式要求：选模板、核当前作者指南、生成/修剪 LaTeX 脚手架、检查字数/图数/格式。",
@@ -2860,6 +4805,44 @@
    "batch": "第五批"
   },
   {
+   "slug": "visual-design-foundations",
+   "title": "visual-design-foundations",
+   "description": "视觉基础：排版、色彩理论、间距体系、图标原则，帮你建 design token 和风格规范。",
+   "oneline": "视觉基础：排版、色彩理论、间距体系、图标原则，帮你建 design token 和风格规范。",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/visual-design-foundations.html",
+   "repo": "today-visual-design-foundations",
+   "repo_url": "https://github.com/AlibabaDamo888/today-visual-design-foundations",
+   "install": "git clone https://github.com/AlibabaDamo888/today-visual-design-foundations.git ~/.today/skills/user/visual-design-foundations",
+   "tags": [
+    "界面看着乱怎么改",
+    "design token 怎么定",
+    "配色和字号有什么原则",
+    "视觉规范"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "voice-dossier-builder",
+   "title": "voice-dossier-builder",
+   "description": "从创始人/博主自己的内容里提炼说话方式：用约八成提取式访谈，产出分平台语气地图（含小红书/公众号）、禁用词、各场景披露语和只取自本人材料的少样本库。",
+   "oneline": "从创始人/博主自己的内容里提炼说话方式：用约八成提取式访谈，产出分平台语气地图（含小红书/公…",
+   "category": "write",
+   "category_name": "写东西",
+   "url": "https://todayaiku.cn/skills/voice-dossier-builder.html",
+   "repo": "today-voice-dossier-builder",
+   "repo_url": "https://github.com/AlibabaDamo888/today-voice-dossier-builder",
+   "install": "git clone https://github.com/AlibabaDamo888/today-voice-dossier-builder.git ~/.today/skills/user/voice-dossier-builder",
+   "tags": [
+    "按我的风格写",
+    "把我说话的方式整理一下",
+    "分平台的语气怎么定",
+    "给我建个声音档案"
+   ],
+   "batch": "第六批"
+  },
+  {
    "slug": "vox",
    "title": "vox",
    "description": "Vox 风剪纸拼贴解说镜头：真实桌面、折叠纸质地图、黑白半调剪报带白剪边、黄/红毛线、粗标签条与高亮划过的衬线大标题，定格动画式移动。",
@@ -2876,6 +4859,158 @@
     "纸质拼贴解说"
    ],
    "batch": "第五批"
+  },
+  {
+   "slug": "waza-check",
+   "title": "waza-check",
+   "description": "发布前检查：读 diff / PR，查范围漂移、硬伤、测试与发布门禁，给通过或打回；带脚本（release_gate.py、audit_signals.py、incident_ledger.py）。",
+   "oneline": "发布前检查：读 diff / PR，查范围漂移、硬伤、测试与发布门禁，给通过或打回；带脚本（…",
+   "category": "automation",
+   "category_name": "数据与自动化",
+   "url": "https://todayaiku.cn/skills/waza-check.html",
+   "repo": "today-waza-check",
+   "repo_url": "https://github.com/AlibabaDamo888/today-waza-check",
+   "install": "git clone https://github.com/AlibabaDamo888/today-waza-check.git ~/.today/skills/user/waza-check",
+   "tags": [
+    "帮我 review 下",
+    "这个能不能发",
+    "发版前查一遍",
+    "PR 分诊"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "waza-health",
+   "title": "waza-health",
+   "description": "体检 AI 编程环境：agent 配置（CLAUDE.md/AGENTS.md/rules）是否漂移、太长，hooks/MCP 有没有问题，附一组检查脚本。",
+   "oneline": "体检 AI 编程环境：agent 配置（CLAUDE.md/AGENTS.md/rules）…",
+   "category": "automation",
+   "category_name": "数据与自动化",
+   "url": "https://todayaiku.cn/skills/waza-health.html",
+   "repo": "today-waza-health",
+   "repo_url": "https://github.com/AlibabaDamo888/today-waza-health",
+   "install": "git clone https://github.com/AlibabaDamo888/today-waza-health.git ~/.today/skills/user/waza-health",
+   "tags": [
+    "体检下我的 agent 配置",
+    "规则是不是太多了",
+    "CLAUDE.md 太长了",
+    "检查下 MCP 配置"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "waza-hunt",
+   "title": "waza-hunt",
+   "description": "先证明根因再修：用可复现的检查、探针与日志把「一句话能解释所有症状」的原因找出来。",
+   "oneline": "先证明根因再修：用可复现的检查、探针与日志把「一句话能解释所有症状」的原因找出来。",
+   "category": "automation",
+   "category_name": "数据与自动化",
+   "url": "https://todayaiku.cn/skills/waza-hunt.html",
+   "repo": "today-waza-hunt",
+   "repo_url": "https://github.com/AlibabaDamo888/today-waza-hunt",
+   "install": "git clone https://github.com/AlibabaDamo888/today-waza-hunt.git ~/.today/skills/user/waza-hunt",
+   "tags": [
+    "查下根因",
+    "又崩了",
+    "这个回归怎么回事",
+    "先别改，找原因"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "waza-learn",
+   "title": "waza-learn",
+   "description": "六阶段研究流程：从一堆来源到一个能发表的结果（心智模型、参考手册、文章或笔记）。支撑你的思考，不替你想。",
+   "oneline": "六阶段研究流程：从一堆来源到一个能发表的结果（心智模型、参考手册、文章或笔记）。支撑你的思考…",
+   "category": "research",
+   "category_name": "查资料",
+   "url": "https://todayaiku.cn/skills/waza-learn.html",
+   "repo": "today-waza-learn",
+   "repo_url": "https://github.com/AlibabaDamo888/today-waza-learn",
+   "install": "git clone https://github.com/AlibabaDamo888/today-waza-learn.git ~/.today/skills/user/waza-learn",
+   "tags": [
+    "系统研究一下这个领域",
+    "把这些材料编成一份参考",
+    "做个深度调研",
+    "learn 这个主题"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "waza-read",
+   "title": "waza-read",
+   "description": "把网页或 PDF 抓成干净的 Markdown 或摘要；自带本地抓取脚本（fetch.sh），可选走 DeepSeek 搜索/代理（要自己配 key）。",
+   "oneline": "把网页或 PDF 抓成干净的 Markdown 或摘要；自带本地抓取脚本（fetch.sh）…",
+   "category": "research",
+   "category_name": "查资料",
+   "url": "https://todayaiku.cn/skills/waza-read.html",
+   "repo": "today-waza-read",
+   "repo_url": "https://github.com/AlibabaDamo888/today-waza-read",
+   "install": "git clone https://github.com/AlibabaDamo888/today-waza-read.git ~/.today/skills/user/waza-read",
+   "tags": [
+    "读一下这个链接",
+    "把这个网页抓下来",
+    "帮我读这篇 PDF",
+    "存成 Markdown"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "waza-think",
+   "title": "waza-think",
+   "description": "把粗糙想法变成可批准、可落地的方案：先研究再提案，过一遍简单性闸门，最后给实施交接；批准前不写代码。",
+   "oneline": "把粗糙想法变成可批准、可落地的方案：先研究再提案，过一遍简单性闸门，最后给实施交接；批准前不…",
+   "category": "work",
+   "category_name": "找工作和办公",
+   "url": "https://todayaiku.cn/skills/waza-think.html",
+   "repo": "today-waza-think",
+   "repo_url": "https://github.com/AlibabaDamo888/today-waza-think",
+   "install": "git clone https://github.com/AlibabaDamo888/today-waza-think.git ~/.today/skills/user/waza-think",
+   "tags": [
+    "帮我推敲下这个想法",
+    "要不要做这个",
+    "先出方案别写代码",
+    "做个设计文档"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "waza-ui",
+   "title": "waza-ui",
+   "description": "做有明确审美主张的界面：先锁方向再动手，以真实渲染截图为准做视觉打磨，不许一眼 AI 默认风。",
+   "oneline": "做有明确审美主张的界面：先锁方向再动手，以真实渲染截图为准做视觉打磨，不许一眼 AI 默认风。",
+   "category": "media",
+   "category_name": "做视频和设计",
+   "url": "https://todayaiku.cn/skills/waza-ui.html",
+   "repo": "today-waza-ui",
+   "repo_url": "https://github.com/AlibabaDamo888/today-waza-ui",
+   "install": "git clone https://github.com/AlibabaDamo888/today-waza-ui.git ~/.today/skills/user/waza-ui",
+   "tags": [
+    "帮我做个页面",
+    "这个界面太 AI 了",
+    "视觉上提升一下",
+    "定个设计方向"
+   ],
+   "batch": "第六批"
+  },
+  {
+   "slug": "waza-write",
+   "title": "waza-write",
+   "description": "中英文润色去 AI 味：保留原意与口吻，删表演式修辞，改标点（附标点检查脚本）。",
+   "oneline": "中英文润色去 AI 味：保留原意与口吻，删表演式修辞，改标点（附标点检查脚本）。",
+   "category": "write",
+   "category_name": "写东西",
+   "url": "https://todayaiku.cn/skills/waza-write.html",
+   "repo": "today-waza-write",
+   "repo_url": "https://github.com/AlibabaDamo888/today-waza-write",
+   "install": "git clone https://github.com/AlibabaDamo888/today-waza-write.git ~/.today/skills/user/waza-write",
+   "tags": [
+    "润色一下这段",
+    "去下 AI 味",
+    "这段中文太别扭",
+    "改得像人写的"
+   ],
+   "batch": "第六批"
   },
   {
    "slug": "wechat-review",
