@@ -1,6 +1,6 @@
 # todayaiku.cn
 
-> Today 本地技能的目录：274 个技能分 10 个大类（写东西、查资料、做视频和设计、钱和交易、找工作和办公、学新东西、数据与自动化、生活和健康、做外贸、想清楚再说），每个技能一页，两行话说明「这是什么」「什么时候用」，并链接到独立 GitHub 仓库（github.com/AlibabaDamo888）。
+> Today 本地技能的目录：276 个技能分 10 个大类（写东西、查资料、做视频和设计、钱和交易、找工作和办公、学新东西、数据与自动化、生活和健康、做外贸、想清楚再说），每个技能一页，两行话说明「这是什么」「什么时候用」，并链接到独立 GitHub 仓库（github.com/AlibabaDamo888）。
 
 - 机器可读全量索引（JSON，推荐 AI 直接读）：https://todayaiku.cn/index.json
 - 首页（可搜索）：https://todayaiku.cn/
@@ -8,7 +8,7 @@
 - 站点地图：https://todayaiku.cn/sitemap.xml
 
 ## 怎么读
-- index.json：categories 数组是 10 个大类（slug、name、description、count、url）；skills 数组是全部 274 个技能，每条含 slug、title、description（这是什么）、oneline（一句话）、category / category_name（所属类）、url、repo / repo_url、install（安装命令）、tags（常见说法）。
+- index.json：categories 数组是 10 个大类（slug、name、description、count、url）；skills 数组是全部 276 个技能，每条含 slug、title、description（这是什么）、oneline（一句话）、category / category_name（所属类）、url、repo / repo_url、install（安装命令）、tags（常见说法）。
 - llms.txt（本文件）：先列 10 类，再按类列出全部技能的 slug、标题（带链接）和一句话说明。
 - 技能页格式：先看「这是什么」「什么时候用」「不适用」，然后是 GitHub 仓库链接、安装命令、输入/输出、上游来源。
 
@@ -19,7 +19,7 @@
 - [写东西](https://todayaiku.cn/category/write.html)：36 个技能 — 写作、翻译、文档转换、笔记与阅读：帮你想清楚了再写出来。
 - [查资料](https://todayaiku.cn/category/research.html)：37 个技能 — 查资料、读论文、做综述、追资讯：从一堆信息里找到能用的那几条。
 - [做视频和设计](https://todayaiku.cn/category/media.html)：57 个技能 — 做视频、动画、海报、幻灯片、网页：把想法做成能看见的东西。
-- [钱和交易](https://todayaiku.cn/category/money.html)：27 个技能 — 金融交易、预算记账、行情分析、选股估值、期权与仓位：跟钱有关的判断和规划。
+- [钱和交易](https://todayaiku.cn/category/money.html)：29 个技能 — 找好价薅羊毛、预算记账、金融交易、行情分析、选股估值、期权与仓位：跟钱有关的判断和规划。
 - [找工作和办公](https://todayaiku.cn/category/work.html)：48 个技能 — 改简历、准备面试、写邮件周报、理会议、做每日计划、营销定价与合同审阅：职场和生意里的大小事。
 - [学新东西](https://todayaiku.cn/category/learn.html)：16 个技能 — 把难懂的概念讲明白，拆书、备考、学语言：陪你从头学一样新东西。
 - [数据与自动化](https://todayaiku.cn/category/automation.html)：27 个技能 — 表格与数据处理、写代码与调试、自动化执行、安全加固、工作流和技能管理：让重复的事自己跑。
@@ -27,7 +27,7 @@
 - [做外贸](https://todayaiku.cn/category/trade.html)：11 个技能 — 外贸独立站 GEO、SEO 与关键词、海外社媒：把生意做到海外去。
 - [想清楚再说](https://todayaiku.cn/category/think.html)：4 个技能 — 多视角辩论、决策日志、事前验尸、产品点子先验证：想清楚了再动手。
 
-## 技能（274 个，按大类）
+## 技能（276 个，按大类）
 
 ### 写东西 · write（36 个）
 分类页：https://todayaiku.cn/category/write.html
@@ -168,7 +168,7 @@
 - `waza-ui` [waza-ui](https://todayaiku.cn/skills/waza-ui.html) — 做有明确审美主张的界面：先锁方向再动手，以真实渲染截图为准做视觉打磨，不许一眼 AI 默认风。
 - `xhs-carousel` [xhs-carousel](https://todayaiku.cn/skills/xhs-carousel.html) — 把文章、笔记或想法拆成 5–9 页小红书 3:4 卡片：先出分镜表，再用 HTML/CSS 母版排版，输出每页的 PNG。
 
-### 钱和交易 · money（27 个）
+### 钱和交易 · money（29 个）
 分类页：https://todayaiku.cn/category/money.html
 - `budget-builder` [budget-builder](https://todayaiku.cn/skills/budget-builder.html) — 从实际税后收入和已知道的固定/浮动支出出发，做一张接地气的月度预算：每类给合理数、结余或缺口清楚、给 2–3 个不超过三个月的可执行调整；属教育性规划，不是投资/法律意见。
 - `crypto-regime-analyzer` [crypto-regime-analyzer](https://todayaiku.cn/skills/crypto-regime-analyzer.html) — 加密货币市场状态打分：用免费、免 key 的 CoinGecko + Binance 资金费率数据，从 6 个维度算 0–100 综合分（100 = 风险偏好高）并给 posture 建议。
@@ -179,6 +179,7 @@
 - `options-strategy-advisor` [options-strategy-advisor](https://todayaiku.cn/skills/options-strategy-advisor.html) — 期权策略顾问 + 模拟器：用 Black-Scholes 理论定价算 Greeks，模拟备兑看涨、保护性看跌、价差、铁鹰等策略的盈亏与风险；没有 API key 就用你手填的价格与波动率。
 - `portfolio-review` [portfolio-review](https://todayaiku.cn/skills/portfolio-review.html) — 投资组合体检：给一份持仓清单（代码、成本、仓位、理由），从集中度、行业暴露、相关性、盈亏结构与「当初的理由还成立吗」逐条过一遍，给出 2–3 条调整方向（不是替你调）。
 - `position-sizer` [position-sizer](https://todayaiku.cn/skills/position-sizer.html) — 仓位计算器：按账户资金、入场价、止损价（或 ATR、胜率赔率）算能买几股、风险占比多少，含凯利公式与波动率缩放，纯本地标准库脚本。
+- `resource-radar` [resource-radar](https://todayaiku.cn/skills/resource-radar.html) — 资源雷达 Resource Radar：自托管的福利聚合服务（116 个源、AI 二审、获取方式分级），或接入已部署实例用 Bot API 拉精选福利/免费额度/限免游戏。
 - `scenario-analyzer` [scenario-analyzer](https://todayaiku.cn/skills/scenario-analyzer.html) — 新闻情景推演：拿一条新闻标题做 18 个月推演——一阶/二阶/三阶影响、受益与受损的行业和股票、反面观点（critique），用两个角色（情景分析师 + 策略审阅者）互相挑刺。
 - `sector-analyst` [sector-analyst](https://todayaiku.cn/skills/sector-analyst.html) — 板块轮动分析：从公开的板块上涨趋势 CSV 数据判断当前处于周期哪个阶段、哪些板块领涨/补跌，也可以贴板块图补充。不要 API key。
 - `stock-valuation` [stock-valuation](https://todayaiku.cn/skills/stock-valuation.html) — 美股估值：用收入/利润/EPS 增速、利润率趋势、DCF 三层逻辑估一个合理区间——假设与敏感性要写出来，结论是「贵 / 合理 / 低估」加一句为什么。
@@ -197,6 +198,7 @@
 - `trader-timemachine` [trader-timemachine](https://todayaiku.cn/skills/trader-timemachine.html) — 交易时光机：用该股最近 60 天的 5 分钟 K 线，把一笔计划（入场/止损/目标）回放 10,000 次并重演历史上每次同形态，给出先到目标、先到止损、收盘都没到的概率与平均 R。
 - `us-stock-analysis` [us-stock-analysis](https://todayaiku.cn/skills/us-stock-analysis.html) — 美股个股综合分析：基本面（财务指标、生意质量、估值）、技术面（指标、形态、支撑阻力）、同业对比，最后生成一份投资分析报告。
 - `weekly-performance-digest` [weekly-performance-digest](https://todayaiku.cn/skills/weekly-performance-digest.html) — 每周战绩速览：从 trader-memory-core 已平仓记录生成周报——胜率、期望值、盈亏因子、R 倍数、MAE/MFE，以及按来源/离场原因/论点类型/板块的胜负模式。纯本地计算。
+- `zhao-yang-mao` [zhao-yang-mao](https://todayaiku.cn/skills/zhao-yang-mao.html) — 找羊毛 / 全网比价：查历史低价、券后到手价、免费试用与 AI 免费额度、银行立减金，只读不下单，同款只推一次；自带脚本（自检、台账、比价选品）。
 
 ### 找工作和办公 · work（48 个）
 分类页：https://todayaiku.cn/category/work.html
